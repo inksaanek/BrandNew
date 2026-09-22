@@ -7,7 +7,7 @@ using Model;
 
 namespace BusinessLogical
 {
-    internal class Logic
+    public class Logic
     {
         public Logic() { }
         public List<Resident> Residents { get; private set; } = new List<Resident>();

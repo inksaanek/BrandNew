@@ -1,0 +1,9 @@
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\BusinessLogical.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\BusinessLogical.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\Model.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\Model.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\obj\Debug\BusinessLogical.csproj.AssemblyReference.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\obj\Debug\BusinessLogical.csproj.CoreCompileInputs.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\obj\Debug\Business.431A909B.Up2Date
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\obj\Debug\BusinessLogical.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\obj\Debug\BusinessLogical.pdb

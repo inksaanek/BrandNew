@@ -1,0 +1,6 @@
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\bin\Debug\Model.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\bin\Debug\Model.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\obj\Debug\Model.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\obj\Debug\Model.pdb

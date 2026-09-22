@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using BusinessLogical;
 
 namespace EldersResidence
 {
@@ -16,7 +17,10 @@ namespace EldersResidence
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+
+            Logic logic = new Logic();
+
+            Application.Run(new Form1(logic));
         }
     }
 }

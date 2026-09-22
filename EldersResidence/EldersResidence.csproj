@@ -46,14 +46,56 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DebtorsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DebtorsForm.Designer.cs">
+      <DependentUpon>DebtorsForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="IllnessForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IllnessForm.Designer.cs">
+      <DependentUpon>IllnessForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResidentForm.Designer.cs">
+      <DependentUpon>ResidentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResidentRedactionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResidentRedactionForm.Designer.cs">
+      <DependentUpon>ResidentRedactionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResidentsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResidentsList.Designer.cs">
+      <DependentUpon>ResidentsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViolatorsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViolatorsForm.Designer.cs">
+      <DependentUpon>ViolatorsForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="DebtorsForm.resx">
+      <DependentUpon>DebtorsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -63,6 +105,15 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="ResidentForm.resx">
+      <DependentUpon>ResidentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResidentsList.resx">
+      <DependentUpon>ResidentsList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViolatorsForm.resx">
+      <DependentUpon>ViolatorsForm.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
