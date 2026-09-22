@@ -12,6 +12,7 @@ namespace BusinessLogical
         public Logic() { }
         public List<Resident> Residents { get; private set; } = new List<Resident>();
         public string ExitMessage { get; private set; }
+        public int MAX_COST_PER_DAY { get; set; } = 1000;
 
         /// <summary>
         /// очистить сообщение для вывода
