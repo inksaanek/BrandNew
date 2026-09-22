@@ -21,7 +21,8 @@ namespace Model
         {
             DisciplinaryOffense,
             AntiSanitation,
-            NULL
+            NULL,
+            ANY
         }
         public string Message { get; set; }
         public WarningType warningType { get; set; }
@@ -40,7 +41,7 @@ namespace Model
         public static WarningType GetWarningType(string warningType)
         {
             int subStrIndex = GetWarningTypeEndIndex(warningType);
-            switch (warningType.Substring(0, subStrIndex).ToLower())
+            switch (warningType.ToLower())
             {
                 case "disciplinaryoffense":
                     return WarningType.DisciplinaryOffense;
@@ -72,15 +73,12 @@ namespace Model
         /// Key - болезнь, Value - назначенное лечение 
         /// </summary>
         public Dictionary<string, string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
-        public void RemoveWarningByString(string unprocessedWarningMessage)
+        public void RemoveWarningByString(string warningMessage)
         {
-            int subStrIndex = GetWarningTypeEndIndex(unprocessedWarningMessage);
-            string warningMessage = unprocessedWarningMessage.Substring(subStrIndex + 1);
-
-            // убираем возможный суффикс "-1"
             if (warningMessage.EndsWith("-1"))
+            {
                 warningMessage = warningMessage.Substring(0, warningMessage.Length - 2);
-
+            }
             for (int i = Warnings.Count - 1; i >= 0; i--)
             {
                 if (Warnings[i].Message == warningMessage)
