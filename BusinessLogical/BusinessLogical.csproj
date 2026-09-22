@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -45,14 +45,6 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\EldersConsoleApp\EldersConsoleApp.csproj">
-      <Project>{7a013694-3204-4fe9-93d4-6ba6e2cd532b}</Project>
-      <Name>EldersConsoleApp</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\EldersResidence\EldersResidence.csproj">
-      <Project>{d989ded5-c3db-4967-b7e3-ba54f3f8161f}</Project>
-      <Name>EldersResidence</Name>
-    </ProjectReference>
     <ProjectReference Include="..\Model\Model.csproj">
       <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
       <Name>Model</Name>
