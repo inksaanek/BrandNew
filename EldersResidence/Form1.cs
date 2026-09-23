@@ -17,7 +17,6 @@ namespace EldersResidence
     public partial class Form1 : Form
     {
         private readonly Logic _logic;
-
         /// <summary>
         /// Создаёт главное меню.
         /// </summary>
@@ -27,7 +26,6 @@ namespace EldersResidence
             InitializeComponent();
             _logic = logic;
         }
-
         /// <summary>
         /// Открывает список всех жителей.
         /// </summary>
@@ -36,7 +34,6 @@ namespace EldersResidence
             ResidentsList residentsList = new ResidentsList(_logic);
             residentsList.ShowDialog();
         }
-
         /// <summary>
         /// Открывает форму поиска больных по болезни.
         /// </summary>
@@ -45,7 +42,6 @@ namespace EldersResidence
             IllnessForm illnessForm = new IllnessForm(_logic);
             illnessForm.ShowDialog();
         }
-
         /// <summary>
         /// Открывает список нарушителей.
         /// </summary>
@@ -54,7 +50,6 @@ namespace EldersResidence
             ViolatorsForm violatorsForm = new ViolatorsForm(_logic);
             violatorsForm.ShowDialog();
         }
-
         /// <summary>
         /// Открывает список должников.
         /// </summary>
@@ -63,16 +58,15 @@ namespace EldersResidence
             DebtorsForm debtorsForm = new DebtorsForm(_logic);
             debtorsForm.ShowDialog();
         }
-
         /// <summary>
-        /// Списывает стоимость проживания за день у всех жителей.
-        /// Пока не реализовано — ждём метод ChargeDaily в Logic.
+        /// Списывает аренду за день у всех жителей.
         /// </summary>
         private void buttonChargeAll_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Функция ещё не реализована");
+            _logic.ChargeDaily();
+            MessageBox.Show(_logic.ExitMessage);
+            _logic.ResetExitMessage();
         }
-
         /// <summary>
         /// Закрывает приложение.
         /// </summary>

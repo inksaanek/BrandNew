@@ -11,14 +11,14 @@ using BusinessLogical;
 using Model;
 
 namespace EldersResidence
-{/// <summary>
- /// Карточка жителя. Показывает данные и позволяет редактировать, удалять, списывать день.
- /// </summary>
+{
+    /// <summary>
+    /// Карточка жителя. Показывает данные и позволяет редактировать и удалять.
+    /// </summary>
     public partial class ResidentForm : Form
     {
         private readonly Logic _logic;
         private readonly Resident _resident;
-
         /// <summary>
         /// Создаёт карточку жителя.
         /// </summary>
@@ -32,7 +32,6 @@ namespace EldersResidence
             this.Text = "Житель: " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName;
             FillFields();
         }
-
         /// <summary>
         /// Заполняет лейблы данными жителя.
         /// </summary>
@@ -49,7 +48,6 @@ namespace EldersResidence
             labelWarningsValue.Text = rp.Warnings.Count.ToString() + " / " + ResidentParams.MAX_AMOUNT_OF_WARNINGS;
             labelIllnessesValue.Text = rp.HealthPrescriptions.Count.ToString();
         }
-
         /// <summary>
         /// Открывает форму редактирования и после закрытия обновляет данные.
         /// </summary>
@@ -59,7 +57,6 @@ namespace EldersResidence
             redactionForm.ShowDialog();
             FillFields();
         }
-
         /// <summary>
         /// Удаляет жителя.
         /// </summary>
@@ -78,16 +75,6 @@ namespace EldersResidence
                 this.Close();
             }
         }
-
-        /// <summary>
-        /// Списывает стоимость проживания за день у этого жителя.
-        /// Пока не реализовано — ждём метод в Logic.
-        /// </summary>
-        private void buttonCharge_Click(object sender, EventArgs e)
-        {
-            MessageBox.Show("Функция ещё не реализована");
-        }
-
         /// <summary>
         /// Закрывает карточку.
         /// </summary>

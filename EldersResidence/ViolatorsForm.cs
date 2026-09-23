@@ -13,12 +13,11 @@ using Model;
 namespace EldersResidence
 {
     /// <summary>
-    /// Форма со списком нарушителей. Позволяет фильтровать по типу нарушения.
+    /// Форма со списком нарушителей. Позволяет фильтровать по типу или по числу нарушений.
     /// </summary>
     public partial class ViolatorsForm : Form
     {
         private readonly Logic _logic;
-
         /// <summary>
         /// Создаёт форму нарушителей.
         /// </summary>
@@ -29,21 +28,19 @@ namespace EldersResidence
             _logic = logic;
             FillTypesCombo();
         }
-
         /// <summary>
-        /// Заполняет ComboBox типов нарушений.
+        /// Заполняет ComboBox режимов поиска нарушителей.
         /// </summary>
         private void FillTypesCombo()
         {
             comboBoxType.Items.Clear();
-            comboBoxType.Items.Add(Warning.WarningType.ANY);
-            comboBoxType.Items.Add(Warning.WarningType.DisciplinaryOffense);
-            comboBoxType.Items.Add(Warning.WarningType.AntiSanitation);
+            comboBoxType.Items.Add("Дисциплинарные нарушения");
+            comboBoxType.Items.Add("Антисанитария");
+            comboBoxType.Items.Add("7 и больше предупреждений");
             comboBoxType.SelectedIndex = 0;
         }
-
         /// <summary>
-        /// Заполняет таблицу нарушителями по выбранному типу.
+        /// Заполняет таблицу нарушителями по выбранному режиму.
         /// </summary>
         private void buttonSearch_Click(object sender, EventArgs e)
         {
@@ -54,10 +51,20 @@ namespace EldersResidence
                 MessageBox.Show("Выберите тип");
                 return;
             }
-
-            Warning.WarningType type = (Warning.WarningType)comboBoxType.SelectedItem;
-            List<Resident> violators = _logic.GetRuleViolators(type);
-
+            string mode = comboBoxType.SelectedItem.ToString();
+            List<Resident> violators;
+            if (mode == "Дисциплинарные нарушения")
+            {
+                violators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
+            }
+            else if (mode == "Антисанитария")
+            {
+                violators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
+            }
+            else
+            {
+                violators = _logic.GetRuleViolators();
+            }
             for (int i = 0; i < violators.Count; i++)
             {
                 ResidentParams rp = violators[i].ResidentParams;
@@ -69,13 +76,11 @@ namespace EldersResidence
                     rp.RoomNumber,
                     rp.Warnings.Count);
             }
-
             if (violators.Count == 0)
             {
                 MessageBox.Show("Нарушителей не найдено");
             }
         }
-
         /// <summary>
         /// Закрывает форму.
         /// </summary>

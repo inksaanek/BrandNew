@@ -20,7 +20,6 @@ namespace EldersResidence
     {
         private readonly Logic _logic;
         private readonly Resident _resident;
-
         /// <summary>
         /// Создаёт форму редактирования или добавления жителя.
         /// </summary>
@@ -31,7 +30,6 @@ namespace EldersResidence
             InitializeComponent();
             _logic = logic;
             _resident = resident;
-
             if (resident == null)
             {
                 this.Text = "Добавление жителя";
@@ -40,16 +38,13 @@ namespace EldersResidence
             {
                 this.Text = "Редактирование жителя";
             }
-
             FillWarningsCombo();
             FillIllnessesCombo();
-
             if (resident != null)
             {
                 FillExistingData();
             }
         }
-
         /// <summary>
         /// Заполняет ComboBox типов предупреждений.
         /// </summary>
@@ -60,7 +55,6 @@ namespace EldersResidence
             comboBoxWarningType.Items.Add(Warning.WarningType.AntiSanitation);
             comboBoxWarningType.SelectedIndex = 0;
         }
-
         /// <summary>
         /// Заполняет ComboBox болезней.
         /// </summary>
@@ -76,7 +70,6 @@ namespace EldersResidence
             comboBoxIllness.Items.Add("Аритмия");
             comboBoxIllness.SelectedIndex = 0;
         }
-
         /// <summary>
         /// Заполняет поля данными существующего жителя.
         /// </summary>
@@ -89,12 +82,10 @@ namespace EldersResidence
             numericAge.Value = rp.Age;
             numericRoom.Value = rp.RoomNumber;
             numericBalance.Value = rp.Balance;
-            numericHealth.Value = rp.Health;
-
+            textBoxHealth.Text = rp.Health.ToString();
             RefreshWarningsList();
             RefreshIllnessesList();
         }
-
         /// <summary>
         /// Обновляет список предупреждений.
         /// </summary>
@@ -105,14 +96,12 @@ namespace EldersResidence
             {
                 return;
             }
-
             for (int i = 0; i < _resident.ResidentParams.Warnings.Count; i++)
             {
                 Warning warning = _resident.ResidentParams.Warnings[i];
                 listBoxWarnings.Items.Add(warning.warningType.ToString() + "*" + warning.Message);
             }
         }
-
         /// <summary>
         /// Обновляет список болезней.
         /// </summary>
@@ -123,13 +112,22 @@ namespace EldersResidence
             {
                 return;
             }
-
             foreach (KeyValuePair<string, string> pair in _resident.ResidentParams.HealthPrescriptions)
             {
                 listBoxIllnesses.Items.Add(pair.Key + "*" + pair.Value);
             }
         }
-
+        /// <summary>
+        /// Обновляет поле здоровья.
+        /// </summary>
+        private void RefreshHealthField()
+        {
+            if (_resident == null)
+            {
+                return;
+            }
+            textBoxHealth.Text = _resident.ResidentParams.Health.ToString();
+        }
         /// <summary>
         /// Ищет индекс жителя в общем списке.
         /// </summary>
@@ -144,7 +142,6 @@ namespace EldersResidence
             }
             return -1;
         }
-
         /// <summary>
         /// Сохраняет данные: создаёт нового жителя или обновляет существующего.
         /// </summary>
@@ -155,7 +152,6 @@ namespace EldersResidence
                 MessageBox.Show("Имя и фамилия обязательны");
                 return;
             }
-
             if (_resident == null)
             {
                 List<Warning> warnings = new List<Warning>();
@@ -166,16 +162,14 @@ namespace EldersResidence
                     (uint)numericAge.Value,
                     (uint)numericRoom.Value,
                     (int)numericBalance.Value,
-                    (uint)numericHealth.Value,
+                    100,
                     warnings);
-
                 _logic.CreateResident(rp);
                 MessageBox.Show(_logic.ExitMessage);
                 _logic.ResetExitMessage();
                 this.Close();
                 return;
             }
-
             int index = IndexOfResident(_resident);
             _logic.UpdateResidentParatemer("firstname", index, textBoxFirstName.Text);
             _logic.UpdateResidentParatemer("lastname", index, textBoxLastName.Text);
@@ -183,13 +177,10 @@ namespace EldersResidence
             _logic.UpdateResidentParatemer("age", index, (uint)numericAge.Value);
             _logic.UpdateResidentParatemer("roomnumber", index, (uint)numericRoom.Value);
             _logic.UpdateResidentParatemer("balance", index, (int)numericBalance.Value);
-            _logic.UpdateResidentParatemer("health", index, (uint)numericHealth.Value);
-
             MessageBox.Show("Изменения сохранены");
             _logic.ResetExitMessage();
             this.Close();
         }
-
         /// <summary>
         /// Отменяет изменения и закрывает форму.
         /// </summary>
@@ -197,7 +188,6 @@ namespace EldersResidence
         {
             this.Close();
         }
-
         /// <summary>
         /// Добавляет предупреждение жителю.
         /// </summary>
@@ -208,24 +198,19 @@ namespace EldersResidence
                 MessageBox.Show("Сначала сохраните жителя");
                 return;
             }
-
             if (textBoxWarningMessage.Text == "")
             {
                 MessageBox.Show("Введите сообщение предупреждения");
                 return;
             }
-
             string type = comboBoxWarningType.SelectedItem.ToString();
             string value = type + "*" + textBoxWarningMessage.Text;
-
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
-
             textBoxWarningMessage.Text = "";
             RefreshWarningsList();
         }
-
         /// <summary>
         /// Удаляет выбранное предупреждение.
         /// </summary>
@@ -235,16 +220,14 @@ namespace EldersResidence
             {
                 return;
             }
-
             string value = listBoxWarnings.SelectedItem.ToString() + "-1";
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
             RefreshWarningsList();
         }
-
         /// <summary>
-        /// Добавляет болезнь и лечение жителю.
+        /// Добавляет болезнь и лечение жителю. Здоровье уменьшается автоматически в Logic.
         /// </summary>
         private void buttonAddIllness_Click(object sender, EventArgs e)
         {
@@ -253,26 +236,22 @@ namespace EldersResidence
                 MessageBox.Show("Сначала сохраните жителя");
                 return;
             }
-
             if (textBoxTreatment.Text == "")
             {
                 MessageBox.Show("Введите лечение");
                 return;
             }
-
             string illness = comboBoxIllness.SelectedItem.ToString();
             string value = illness + "*" + textBoxTreatment.Text;
-
             _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
-
             textBoxTreatment.Text = "";
             RefreshIllnessesList();
+            RefreshHealthField();
         }
-
         /// <summary>
-        /// Удаляет выбранную болезнь.
+        /// Удаляет выбранную болезнь. Здоровье восстанавливается автоматически в Logic.
         /// </summary>
         private void buttonDeleteIllness_Click(object sender, EventArgs e)
         {
@@ -280,12 +259,12 @@ namespace EldersResidence
             {
                 return;
             }
-
             string value = listBoxIllnesses.SelectedItem.ToString() + "-1";
             _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
             RefreshIllnessesList();
+            RefreshHealthField();
         }
     }
 }

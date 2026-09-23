@@ -18,7 +18,6 @@ namespace EldersResidence
     public partial class IllnessForm : Form
     {
         private readonly Logic _logic;
-
         /// <summary>
         /// Создаёт форму поиска больных.
         /// </summary>
@@ -29,7 +28,6 @@ namespace EldersResidence
             _logic = logic;
             FillIllnessesCombo();
         }
-
         /// <summary>
         /// Заполняет ComboBox болезней.
         /// </summary>
@@ -45,23 +43,19 @@ namespace EldersResidence
             comboBoxIllness.Items.Add("Аритмия");
             comboBoxIllness.SelectedIndex = 0;
         }
-
         /// <summary>
         /// Ищет больных по выбранной болезни и заполняет таблицу.
         /// </summary>
         private void buttonSearch_Click(object sender, EventArgs e)
         {
             dataGridViewIll.Rows.Clear();
-
             if (comboBoxIllness.SelectedItem == null)
             {
                 MessageBox.Show("Выберите болезнь");
                 return;
             }
-
             string illness = comboBoxIllness.SelectedItem.ToString();
             List<Resident> sick = _logic.GetIllResidents(illness);
-
             for (int i = 0; i < sick.Count; i++)
             {
                 ResidentParams rp = sick[i].ResidentParams;
@@ -73,13 +67,11 @@ namespace EldersResidence
                     rp.RoomNumber,
                     rp.Health);
             }
-
             if (sick.Count == 0)
             {
                 MessageBox.Show("Больных с такой болезнью не найдено");
             }
         }
-
         /// <summary>
         /// Закрывает форму.
         /// </summary>

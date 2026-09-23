@@ -3,7 +3,6 @@
     partial class ResidentsList
     {
         private System.ComponentModel.IContainer components = null;
-
         /// <summary>
         /// Освободить все используемые ресурсы.
         /// </summary>
@@ -16,9 +15,7 @@
             }
             base.Dispose(disposing);
         }
-
         #region Код, автоматически созданный конструктором форм Windows
-
         /// <summary>
         /// Требуемый метод для поддержки конструктора — не изменяйте 
         /// содержимое этого метода с помощью редактора кода.
@@ -66,7 +63,7 @@
             this.dataGridViewResidents.RowHeadersWidth = 51;
             this.dataGridViewResidents.RowTemplate.Height = 24;
             this.dataGridViewResidents.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridViewResidents.Size = new System.Drawing.Size(935, 480);
+            this.dataGridViewResidents.Size = new System.Drawing.Size(934, 480);
             this.dataGridViewResidents.TabIndex = 0;
             // 
             // colFirstName
@@ -127,7 +124,7 @@
             // 
             // colWarnings
             // 
-            this.colWarnings.HeaderText = "Предупреждений";
+            this.colWarnings.HeaderText = "Предупреждения";
             this.colWarnings.MinimumWidth = 6;
             this.colWarnings.Name = "colWarnings";
             this.colWarnings.ReadOnly = true;
@@ -135,7 +132,7 @@
             // 
             // colIllnesses
             // 
-            this.colIllnesses.HeaderText = "Болезней";
+            this.colIllnesses.HeaderText = "Болезни";
             this.colIllnesses.MinimumWidth = 6;
             this.colIllnesses.Name = "colIllnesses";
             this.colIllnesses.ReadOnly = true;
@@ -173,7 +170,7 @@
             // 
             // buttonBack
             // 
-            this.buttonBack.Location = new System.Drawing.Point(767, 505);
+            this.buttonBack.Location = new System.Drawing.Point(766, 505);
             this.buttonBack.Name = "buttonBack";
             this.buttonBack.Size = new System.Drawing.Size(180, 45);
             this.buttonBack.TabIndex = 4;
@@ -185,22 +182,21 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(958, 561);
+            this.ClientSize = new System.Drawing.Size(963, 561);
             this.Controls.Add(this.dataGridViewResidents);
             this.Controls.Add(this.buttonAdd);
             this.Controls.Add(this.buttonOpen);
             this.Controls.Add(this.buttonDelete);
             this.Controls.Add(this.buttonBack);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "ResidentsList";
             this.Text = "Жильцы";
             this.Load += new System.EventHandler(this.ResidentsList_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewResidents)).EndInit();
             this.ResumeLayout(false);
-
         }
-
         #endregion
-
         private System.Windows.Forms.DataGridView dataGridViewResidents;
         private System.Windows.Forms.DataGridViewTextBoxColumn colFirstName;
         private System.Windows.Forms.DataGridViewTextBoxColumn colLastName;

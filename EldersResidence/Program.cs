@@ -17,9 +17,7 @@ namespace EldersResidence
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-
             Logic logic = new Logic();
-
             Application.Run(new Form1(logic));
         }
     }

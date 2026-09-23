@@ -3,7 +3,6 @@
     partial class ResidentRedactionForm
     {
         private System.ComponentModel.IContainer components = null;
-
         /// <summary>
         /// Освободить все используемые ресурсы.
         /// </summary>
@@ -16,9 +15,7 @@
             }
             base.Dispose(disposing);
         }
-
         #region Код, автоматически созданный конструктором форм Windows
-
         /// <summary>
         /// Требуемый метод для поддержки конструктора — не изменяйте 
         /// содержимое этого метода с помощью редактора кода.
@@ -44,7 +41,7 @@
             this.numericAge = new System.Windows.Forms.NumericUpDown();
             this.numericRoom = new System.Windows.Forms.NumericUpDown();
             this.numericBalance = new System.Windows.Forms.NumericUpDown();
-            this.numericHealth = new System.Windows.Forms.NumericUpDown();
+            this.textBoxHealth = new System.Windows.Forms.TextBox();
             this.comboBoxWarningType = new System.Windows.Forms.ComboBox();
             this.textBoxWarningMessage = new System.Windows.Forms.TextBox();
             this.listBoxWarnings = new System.Windows.Forms.ListBox();
@@ -60,9 +57,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.numericAge)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericRoom)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericBalance)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericHealth)).BeginInit();
             this.SuspendLayout();
-
             // labelFirstName
             this.labelFirstName.AutoSize = true;
             this.labelFirstName.Location = new System.Drawing.Point(20, 20);
@@ -70,7 +65,6 @@
             this.labelFirstName.Size = new System.Drawing.Size(36, 16);
             this.labelFirstName.TabIndex = 0;
             this.labelFirstName.Text = "Имя:";
-
             // labelLastName
             this.labelLastName.AutoSize = true;
             this.labelLastName.Location = new System.Drawing.Point(20, 55);
@@ -78,7 +72,6 @@
             this.labelLastName.Size = new System.Drawing.Size(69, 16);
             this.labelLastName.TabIndex = 1;
             this.labelLastName.Text = "Фамилия:";
-
             // labelPatronymic
             this.labelPatronymic.AutoSize = true;
             this.labelPatronymic.Location = new System.Drawing.Point(20, 90);
@@ -86,7 +79,6 @@
             this.labelPatronymic.Size = new System.Drawing.Size(73, 16);
             this.labelPatronymic.TabIndex = 2;
             this.labelPatronymic.Text = "Отчество:";
-
             // labelAge
             this.labelAge.AutoSize = true;
             this.labelAge.Location = new System.Drawing.Point(20, 125);
@@ -94,7 +86,6 @@
             this.labelAge.Size = new System.Drawing.Size(65, 16);
             this.labelAge.TabIndex = 3;
             this.labelAge.Text = "Возраст:";
-
             // labelRoom
             this.labelRoom.AutoSize = true;
             this.labelRoom.Location = new System.Drawing.Point(20, 160);
@@ -102,7 +93,6 @@
             this.labelRoom.Size = new System.Drawing.Size(66, 16);
             this.labelRoom.TabIndex = 4;
             this.labelRoom.Text = "Комната:";
-
             // labelBalance
             this.labelBalance.AutoSize = true;
             this.labelBalance.Location = new System.Drawing.Point(20, 195);
@@ -110,7 +100,6 @@
             this.labelBalance.Size = new System.Drawing.Size(59, 16);
             this.labelBalance.TabIndex = 5;
             this.labelBalance.Text = "Баланс:";
-
             // labelHealth
             this.labelHealth.AutoSize = true;
             this.labelHealth.Location = new System.Drawing.Point(20, 230);
@@ -118,39 +107,33 @@
             this.labelHealth.Size = new System.Drawing.Size(74, 16);
             this.labelHealth.TabIndex = 6;
             this.labelHealth.Text = "Здоровье:";
-
             // textBoxFirstName
             this.textBoxFirstName.Location = new System.Drawing.Point(140, 20);
             this.textBoxFirstName.Name = "textBoxFirstName";
             this.textBoxFirstName.Size = new System.Drawing.Size(220, 22);
             this.textBoxFirstName.TabIndex = 7;
-
             // textBoxLastName
             this.textBoxLastName.Location = new System.Drawing.Point(140, 55);
             this.textBoxLastName.Name = "textBoxLastName";
             this.textBoxLastName.Size = new System.Drawing.Size(220, 22);
             this.textBoxLastName.TabIndex = 8;
-
             // textBoxPatronymic
             this.textBoxPatronymic.Location = new System.Drawing.Point(140, 90);
             this.textBoxPatronymic.Name = "textBoxPatronymic";
             this.textBoxPatronymic.Size = new System.Drawing.Size(220, 22);
             this.textBoxPatronymic.TabIndex = 9;
-
             // numericAge
             this.numericAge.Location = new System.Drawing.Point(140, 125);
             this.numericAge.Maximum = new decimal(new int[] { 120, 0, 0, 0 });
             this.numericAge.Name = "numericAge";
             this.numericAge.Size = new System.Drawing.Size(220, 22);
             this.numericAge.TabIndex = 10;
-
             // numericRoom
             this.numericRoom.Location = new System.Drawing.Point(140, 160);
             this.numericRoom.Maximum = new decimal(new int[] { 9999, 0, 0, 0 });
             this.numericRoom.Name = "numericRoom";
             this.numericRoom.Size = new System.Drawing.Size(220, 22);
             this.numericRoom.TabIndex = 11;
-
             // numericBalance
             this.numericBalance.Location = new System.Drawing.Point(140, 195);
             this.numericBalance.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
@@ -158,14 +141,13 @@
             this.numericBalance.Name = "numericBalance";
             this.numericBalance.Size = new System.Drawing.Size(220, 22);
             this.numericBalance.TabIndex = 12;
-
-            // numericHealth
-            this.numericHealth.Location = new System.Drawing.Point(140, 230);
-            this.numericHealth.Maximum = new decimal(new int[] { 100, 0, 0, 0 });
-            this.numericHealth.Name = "numericHealth";
-            this.numericHealth.Size = new System.Drawing.Size(220, 22);
-            this.numericHealth.TabIndex = 13;
-
+            // textBoxHealth
+            this.textBoxHealth.Location = new System.Drawing.Point(140, 230);
+            this.textBoxHealth.Name = "textBoxHealth";
+            this.textBoxHealth.ReadOnly = true;
+            this.textBoxHealth.Size = new System.Drawing.Size(220, 22);
+            this.textBoxHealth.TabIndex = 13;
+            this.textBoxHealth.TabStop = false;
             // labelWarnings
             this.labelWarnings.AutoSize = true;
             this.labelWarnings.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
@@ -174,7 +156,6 @@
             this.labelWarnings.Size = new System.Drawing.Size(130, 18);
             this.labelWarnings.TabIndex = 14;
             this.labelWarnings.Text = "Предупреждения";
-
             // labelWarningType
             this.labelWarningType.AutoSize = true;
             this.labelWarningType.Location = new System.Drawing.Point(20, 315);
@@ -182,14 +163,12 @@
             this.labelWarningType.Size = new System.Drawing.Size(37, 16);
             this.labelWarningType.TabIndex = 15;
             this.labelWarningType.Text = "Тип:";
-
             // comboBoxWarningType
             this.comboBoxWarningType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxWarningType.Location = new System.Drawing.Point(140, 312);
             this.comboBoxWarningType.Name = "comboBoxWarningType";
             this.comboBoxWarningType.Size = new System.Drawing.Size(220, 24);
             this.comboBoxWarningType.TabIndex = 16;
-
             // labelWarningMessage
             this.labelWarningMessage.AutoSize = true;
             this.labelWarningMessage.Location = new System.Drawing.Point(20, 350);
@@ -197,13 +176,11 @@
             this.labelWarningMessage.Size = new System.Drawing.Size(82, 16);
             this.labelWarningMessage.TabIndex = 17;
             this.labelWarningMessage.Text = "Сообщение:";
-
             // textBoxWarningMessage
             this.textBoxWarningMessage.Location = new System.Drawing.Point(140, 347);
             this.textBoxWarningMessage.Name = "textBoxWarningMessage";
             this.textBoxWarningMessage.Size = new System.Drawing.Size(220, 22);
             this.textBoxWarningMessage.TabIndex = 18;
-
             // buttonAddWarning
             this.buttonAddWarning.Location = new System.Drawing.Point(380, 312);
             this.buttonAddWarning.Name = "buttonAddWarning";
@@ -212,7 +189,6 @@
             this.buttonAddWarning.Text = "Добавить";
             this.buttonAddWarning.UseVisualStyleBackColor = true;
             this.buttonAddWarning.Click += new System.EventHandler(this.buttonAddWarning_Click);
-
             // listBoxWarnings
             this.listBoxWarnings.FormattingEnabled = true;
             this.listBoxWarnings.ItemHeight = 16;
@@ -220,7 +196,6 @@
             this.listBoxWarnings.Name = "listBoxWarnings";
             this.listBoxWarnings.Size = new System.Drawing.Size(320, 84);
             this.listBoxWarnings.TabIndex = 20;
-
             // buttonDeleteWarning
             this.buttonDeleteWarning.Location = new System.Drawing.Point(380, 440);
             this.buttonDeleteWarning.Name = "buttonDeleteWarning";
@@ -229,7 +204,6 @@
             this.buttonDeleteWarning.Text = "Удалить";
             this.buttonDeleteWarning.UseVisualStyleBackColor = true;
             this.buttonDeleteWarning.Click += new System.EventHandler(this.buttonDeleteWarning_Click);
-
             // labelIllnesses
             this.labelIllnesses.AutoSize = true;
             this.labelIllnesses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
@@ -238,7 +212,6 @@
             this.labelIllnesses.Size = new System.Drawing.Size(160, 18);
             this.labelIllnesses.TabIndex = 22;
             this.labelIllnesses.Text = "Болезни и лечение";
-
             // labelIllness
             this.labelIllness.AutoSize = true;
             this.labelIllness.Location = new System.Drawing.Point(20, 535);
@@ -246,14 +219,12 @@
             this.labelIllness.Size = new System.Drawing.Size(62, 16);
             this.labelIllness.TabIndex = 23;
             this.labelIllness.Text = "Болезнь:";
-
             // comboBoxIllness
             this.comboBoxIllness.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxIllness.Location = new System.Drawing.Point(140, 532);
             this.comboBoxIllness.Name = "comboBoxIllness";
             this.comboBoxIllness.Size = new System.Drawing.Size(220, 24);
             this.comboBoxIllness.TabIndex = 24;
-
             // labelTreatment
             this.labelTreatment.AutoSize = true;
             this.labelTreatment.Location = new System.Drawing.Point(20, 570);
@@ -261,13 +232,11 @@
             this.labelTreatment.Size = new System.Drawing.Size(62, 16);
             this.labelTreatment.TabIndex = 25;
             this.labelTreatment.Text = "Лечение:";
-
             // textBoxTreatment
             this.textBoxTreatment.Location = new System.Drawing.Point(140, 567);
             this.textBoxTreatment.Name = "textBoxTreatment";
             this.textBoxTreatment.Size = new System.Drawing.Size(220, 22);
             this.textBoxTreatment.TabIndex = 26;
-
             // buttonAddIllness
             this.buttonAddIllness.Location = new System.Drawing.Point(380, 532);
             this.buttonAddIllness.Name = "buttonAddIllness";
@@ -276,7 +245,6 @@
             this.buttonAddIllness.Text = "Добавить";
             this.buttonAddIllness.UseVisualStyleBackColor = true;
             this.buttonAddIllness.Click += new System.EventHandler(this.buttonAddIllness_Click);
-
             // listBoxIllnesses
             this.listBoxIllnesses.FormattingEnabled = true;
             this.listBoxIllnesses.ItemHeight = 16;
@@ -284,7 +252,6 @@
             this.listBoxIllnesses.Name = "listBoxIllnesses";
             this.listBoxIllnesses.Size = new System.Drawing.Size(320, 84);
             this.listBoxIllnesses.TabIndex = 28;
-
             // buttonDeleteIllness
             this.buttonDeleteIllness.Location = new System.Drawing.Point(380, 660);
             this.buttonDeleteIllness.Name = "buttonDeleteIllness";
@@ -293,7 +260,6 @@
             this.buttonDeleteIllness.Text = "Удалить";
             this.buttonDeleteIllness.UseVisualStyleBackColor = true;
             this.buttonDeleteIllness.Click += new System.EventHandler(this.buttonDeleteIllness_Click);
-
             // buttonSave
             this.buttonSave.Location = new System.Drawing.Point(20, 720);
             this.buttonSave.Name = "buttonSave";
@@ -302,7 +268,6 @@
             this.buttonSave.Text = "Сохранить";
             this.buttonSave.UseVisualStyleBackColor = true;
             this.buttonSave.Click += new System.EventHandler(this.buttonSave_Click);
-
             // buttonCancel
             this.buttonCancel.Location = new System.Drawing.Point(500, 720);
             this.buttonCancel.Name = "buttonCancel";
@@ -311,7 +276,6 @@
             this.buttonCancel.Text = "Отмена";
             this.buttonCancel.UseVisualStyleBackColor = true;
             this.buttonCancel.Click += new System.EventHandler(this.buttonCancel_Click);
-
             // ResidentRedactionForm
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -329,7 +293,7 @@
             this.Controls.Add(this.numericAge);
             this.Controls.Add(this.numericRoom);
             this.Controls.Add(this.numericBalance);
-            this.Controls.Add(this.numericHealth);
+            this.Controls.Add(this.textBoxHealth);
             this.Controls.Add(this.labelWarnings);
             this.Controls.Add(this.labelWarningType);
             this.Controls.Add(this.comboBoxWarningType);
@@ -348,18 +312,18 @@
             this.Controls.Add(this.buttonDeleteIllness);
             this.Controls.Add(this.buttonSave);
             this.Controls.Add(this.buttonCancel);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.MinimizeBox = true;
             this.Name = "ResidentRedactionForm";
             this.Text = "Житель";
             ((System.ComponentModel.ISupportInitialize)(this.numericAge)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericRoom)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericBalance)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericHealth)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
         }
-
         #endregion
-
         private System.Windows.Forms.Label labelFirstName;
         private System.Windows.Forms.Label labelLastName;
         private System.Windows.Forms.Label labelPatronymic;
@@ -379,7 +343,7 @@
         private System.Windows.Forms.NumericUpDown numericAge;
         private System.Windows.Forms.NumericUpDown numericRoom;
         private System.Windows.Forms.NumericUpDown numericBalance;
-        private System.Windows.Forms.NumericUpDown numericHealth;
+        private System.Windows.Forms.TextBox textBoxHealth;
         private System.Windows.Forms.ComboBox comboBoxWarningType;
         private System.Windows.Forms.TextBox textBoxWarningMessage;
         private System.Windows.Forms.ListBox listBoxWarnings;

@@ -18,7 +18,6 @@ namespace EldersResidence
     public partial class DebtorsForm : Form
     {
         private readonly Logic _logic;
-
         /// <summary>
         /// Создаёт форму должников.
         /// </summary>
@@ -28,7 +27,6 @@ namespace EldersResidence
             InitializeComponent();
             _logic = logic;
         }
-
         /// <summary>
         /// При открытии формы заполняет таблицу должниками.
         /// </summary>
@@ -36,7 +34,6 @@ namespace EldersResidence
         {
             RefreshGrid();
         }
-
         /// <summary>
         /// Обновляет данные в таблице.
         /// </summary>
@@ -44,7 +41,6 @@ namespace EldersResidence
         {
             dataGridViewDebtors.Rows.Clear();
             List<Resident> debtors = _logic.GetDebtors();
-
             for (int i = 0; i < debtors.Count; i++)
             {
                 ResidentParams rp = debtors[i].ResidentParams;
@@ -57,13 +53,16 @@ namespace EldersResidence
                     rp.Balance);
             }
         }
-
         /// <summary>
         /// Закрывает форму.
         /// </summary>
         private void buttonBack_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+        private void labelTitle_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

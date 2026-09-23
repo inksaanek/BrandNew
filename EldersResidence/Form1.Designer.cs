@@ -16,9 +16,7 @@
             }
             base.Dispose(disposing);
         }
-
         #region Код, автоматически созданный конструктором форм Windows
-
         /// <summary>
         /// Требуемый метод для поддержки конструктора — не изменяйте 
         /// содержимое этого метода с помощью редактора кода.
@@ -38,11 +36,11 @@
             // 
             this.labelTitle.AutoSize = true;
             this.labelTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.labelTitle.Location = new System.Drawing.Point(220, 30);
+            this.labelTitle.Location = new System.Drawing.Point(287, 36);
             this.labelTitle.Name = "labelTitle";
-            this.labelTitle.Size = new System.Drawing.Size(410, 29);
+            this.labelTitle.Size = new System.Drawing.Size(218, 29);
             this.labelTitle.TabIndex = 0;
-            this.labelTitle.Text = "Дом престарелых — главное меню";
+            this.labelTitle.Text = "Дом престарелых";
             // 
             // buttonResidents
             // 
@@ -90,7 +88,7 @@
             this.buttonChargeAll.Name = "buttonChargeAll";
             this.buttonChargeAll.Size = new System.Drawing.Size(340, 45);
             this.buttonChargeAll.TabIndex = 5;
-            this.buttonChargeAll.Text = "Списать аренду за день у всех";
+            this.buttonChargeAll.Text = "Списать аренду за день";
             this.buttonChargeAll.UseVisualStyleBackColor = true;
             this.buttonChargeAll.Click += new System.EventHandler(this.buttonChargeAll_Click);
             // 
@@ -116,15 +114,15 @@
             this.Controls.Add(this.buttonDebtors);
             this.Controls.Add(this.buttonChargeAll);
             this.Controls.Add(this.buttonExit);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "Form1";
             this.Text = "Дом престарелых";
             this.ResumeLayout(false);
             this.PerformLayout();
 
         }
-
         #endregion
-
         private System.Windows.Forms.Label labelTitle;
         private System.Windows.Forms.Button buttonResidents;
         private System.Windows.Forms.Button buttonIll;
@@ -134,4 +132,3 @@
         private System.Windows.Forms.Button buttonExit;
     }
 }
-

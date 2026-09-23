@@ -3,7 +3,6 @@
     partial class ViolatorsForm
     {
         private System.ComponentModel.IContainer components = null;
-
         /// <summary>
         /// Освободить все используемые ресурсы.
         /// </summary>
@@ -16,9 +15,7 @@
             }
             base.Dispose(disposing);
         }
-
         #region Код, автоматически созданный конструктором форм Windows
-
         /// <summary>
         /// Требуемый метод для поддержки конструктора — не изменяйте 
         /// содержимое этого метода с помощью редактора кода.
@@ -53,12 +50,12 @@
             this.comboBoxType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxType.Location = new System.Drawing.Point(140, 22);
             this.comboBoxType.Name = "comboBoxType";
-            this.comboBoxType.Size = new System.Drawing.Size(220, 24);
+            this.comboBoxType.Size = new System.Drawing.Size(280, 24);
             this.comboBoxType.TabIndex = 1;
             // 
             // buttonSearch
             // 
-            this.buttonSearch.Location = new System.Drawing.Point(380, 20);
+            this.buttonSearch.Location = new System.Drawing.Point(440, 20);
             this.buttonSearch.Name = "buttonSearch";
             this.buttonSearch.Size = new System.Drawing.Size(150, 30);
             this.buttonSearch.TabIndex = 2;
@@ -132,7 +129,7 @@
             // 
             // colWarnings
             // 
-            this.colWarnings.HeaderText = "Предупреждений";
+            this.colWarnings.HeaderText = "Предупреждения";
             this.colWarnings.MinimumWidth = 6;
             this.colWarnings.Name = "colWarnings";
             this.colWarnings.ReadOnly = true;
@@ -140,7 +137,7 @@
             // 
             // buttonBack
             // 
-            this.buttonBack.Location = new System.Drawing.Point(494, 476);
+            this.buttonBack.Location = new System.Drawing.Point(494, 488);
             this.buttonBack.Name = "buttonBack";
             this.buttonBack.Size = new System.Drawing.Size(180, 45);
             this.buttonBack.TabIndex = 4;
@@ -152,22 +149,21 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(688, 561);
+            this.ClientSize = new System.Drawing.Size(691, 561);
             this.Controls.Add(this.labelType);
             this.Controls.Add(this.comboBoxType);
             this.Controls.Add(this.buttonSearch);
             this.Controls.Add(this.dataGridViewViolators);
             this.Controls.Add(this.buttonBack);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "ViolatorsForm";
             this.Text = "Нарушители";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewViolators)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
-
         #endregion
-
         private System.Windows.Forms.Label labelType;
         private System.Windows.Forms.ComboBox comboBoxType;
         private System.Windows.Forms.Button buttonSearch;
