@@ -21,8 +21,7 @@ namespace Model
         {
             DisciplinaryOffense,
             AntiSanitation,
-            NULL,
-            ANY
+            NULL
         }
         public string Message { get; set; }
         public WarningType warningType { get; set; }

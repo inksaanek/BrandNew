@@ -13,6 +13,16 @@ namespace BusinessLogical
         public List<Resident> Residents { get; private set; } = new List<Resident>();
         public string ExitMessage { get; private set; }
         public int MAX_COST_PER_DAY { get; set; } = 1000;
+        Dictionary<string, uint> illnesses = new Dictionary<string, uint>()
+            {
+                { "Простуда", 5 },
+                { "Грипп", 10 },
+                { "Давление", 15 },
+                { "Диабет", 60 },
+                { "Артрит", 50 },
+                { "Слабоумие", 2 },
+                { "Аритмия", 30 }
+            };
 
         /// <summary>
         /// очистить сообщение для вывода
@@ -264,15 +274,15 @@ namespace BusinessLogical
                     try
                     {
                         string unprocessedWarning = (string)value;
-                        string[] wn = unprocessedWarning.Split('*');
-                        string warningType = wn[0];
-                        string warningMessage = wn[1];
                         if (unprocessedWarning.ToLower() == "reset")
                         {
                             Residents[residentIndex].ResidentParams.Warnings.Clear();
                             return;
                         }
-                        else if (warningMessage.EndsWith("-1"))
+                        string[] wn = unprocessedWarning.Split('*');
+                        string warningType = wn[0];
+                        string warningMessage = wn[1];
+                        if (warningMessage.EndsWith("-1"))
                         {
                             try
                             {
@@ -310,20 +320,23 @@ namespace BusinessLogical
                     try
                     {
                         string unprocessedhealthPrescription = (string)value;
-                        string[] hep = unprocessedhealthPrescription.Split('*');
-                        string illness = hep[0];
-                        string prescription = hep[1];
                         if (unprocessedhealthPrescription.ToLower() == "reset")
                         {
                             Residents[residentIndex].ResidentParams.HealthPrescriptions.Clear();
+                            Residents[residentIndex].ResidentParams.Health = 100;
+                            ExitMessage = $"Успешно удалены болезни у {Residents[residentIndex].ResidentParams.FirstName}";
                             return;
                         }
-                        else if (prescription.EndsWith("-1"))
+                        string[] hep = unprocessedhealthPrescription.Split('*');
+                        string illness = hep[0];
+                        string prescription = hep[1];
+                        if (prescription.EndsWith("-1"))
                         {
                             try
                             {
                                 Residents[residentIndex].ResidentParams.HealthPrescriptions.Remove(illness);
-                                ExitMessage = $"Успешно удалено предупреждение {illness} у {Residents[residentIndex].ResidentParams.FirstName}";
+                                ExitMessage = $"Успешно удалена болезнь {illness} у {Residents[residentIndex].ResidentParams.FirstName}";
+                                ChangeHealthBasedOnIllness(residentIndex, illness, true);
                             }
                             catch (Exception nEx)
                             {
@@ -339,6 +352,7 @@ namespace BusinessLogical
                                 {
                                     Residents[residentIndex].ResidentParams.HealthPrescriptions.Add(illness, prescription);
                                     ExitMessage = $"Успешно добавлена болезнь {illness} у {Residents[residentIndex].ResidentParams.FirstName} и успешно предписаны пути лечения";
+                                    ChangeHealthBasedOnIllness(residentIndex, illness, false);
                                 }
                             }
                             catch (Exception nEx)
@@ -404,24 +418,15 @@ namespace BusinessLogical
         }
 
         /// <summary>
-        /// Выдает список нарушителей (по стандарту функция выдает список без выборки по типу проступка
+        /// Выдает список нарушителей по типу предупеждения
         /// </summary>
-        /// <param name="warningType">Тип предупреждения, по которому выбирать. ANY отвечает за выбор не по типу, а по общему количеству проступков (MAX_AMOUNT_OF_WARNINGS)</param>
-        /// <returns></returns>
-        public List<Resident> GetRuleViolators(Warning.WarningType warningType = Warning.WarningType.ANY)
+        /// <param name="warningType">Тип предупреждения, по которому выбирать</param>
+        /// <returns>Список нарушителей</returns>
+        public List<Resident> GetRuleViolators(Warning.WarningType warningType)
         {
             List<Resident> RuleViolators = new List<Resident>();
             switch (warningType)
             {
-                case Warning.WarningType.ANY:
-                    foreach (Resident resident in Residents)
-                    {
-                        if (resident.ResidentParams.Warnings.Count >= ResidentParams.MAX_AMOUNT_OF_WARNINGS)
-                        {
-                            RuleViolators.Add(resident);
-                        }
-                    }
-                    break;
                 case Warning.WarningType.AntiSanitation:
                     foreach (Resident resident in Residents)
                     {
@@ -451,6 +456,42 @@ namespace BusinessLogical
         }
 
         /// <summary>
+        /// Выдает список нарушителей по конкретному числу нарушений
+        /// </summary>
+        /// <param name="amount">Число нарушений</param>
+        /// <returns>Список нарушителей</returns>
+        public List<Resident> GetRuleViolators(int amount)
+        {
+            List<Resident> RuleViolators = new List<Resident>();
+            foreach (Resident resident in Residents)
+            {
+                if (resident.ResidentParams.Warnings.Count >= amount)
+                {
+                    RuleViolators.Add(resident);
+                }
+            }
+            return RuleViolators;
+        }
+
+        /// <summary>
+        /// Выдает список нарушителей по числу нарушений MAX_AMOUNT_OF_WARNINGS
+        /// </summary>
+        /// <param name="amount">Число нарушений</param>
+        /// <returns>Список нарушителей</returns>
+        public List<Resident> GetRuleViolators()
+        {
+            List<Resident> RuleViolators = new List<Resident>();
+            foreach (Resident resident in Residents)
+            {
+                if (resident.ResidentParams.Warnings.Count >= ResidentParams.MAX_AMOUNT_OF_WARNINGS)
+                {
+                    RuleViolators.Add(resident);
+                }
+            }
+            return RuleViolators;
+        }
+
+        /// <summary>
         /// Выдает список должников
         /// </summary>
         public List<Resident> GetDebtors()
@@ -461,6 +502,40 @@ namespace BusinessLogical
                 if (resident.ResidentParams.Balance < 0) { Debtors.Add(resident); }
             }
             return Debtors;
+        }
+
+        /// <summary>
+        /// Вычесть сумму оплаты за один день у каждого жителя
+        /// </summary>
+        public void ChargeDaily()
+        {
+            if (Residents.Count == 0) { ExitMessage = "Ошибка: жители отсутствуют"; return; }
+            foreach (Resident resident in Residents)
+            {
+                resident.ResidentParams.Balance -= MAX_COST_PER_DAY;
+            }
+            ExitMessage = $"Успешно списано {MAX_COST_PER_DAY} рублей у {Residents.Count} жителей";
+        }
+
+        private void ChangeHealthBasedOnIllness(int residentIndex, string illnessName, bool incrementHealth)
+        {
+            if (Residents[residentIndex].ResidentParams.Health < 5)
+            {
+                Residents[residentIndex].ResidentParams.Health = 1;
+                ExitMessage = "";
+                return; 
+            }
+            if (!incrementHealth)
+            {
+                int amount = (int)illnesses[illnessName];
+                int newHealth = (int)Residents[residentIndex].ResidentParams.Health - amount;
+                if (newHealth <= 0) { Residents[residentIndex].ResidentParams.Health = 0; }
+                else { Residents[residentIndex].ResidentParams.Health -= (uint)amount; }
+            }
+            else
+            {
+                Residents[residentIndex].ResidentParams.Health += illnesses[illnessName];
+            }
         }
     }
 }
