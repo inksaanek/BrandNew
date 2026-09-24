@@ -10,3 +10,16 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\ob
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersCo.95AD0E49.Up2Date
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.exe.config
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.exe
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\BusinessLogical.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Model.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\BusinessLogical.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Model.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.csproj.AssemblyReference.cache
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.exe.config
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersCo.95AD0E49.Up2Date
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.exe
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.pdb

@@ -27,7 +27,6 @@ namespace BusinessLogical
         /// <summary>
         /// очистить сообщение для вывода
         /// </summary>
-        [Obsolete]
         public void ResetExitMessage() { ExitMessage = ""; }
 
         /// <summary>

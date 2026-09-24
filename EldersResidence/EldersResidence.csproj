@@ -111,6 +111,9 @@
     <EmbeddedResource Include="ResidentForm.resx">
       <DependentUpon>ResidentForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ResidentRedactionForm.resx">
+      <DependentUpon>ResidentRedactionForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ResidentsList.resx">
       <DependentUpon>ResidentsList.cs</DependentUpon>
     </EmbeddedResource>
@@ -139,6 +142,14 @@
       <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
       <Name>Model</Name>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Sounds\here comes the money.wav">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\money2.wav">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

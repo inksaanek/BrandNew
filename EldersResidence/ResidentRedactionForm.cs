@@ -33,6 +33,16 @@ namespace EldersResidence
             if (resident == null)
             {
                 this.Text = "Добавление жителя";
+                WarningsPanel.Visible = false;
+                IllnessesPanel.Visible = false;
+                labelHealth.Visible = false;
+                textBoxHealth.Visible = false;
+                buttonSave.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 30);
+                buttonSave.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonSave.Size.Height);
+                buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 75);
+                buttonCancel.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonCancel.Size.Height);
+                this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
+                this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
             }
             else
             {
@@ -51,8 +61,8 @@ namespace EldersResidence
         private void FillWarningsCombo()
         {
             comboBoxWarningType.Items.Clear();
-            comboBoxWarningType.Items.Add(Warning.WarningType.DisciplinaryOffense);
-            comboBoxWarningType.Items.Add(Warning.WarningType.AntiSanitation);
+            comboBoxWarningType.Items.Add("Дисциплинарные нарушения");
+            comboBoxWarningType.Items.Add("Антисанитария");
             comboBoxWarningType.SelectedIndex = 0;
         }
         /// <summary>
@@ -99,7 +109,15 @@ namespace EldersResidence
             for (int i = 0; i < _resident.ResidentParams.Warnings.Count; i++)
             {
                 Warning warning = _resident.ResidentParams.Warnings[i];
-                listBoxWarnings.Items.Add(warning.warningType.ToString() + "*" + warning.Message);
+                if (warning.warningType == Warning.WarningType.DisciplinaryOffense)
+                {
+                    listBoxWarnings.Items.Add("Дисциплинарный проступок: " + warning.Message);
+                }
+                else if (warning.warningType == Warning.WarningType.AntiSanitation)
+                {
+                    listBoxWarnings.Items.Add("Антисанитария: " + warning.Message);
+                }
+                    
             }
         }
         /// <summary>
@@ -204,6 +222,7 @@ namespace EldersResidence
                 return;
             }
             string type = comboBoxWarningType.SelectedItem.ToString();
+            if (type == "Дисциплинарные нарушения") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; } else if (type == "Антисанитария") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; }
             string value = type + "*" + textBoxWarningMessage.Text;
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
@@ -220,7 +239,7 @@ namespace EldersResidence
             {
                 return;
             }
-            string value = listBoxWarnings.SelectedItem.ToString() + "-1";
+            string value = listBoxWarnings.SelectedItem.ToString().Replace("Дисциплинарный проступок: ", "DisciplinaryOffense*").Replace("Антисанитария: ", "AntiSanitation*") + "-1";
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();

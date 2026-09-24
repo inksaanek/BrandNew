@@ -38,3 +38,7 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersRe.1737
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.exe
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.IllnessForm.resources
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.IllnessForm.resources
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentRedactionForm.resources
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\here comes the money.wav
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\money2.wav
