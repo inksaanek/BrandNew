@@ -25,6 +25,7 @@ namespace EldersResidence
         public ViolatorsForm(Logic logic)
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
             FillTypesCombo();
         }
@@ -87,6 +88,34 @@ namespace EldersResidence
         private void buttonBack_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void RemoveRuleViolatorsButton_Click(object sender, EventArgs e)
+        {
+            List<Resident> ruleViolators = _logic.GetRuleViolators();
+            foreach (Resident ruleViolator in ruleViolators)
+            {
+                _logic.DeleteResident(ruleViolator);
+            }
+            if (ruleViolators.Count > 0) { MessageBox.Show("Все нарушители успешно выселены!"); } else { MessageBox.Show("Нарушителей нет!"); }
+            RefreshGrid();
+        }
+
+        private void RefreshGrid()
+        {
+            dataGridViewViolators.Rows.Clear();
+            List<Resident> ruleViolators = _logic.GetRuleViolators();
+            for (int i = 0; i < ruleViolators.Count; i++)
+            {
+                ResidentParams rp = ruleViolators[i].ResidentParams;
+                dataGridViewViolators.Rows.Add(
+                    rp.FirstName,
+                    rp.LastName,
+                    rp.Patronymic,
+                    rp.Age,
+                    rp.RoomNumber,
+                    rp.Balance);
+            }
         }
     }
 }

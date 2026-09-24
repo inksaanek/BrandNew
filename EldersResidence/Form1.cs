@@ -28,7 +28,7 @@ namespace EldersResidence
         public Form1(Logic logic)
         {
             InitializeComponent();
-            
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
         /// <summary>
@@ -70,9 +70,12 @@ namespace EldersResidence
         {
             _logic.ChargeDaily();
             soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "here comes the money.wav");
-            soundPlayer.PlaySync();
-            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "money2.wav");
-            soundPlayer.Play();
+            if (!_logic.ExitMessage.StartsWith("Ошибка"))
+            {
+                soundPlayer.PlaySync();
+                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "money2.wav");
+                soundPlayer.Play();
+            }
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
         }

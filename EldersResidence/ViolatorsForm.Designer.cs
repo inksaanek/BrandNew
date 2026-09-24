@@ -22,6 +22,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ViolatorsForm));
             this.labelType = new System.Windows.Forms.Label();
             this.comboBoxType = new System.Windows.Forms.ComboBox();
             this.buttonSearch = new System.Windows.Forms.Button();
@@ -33,6 +34,7 @@
             this.colRoom = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colWarnings = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.buttonBack = new System.Windows.Forms.Button();
+            this.RemoveRuleViolatorsButton = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewViolators)).BeginInit();
             this.SuspendLayout();
             // 
@@ -55,19 +57,23 @@
             // 
             // buttonSearch
             // 
-            this.buttonSearch.Location = new System.Drawing.Point(440, 20);
+            this.buttonSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(222)))), ((int)(((byte)(235)))));
+            this.buttonSearch.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonSearch.Location = new System.Drawing.Point(711, 12);
             this.buttonSearch.Name = "buttonSearch";
-            this.buttonSearch.Size = new System.Drawing.Size(150, 30);
+            this.buttonSearch.Size = new System.Drawing.Size(180, 44);
             this.buttonSearch.TabIndex = 2;
             this.buttonSearch.Text = "Найти";
-            this.buttonSearch.UseVisualStyleBackColor = true;
+            this.buttonSearch.UseVisualStyleBackColor = false;
             this.buttonSearch.Click += new System.EventHandler(this.buttonSearch_Click);
             // 
             // dataGridViewViolators
             // 
             this.dataGridViewViolators.AllowUserToAddRows = false;
             this.dataGridViewViolators.AllowUserToDeleteRows = false;
+            this.dataGridViewViolators.AllowUserToResizeColumns = false;
             this.dataGridViewViolators.AllowUserToResizeRows = false;
+            this.dataGridViewViolators.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.dataGridViewViolators.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewViolators.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colFirstName,
@@ -84,7 +90,7 @@
             this.dataGridViewViolators.RowHeadersWidth = 51;
             this.dataGridViewViolators.RowTemplate.Height = 24;
             this.dataGridViewViolators.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridViewViolators.Size = new System.Drawing.Size(654, 400);
+            this.dataGridViewViolators.Size = new System.Drawing.Size(871, 400);
             this.dataGridViewViolators.TabIndex = 3;
             // 
             // colFirstName
@@ -137,31 +143,50 @@
             // 
             // buttonBack
             // 
-            this.buttonBack.Location = new System.Drawing.Point(494, 488);
+            this.buttonBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(222)))), ((int)(((byte)(235)))));
+            this.buttonBack.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonBack.Location = new System.Drawing.Point(711, 490);
             this.buttonBack.Name = "buttonBack";
             this.buttonBack.Size = new System.Drawing.Size(180, 45);
             this.buttonBack.TabIndex = 4;
             this.buttonBack.Text = "Назад";
-            this.buttonBack.UseVisualStyleBackColor = true;
+            this.buttonBack.UseVisualStyleBackColor = false;
             this.buttonBack.Click += new System.EventHandler(this.buttonBack_Click);
+            // 
+            // RemoveRuleViolatorsButton
+            // 
+            this.RemoveRuleViolatorsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(222)))), ((int)(((byte)(235)))));
+            this.RemoveRuleViolatorsButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.RemoveRuleViolatorsButton.Location = new System.Drawing.Point(20, 490);
+            this.RemoveRuleViolatorsButton.Name = "RemoveRuleViolatorsButton";
+            this.RemoveRuleViolatorsButton.Size = new System.Drawing.Size(179, 45);
+            this.RemoveRuleViolatorsButton.TabIndex = 5;
+            this.RemoveRuleViolatorsButton.Text = "Выселить всех";
+            this.RemoveRuleViolatorsButton.UseVisualStyleBackColor = false;
+            this.RemoveRuleViolatorsButton.Click += new System.EventHandler(this.RemoveRuleViolatorsButton_Click);
             // 
             // ViolatorsForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(691, 561);
+            this.BackColor = System.Drawing.Color.AliceBlue;
+            this.ClientSize = new System.Drawing.Size(911, 552);
+            this.Controls.Add(this.RemoveRuleViolatorsButton);
             this.Controls.Add(this.labelType);
             this.Controls.Add(this.comboBoxType);
             this.Controls.Add(this.buttonSearch);
             this.Controls.Add(this.dataGridViewViolators);
             this.Controls.Add(this.buttonBack);
+            this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "ViolatorsForm";
-            this.Text = "Нарушители";
+            this.Text = "Автономная база данных: Нарушители";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewViolators)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
         #endregion
         private System.Windows.Forms.Label labelType;
@@ -175,5 +200,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colRoom;
         private System.Windows.Forms.DataGridViewTextBoxColumn colWarnings;
         private System.Windows.Forms.Button buttonBack;
+        private System.Windows.Forms.Button RemoveRuleViolatorsButton;
     }
 }

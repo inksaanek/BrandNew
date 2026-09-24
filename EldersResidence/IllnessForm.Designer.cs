@@ -22,6 +22,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(IllnessForm));
             this.labelIllness = new System.Windows.Forms.Label();
             this.comboBoxIllness = new System.Windows.Forms.ComboBox();
             this.buttonSearch = new System.Windows.Forms.Button();
@@ -47,6 +48,7 @@
             // 
             // comboBoxIllness
             // 
+            this.comboBoxIllness.BackColor = System.Drawing.Color.White;
             this.comboBoxIllness.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxIllness.Location = new System.Drawing.Point(100, 22);
             this.comboBoxIllness.Name = "comboBoxIllness";
@@ -55,19 +57,22 @@
             // 
             // buttonSearch
             // 
-            this.buttonSearch.Location = new System.Drawing.Point(340, 20);
+            this.buttonSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(222)))), ((int)(((byte)(235)))));
+            this.buttonSearch.Location = new System.Drawing.Point(459, 12);
             this.buttonSearch.Name = "buttonSearch";
-            this.buttonSearch.Size = new System.Drawing.Size(150, 30);
+            this.buttonSearch.Size = new System.Drawing.Size(180, 46);
             this.buttonSearch.TabIndex = 2;
             this.buttonSearch.Text = "Найти";
-            this.buttonSearch.UseVisualStyleBackColor = true;
+            this.buttonSearch.UseVisualStyleBackColor = false;
             this.buttonSearch.Click += new System.EventHandler(this.buttonSearch_Click);
             // 
             // dataGridViewIll
             // 
             this.dataGridViewIll.AllowUserToAddRows = false;
             this.dataGridViewIll.AllowUserToDeleteRows = false;
+            this.dataGridViewIll.AllowUserToResizeColumns = false;
             this.dataGridViewIll.AllowUserToResizeRows = false;
+            this.dataGridViewIll.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.dataGridViewIll.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewIll.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colFirstName,
@@ -84,7 +89,7 @@
             this.dataGridViewIll.RowHeadersWidth = 51;
             this.dataGridViewIll.RowTemplate.Height = 24;
             this.dataGridViewIll.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridViewIll.Size = new System.Drawing.Size(613, 400);
+            this.dataGridViewIll.Size = new System.Drawing.Size(814, 400);
             this.dataGridViewIll.TabIndex = 3;
             // 
             // colFirstName
@@ -137,28 +142,31 @@
             // 
             // buttonBack
             // 
-            this.buttonBack.Location = new System.Drawing.Point(452, 495);
+            this.buttonBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(222)))), ((int)(((byte)(235)))));
+            this.buttonBack.Location = new System.Drawing.Point(654, 12);
             this.buttonBack.Name = "buttonBack";
             this.buttonBack.Size = new System.Drawing.Size(180, 45);
             this.buttonBack.TabIndex = 4;
             this.buttonBack.Text = "Назад";
-            this.buttonBack.UseVisualStyleBackColor = true;
+            this.buttonBack.UseVisualStyleBackColor = false;
             this.buttonBack.Click += new System.EventHandler(this.buttonBack_Click);
             // 
             // IllnessForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(644, 561);
+            this.BackColor = System.Drawing.Color.AliceBlue;
+            this.ClientSize = new System.Drawing.Size(853, 484);
             this.Controls.Add(this.labelIllness);
             this.Controls.Add(this.comboBoxIllness);
             this.Controls.Add(this.buttonSearch);
             this.Controls.Add(this.dataGridViewIll);
             this.Controls.Add(this.buttonBack);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "IllnessForm";
-            this.Text = "Больные";
+            this.Text = "Автономная база данных: Больные";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewIll)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

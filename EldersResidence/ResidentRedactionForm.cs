@@ -28,6 +28,7 @@ namespace EldersResidence
         public ResidentRedactionForm(Logic logic, Resident resident)
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
             _resident = resident;
             if (resident == null)
@@ -222,7 +223,7 @@ namespace EldersResidence
                 return;
             }
             string type = comboBoxWarningType.SelectedItem.ToString();
-            if (type == "Дисциплинарные нарушения") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; } else if (type == "Антисанитария") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; }
+            if (type == "Дисциплинарные нарушения") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; } else if (type == "Антисанитария") { type = $"{Warning.WarningType.AntiSanitation.ToString()}"; }
             string value = type + "*" + textBoxWarningMessage.Text;
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);

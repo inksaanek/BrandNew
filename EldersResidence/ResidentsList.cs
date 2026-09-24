@@ -25,6 +25,7 @@ namespace EldersResidence
         public ResidentsList(Logic logic)
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
         /// <summary>

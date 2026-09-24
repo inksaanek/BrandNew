@@ -27,6 +27,7 @@ namespace EldersResidence
         public ResidentForm(Logic logic, Resident resident)
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
             _resident = resident;
             this.Text = "Житель: " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName;

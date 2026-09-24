@@ -25,6 +25,7 @@ namespace EldersResidence
         public DebtorsForm(Logic logic)
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
         /// <summary>
@@ -63,6 +64,17 @@ namespace EldersResidence
         private void labelTitle_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void RemoveDebtorsButton_Click(object sender, EventArgs e)
+        {
+            List<Resident> debtors = _logic.GetDebtors();
+            foreach (Resident debtor in debtors)
+            {
+                _logic.DeleteResident(debtor);
+            }
+            if (debtors.Count > 0) { MessageBox.Show("Все должники успешно выселены!"); } else { MessageBox.Show("Должников нет!"); }
+            RefreshGrid();
         }
     }
 }
