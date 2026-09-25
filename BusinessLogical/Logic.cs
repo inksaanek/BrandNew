@@ -405,12 +405,10 @@ namespace BusinessLogical
             List<Resident> IllResidents = new List<Resident>();
             foreach (Resident resident in Residents)
             {
-                if (resident.ResidentParams.Health < ResidentParams.GOOD_HEALTH) 
+                //if (resident.ResidentParams.Health < ResidentParams.GOOD_HEALTH) { IllResidents.Add(resident); }
+                if (resident.ResidentParams.HealthPrescriptions.ContainsKey(illnessName))
                 {
-                    if (resident.ResidentParams.HealthPrescriptions.ContainsKey(illnessName))
-                    {
-                        IllResidents.Add(resident);
-                    }
+                    IllResidents.Add(resident);
                 }
             }
             return IllResidents;

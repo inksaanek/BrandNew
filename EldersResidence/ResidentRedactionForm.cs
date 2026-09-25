@@ -133,7 +133,7 @@ namespace EldersResidence
             }
             foreach (KeyValuePair<string, string> pair in _resident.ResidentParams.HealthPrescriptions)
             {
-                listBoxIllnesses.Items.Add(pair.Key + "*" + pair.Value);
+                listBoxIllnesses.Items.Add(pair.Key + ": " + pair.Value);
             }
         }
         /// <summary>
@@ -279,7 +279,7 @@ namespace EldersResidence
             {
                 return;
             }
-            string value = listBoxIllnesses.SelectedItem.ToString() + "-1";
+            string value = listBoxIllnesses.SelectedItem.ToString().Replace(": ", "*") + "-1";
             _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
