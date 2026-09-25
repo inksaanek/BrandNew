@@ -1,14 +1,16 @@
-﻿using System;
+﻿using BusinessLogical;
+using Model;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
+using System.Media;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using BusinessLogical;
-using Model;
 
 namespace EldersResidence
 {
@@ -18,6 +20,8 @@ namespace EldersResidence
     public partial class ViolatorsForm : Form
     {
         private readonly Logic _logic;
+        string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
+        SoundPlayer soundPlayer = new SoundPlayer();
         /// <summary>
         /// Создаёт форму нарушителей.
         /// </summary>
@@ -97,7 +101,12 @@ namespace EldersResidence
             {
                 _logic.DeleteResident(ruleViolator);
             }
-            if (ruleViolators.Count > 0) { MessageBox.Show("Все нарушители успешно выселены!"); } else { MessageBox.Show("Нарушителей нет!"); }
+            if (ruleViolators.Count > 0) {
+                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
+                soundPlayer.Play();
+                RefreshGrid();
+                MessageBox.Show("Все нарушители успешно выселены!");
+            } else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
             RefreshGrid();
         }
 

@@ -280,6 +280,7 @@
             // 
             // buttonAddWarning
             // 
+            this.buttonAddWarning.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonAddWarning.Location = new System.Drawing.Point(368, 45);
             this.buttonAddWarning.Name = "buttonAddWarning";
             this.buttonAddWarning.Size = new System.Drawing.Size(120, 30);
@@ -290,6 +291,7 @@
             // 
             // buttonDeleteWarning
             // 
+            this.buttonDeleteWarning.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonDeleteWarning.Location = new System.Drawing.Point(368, 173);
             this.buttonDeleteWarning.Name = "buttonDeleteWarning";
             this.buttonDeleteWarning.Size = new System.Drawing.Size(120, 30);
@@ -324,6 +326,7 @@
             // 
             // buttonAddIllness
             // 
+            this.buttonAddIllness.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonAddIllness.Location = new System.Drawing.Point(360, 44);
             this.buttonAddIllness.Name = "buttonAddIllness";
             this.buttonAddIllness.Size = new System.Drawing.Size(120, 30);
@@ -334,6 +337,7 @@
             // 
             // buttonDeleteIllness
             // 
+            this.buttonDeleteIllness.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonDeleteIllness.Location = new System.Drawing.Point(360, 172);
             this.buttonDeleteIllness.Name = "buttonDeleteIllness";
             this.buttonDeleteIllness.Size = new System.Drawing.Size(120, 30);
@@ -344,6 +348,7 @@
             // 
             // buttonSave
             // 
+            this.buttonSave.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonSave.Location = new System.Drawing.Point(20, 720);
             this.buttonSave.Name = "buttonSave";
             this.buttonSave.Size = new System.Drawing.Size(200, 50);
@@ -354,6 +359,7 @@
             // 
             // buttonCancel
             // 
+            this.buttonCancel.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonCancel.Location = new System.Drawing.Point(500, 720);
             this.buttonCancel.Name = "buttonCancel";
             this.buttonCancel.Size = new System.Drawing.Size(200, 50);

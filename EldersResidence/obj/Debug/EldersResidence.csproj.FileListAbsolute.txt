@@ -42,3 +42,4 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResiden
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentRedactionForm.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\here comes the money.wav
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\money2.wav
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\yay.wav
