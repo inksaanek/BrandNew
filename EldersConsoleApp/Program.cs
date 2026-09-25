@@ -1,10 +1,12 @@
-﻿using System;
+﻿using BusinessLogical;
+using Model;
+using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
+using System.Media;
 using System.Text;
 using System.Threading.Tasks;
-using BusinessLogical;
-using Model;
 
 namespace EldersConsoleApp
 {
@@ -260,8 +262,8 @@ namespace EldersConsoleApp
         static void AddWarning(Resident resident)
         {
             List<string> types = new List<string>();
-            types.Add("DisciplinaryOffense");
-            types.Add("AntiSanitation");
+            types.Add("Дисциплинарные нарушения");
+            types.Add("Антисанитария");
 
             int choice = ShowMenu("Тип предупреждения", types);
             if (choice < 0) return;
@@ -269,7 +271,9 @@ namespace EldersConsoleApp
             string message = AskString("Сообщение: ");
             if (message == "") return;
 
-            string value = types[choice] + "*" + message;
+            string value = "";
+            if (types[choice] == "Дисциплинарные нарушения") { value = "DisciplinaryOffense*" + message; } else if (types[choice] == "Антисанитария") { value = "AntiSanitation*" + message; }
+                
             _logic.UpdateResidentParatemer("warnings", IndexOfResident(resident), value);
             ShowMessage(_logic.ExitMessage);
             _logic.ResetExitMessage();
@@ -434,10 +438,16 @@ namespace EldersConsoleApp
                 ResidentParams rp = violators[i].ResidentParams;
                 lines.Add(rp.LastName + " " + rp.FirstName + " | комната: " + rp.RoomNumber + " | предупреждений: " + rp.Warnings.Count);
             }
+            if (violators.Count > 0) { lines.Add("Выселить всех"); }
             int selected = ShowMenu("Нарушители", lines);
             if (selected < 0) 
             { 
                 return; 
+            }
+            if (selected == violators.Count)
+            {
+                RemoveResidents(violators);
+                return;
             }
             ResidentCard(violators[selected]);
         }
@@ -458,10 +468,16 @@ namespace EldersConsoleApp
                 ResidentParams rp = debtors[i].ResidentParams;
                 lines.Add(rp.LastName + " " + rp.FirstName + " | комната: " + rp.RoomNumber + " | баланс: " + rp.Balance);
             }
+            if (debtors.Count > 0) { lines.Add("Выселить всех"); }
             int selected = ShowMenu("Должники", lines);
             if (selected < 0) 
             { 
                 return; 
+            }
+            else if (selected == debtors.Count)
+            {
+                RemoveResidents(debtors);
+                return;
             }
             ResidentCard(debtors[selected]);
         }
@@ -527,6 +543,7 @@ namespace EldersConsoleApp
                 }
             }
         }
+
         /// <summary>
         /// Запрашивает подтверждение.
         /// </summary>
@@ -554,13 +571,17 @@ namespace EldersConsoleApp
         /// </summary>
         static string AskString(string prompt)
         {
-            Console.Write(prompt);
-            string s = Console.ReadLine();
-            if (s == null) 
-            { 
-                return ""; 
+            while (true)
+            {
+                Console.Write(prompt);
+                string s = Console.ReadLine();
+                if (s != null && s.Trim() != "")
+                {
+                    return s;
+                }
+                Console.WriteLine("Некорректный ввод");
             }
-            return s;
+            
         }
         /// <summary>
         /// Запрашивает неотрицательное число.
@@ -609,6 +630,22 @@ namespace EldersConsoleApp
                 }
             }
             return -1;
+        }
+
+        static void RemoveResidents(List<Resident> ruleViolators)
+        {
+            foreach (Resident ruleViolator in ruleViolators)
+            {
+                _logic.DeleteResident(ruleViolator);
+            }
+            if (ruleViolators.Count > 0)
+            {
+                Console.WriteLine("Все нарушители успешно выселены!");
+            }
+            else
+            {
+                Console.WriteLine("Нарушителей нет!"); 
+            }
         }
     }
 }
