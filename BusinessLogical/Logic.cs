@@ -10,6 +10,7 @@ namespace BusinessLogical
     public class Logic
     {
         public Logic() { }
+
         public List<Resident> Residents { get; private set; } = new List<Resident>();
         public string ExitMessage { get; private set; }
         public int MAX_COST_PER_DAY { get; set; } = 1000;
@@ -63,10 +64,7 @@ namespace BusinessLogical
         public string ReadResidentParatemers(int residentIndex)
         {
             if (Residents == null)
-            {
-                ExitMessage = "Ошибка чтения: Null список жителей";
-                return ExitMessage;
-            }
+                return "Ошибка чтения: Null список жителей";
 
             if (residentIndex < 0 || residentIndex >= Residents.Count)
             {
@@ -405,7 +403,6 @@ namespace BusinessLogical
             List<Resident> IllResidents = new List<Resident>();
             foreach (Resident resident in Residents)
             {
-                //if (resident.ResidentParams.Health < ResidentParams.GOOD_HEALTH) { IllResidents.Add(resident); }
                 if (resident.ResidentParams.HealthPrescriptions.ContainsKey(illnessName))
                 {
                     IllResidents.Add(resident);
@@ -491,6 +488,7 @@ namespace BusinessLogical
         /// <summary>
         /// Выдает список должников
         /// </summary>
+        /// <returns></returns>
         public List<Resident> GetDebtors()
         {
             List<Resident> Debtors = new List<Resident>();
@@ -513,7 +511,7 @@ namespace BusinessLogical
             }
             ExitMessage = $"Успешно списано {MAX_COST_PER_DAY} рублей у {Residents.Count} жителей";
         }
-
+        ///
         private void ChangeHealthBasedOnIllness(int residentIndex, string illnessName, bool incrementHealth)
         {
             if (Residents[residentIndex].ResidentParams.Health < 5)

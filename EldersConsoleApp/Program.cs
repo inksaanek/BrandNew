@@ -632,13 +632,13 @@ namespace EldersConsoleApp
             return -1;
         }
 
-        static void RemoveResidents(List<Resident> ruleViolators)
+        static void RemoveResidents(List<Resident> residents)
         {
-            foreach (Resident ruleViolator in ruleViolators)
+            foreach (Resident ruleViolator in residents)
             {
                 _logic.DeleteResident(ruleViolator);
             }
-            if (ruleViolators.Count > 0)
+            if (residents.Count > 0)
             {
                 Console.WriteLine("Все нарушители успешно выселены!");
             }

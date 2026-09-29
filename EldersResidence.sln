@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EldersResidence", "EldersResidence\EldersResidence.csproj", "{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLogical", "BusinessLogical\BusinessLogical.csproj", "{3D014FC9-2C8E-42F2-8312-B24760894A0D}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj", "{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccessLayer", "DataAccessLayer\DataAccessLayer.csproj", "{78CF3785-8794-42E5-BB82-7E173695F853}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78CF3785-8794-42E5-BB82-7E173695F853}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78CF3785-8794-42E5-BB82-7E173695F853}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78CF3785-8794-42E5-BB82-7E173695F853}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78CF3785-8794-42E5-BB82-7E173695F853}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
