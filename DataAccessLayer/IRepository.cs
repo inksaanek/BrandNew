@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DataAccessLayer
 {
-    internal interface IRepository
+    internal interface IRepository<T> : IDisposable where T : class
     {
         void Add();
         void Delete();
