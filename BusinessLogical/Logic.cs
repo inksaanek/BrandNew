@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Model;
+using DataAccessLayer;
 
 namespace BusinessLogical
 {
@@ -11,7 +12,9 @@ namespace BusinessLogical
     {
         public Logic() { }
 
-        public List<Resident> Residents { get; private set; } = new List<Resident>();
+        //public List<Resident> Residents { get; private set; } = new List<Resident>();
+        IRepository<Resident> repository = new DapperRepository();
+
         public string ExitMessage { get; private set; }
         public int MAX_COST_PER_DAY { get; set; } = 1000;
         Dictionary<string, uint> illnesses = new Dictionary<string, uint>()
@@ -36,22 +39,25 @@ namespace BusinessLogical
         /// <param name="rp">Параметры, на основе которых создается житель</param>
         public void CreateResident(ResidentParams rp)
         {
-            if (rp == null)
-            {
-                ExitMessage = "Ошибка добавления: Null житель";
-                return;
-            }
             Resident resident = new Resident(rp);
-            try
-            {
-                Residents.Add(resident);
-                ExitMessage = $"Житель {resident.ResidentParams.FirstName} успешно добавлен";
-            }
-            catch (Exception ex)
-            {
-                ExitMessage = $"Ошибка добавления: {ex.Message}";
-                return;
-            }
+            repository.Add(resident);
+            // VVV legacy VVV
+            //if (rp == null)
+            //{
+            //    ExitMessage = "Ошибка добавления: Null житель";
+            //    return;
+            //}
+            //Resident resident = new Resident(rp);
+            //try
+            //{
+            //    Residents.Add(resident);
+            //    ExitMessage = $"Житель {resident.ResidentParams.FirstName} успешно добавлен";
+            //}
+            //catch (Exception ex)
+            //{
+            //    ExitMessage = $"Ошибка добавления: {ex.Message}";
+            //    return;
+            //}
         }
         /// <summary>
         /// R-операция. Прочитать все свойства жителя (житель ищется по его индексу в списке жителей)
@@ -63,28 +69,30 @@ namespace BusinessLogical
         //Идентично для HealthPrescriptions
         public string ReadResidentParatemers(int residentIndex)
         {
-            if (Residents == null)
-                return "Ошибка чтения: Null список жителей";
+            //legacy
+            //if (Residents == null)
+            //    return "Ошибка чтения: Null список жителей";
 
-            if (residentIndex < 0 || residentIndex >= Residents.Count)
-            {
-                ExitMessage = "Ошибка чтения: Неверный индекс жителя";
-                return ExitMessage;
-            }
+            //if (residentIndex < 0 || residentIndex >= Residents.Count)
+            //{
+            //    ExitMessage = "Ошибка чтения: Неверный индекс жителя";
+            //    return ExitMessage;
+            //}
 
-            if (Residents[residentIndex] == null)
-            {
-                ExitMessage = "Ошибка чтения: Null житель";
-                return ExitMessage;
-            }
+            //if (Residents[residentIndex] == null)
+            //{
+            //    ExitMessage = "Ошибка чтения: Null житель";
+            //    return ExitMessage;
+            //}
 
-            Resident resident = Residents[residentIndex];
+            Resident resident = repository.ReadById(residentIndex);
 
-            if (resident.ResidentParams == null)
-            {
-                ExitMessage = "Ошибка чтения: Null параметры жителя";
-                return ExitMessage;
-            }
+
+            //if (resident.ResidentParams == null)
+            //{
+            //    ExitMessage = "Ошибка чтения: Null параметры жителя";
+            //    return ExitMessage;
+            //}
 
             try
             {
@@ -154,24 +162,25 @@ namespace BusinessLogical
         /// <param name="value">Значение (будет произведена распаковка с проверкой)</param>
         public void UpdateResidentParatemer(string parameterName, int residentIndex, object value)
         {
+            Resident resident = repository.ReadById(residentIndex);
+            //legacy
+            //if (Residents[residentIndex] == null)
+            //{
+            //    ExitMessage = "Ошибка записи: Null житель";
+            //    return;
+            //}
 
-            if (Residents[residentIndex] == null)
-            {
-                ExitMessage = "Ошибка записи: Null житель";
-                return;
-            }
+            //if (parameterName == null || parameterName == "")
+            //{
+            //    ExitMessage = "Ошибка записи: Null параметр";
+            //    return;
+            //}
 
-            if (parameterName == null || parameterName == "")
-            {
-                ExitMessage = "Ошибка записи: Null параметр";
-                return;
-            }
-
-            if (value == null)
-            {
-                ExitMessage = "Ошибка записи: Null значение";
-                return;
-            }
+            //if (value == null)
+            //{
+            //    ExitMessage = "Ошибка записи: Null значение";
+            //    return;
+            //}
 
 
             switch (parameterName.ToLower())
@@ -180,8 +189,8 @@ namespace BusinessLogical
                     try
                     {
                         string newFirstName = (string)value;
-                        ExitMessage = $"Успешно изменено имя {Residents[residentIndex].ResidentParams.FirstName} на {newFirstName}";
-                        Residents[residentIndex].ResidentParams.FirstName = newFirstName;
+                        ExitMessage = $"Успешно изменено имя {resident.ResidentParams.FirstName} на {newFirstName}";
+                        resident.ResidentParams.FirstName = newFirstName;
                     }
                     catch (Exception ex)
                     {
@@ -193,8 +202,8 @@ namespace BusinessLogical
                     try
                     {
                         string newLastName = (string)value;
-                        ExitMessage = $"Успешно изменена фамилия {Residents[residentIndex].ResidentParams.FirstName} на {newLastName}";
-                        Residents[residentIndex].ResidentParams.LastName = newLastName;
+                        ExitMessage = $"Успешно изменена фамилия {resident.ResidentParams.FirstName} на {newLastName}";
+                        resident.ResidentParams.LastName = newLastName;
                     }
                     catch (Exception ex)
                     {
@@ -206,8 +215,8 @@ namespace BusinessLogical
                     try
                     {
                         string newPatronymic = (string)value;
-                        ExitMessage = $"Успешно изменено отчество {Residents[residentIndex].ResidentParams.FirstName} на {newPatronymic}";
-                        Residents[residentIndex].ResidentParams.Patronymic = newPatronymic;
+                        ExitMessage = $"Успешно изменено отчество {resident.ResidentParams.FirstName} на {newPatronymic}";
+                        resident.ResidentParams.Patronymic = newPatronymic;
                     }
                     catch (Exception ex)
                     {
@@ -219,8 +228,8 @@ namespace BusinessLogical
                     try
                     {
                         uint newAge = (uint)value;
-                        ExitMessage = $"Успешно изменен возраст {Residents[residentIndex].ResidentParams.FirstName} на {newAge}";
-                        Residents[residentIndex].ResidentParams.Age = newAge;
+                        ExitMessage = $"Успешно изменен возраст {resident.ResidentParams.FirstName} на {newAge}";
+                        resident.ResidentParams.Age = newAge;
                     }
                     catch (Exception ex)
                     {
@@ -232,8 +241,8 @@ namespace BusinessLogical
                     try
                     {
                         uint newRoomNumber = (uint)value;
-                        ExitMessage = $"Успешно сменена комната {Residents[residentIndex].ResidentParams.FirstName} на {newRoomNumber}";
-                        Residents[residentIndex].ResidentParams.RoomNumber = newRoomNumber;
+                        ExitMessage = $"Успешно сменена комната {resident.ResidentParams.FirstName} на {newRoomNumber}";
+                        resident.ResidentParams.RoomNumber = newRoomNumber;
                     }
                     catch (Exception ex)
                     {
@@ -245,8 +254,8 @@ namespace BusinessLogical
                     try
                     {
                         int newBalance = (int)value;
-                        ExitMessage = $"Успешно изменен баланс {Residents[residentIndex].ResidentParams.FirstName} на {newBalance}";
-                        Residents[residentIndex].ResidentParams.Balance = newBalance;
+                        ExitMessage = $"Успешно изменен баланс {resident.ResidentParams.FirstName} на {newBalance}";
+                        resident.ResidentParams.Balance = newBalance;
                     }
                     catch (Exception ex)
                     {
@@ -258,8 +267,8 @@ namespace BusinessLogical
                     try
                     {
                         uint newHealth = (uint)value;
-                        ExitMessage = $"Успешно изменено здоровье {Residents[residentIndex].ResidentParams.FirstName} на {newHealth}";
-                        Residents[residentIndex].ResidentParams.Health = newHealth;
+                        ExitMessage = $"Успешно изменено здоровье {resident.ResidentParams.FirstName} на {newHealth}";
+                        resident.ResidentParams.Health = newHealth;
                     }
                     catch (Exception ex)
                     {
@@ -273,7 +282,7 @@ namespace BusinessLogical
                         string unprocessedWarning = (string)value;
                         if (unprocessedWarning.ToLower() == "reset")
                         {
-                            Residents[residentIndex].ResidentParams.Warnings.Clear();
+                            resident.ResidentParams.Warnings.Clear();
                             return;
                         }
                         string[] wn = unprocessedWarning.Split('*');
@@ -283,8 +292,8 @@ namespace BusinessLogical
                         {
                             try
                             {
-                                Residents[residentIndex].ResidentParams.RemoveWarningByString(warningMessage);
-                                ExitMessage = $"Успешно удалено предупреждение {warningMessage.Substring(0, warningMessage.Length - 2)} у {Residents[residentIndex].ResidentParams.FirstName}";
+                                resident.ResidentParams.RemoveWarningByString(warningMessage);
+                                ExitMessage = $"Успешно удалено предупреждение {warningMessage.Substring(0, warningMessage.Length - 2)} у {resident.ResidentParams.FirstName}";
                             }
                             catch (Exception nEx)
                             {
@@ -296,8 +305,8 @@ namespace BusinessLogical
                         {
                             try
                             {
-                                Residents[residentIndex].ResidentParams.Warnings.Add(new Warning(Warning.GetWarningType(warningType), warningMessage));
-                                ExitMessage = $"Успешно добавлено предупреждение {warningMessage.Substring(0, warningMessage.Length - 2)} у {Residents[residentIndex].ResidentParams.FirstName}";
+                                resident.ResidentParams.Warnings.Add(new Warning(Warning.GetWarningType(warningType), warningMessage));
+                                ExitMessage = $"Успешно добавлено предупреждение {warningMessage.Substring(0, warningMessage.Length - 2)} у {resident.ResidentParams.FirstName}";
 
                             }
                             catch (Exception nEx)
@@ -319,9 +328,9 @@ namespace BusinessLogical
                         string unprocessedhealthPrescription = (string)value;
                         if (unprocessedhealthPrescription.ToLower() == "reset")
                         {
-                            Residents[residentIndex].ResidentParams.HealthPrescriptions.Clear();
-                            Residents[residentIndex].ResidentParams.Health = 100;
-                            ExitMessage = $"Успешно удалены болезни у {Residents[residentIndex].ResidentParams.FirstName}";
+                            resident.ResidentParams.HealthPrescriptions.Clear();
+                            resident.ResidentParams.Health = 100;
+                            ExitMessage = $"Успешно удалены болезни у {resident.ResidentParams.FirstName}";
                             return;
                         }
                         string[] hep = unprocessedhealthPrescription.Split('*');
@@ -331,8 +340,8 @@ namespace BusinessLogical
                         {
                             try
                             {
-                                Residents[residentIndex].ResidentParams.HealthPrescriptions.Remove(illness);
-                                ExitMessage = $"Успешно удалена болезнь {illness} у {Residents[residentIndex].ResidentParams.FirstName}";
+                                resident.ResidentParams.HealthPrescriptions.Remove(illness);
+                                ExitMessage = $"Успешно удалена болезнь {illness} у {resident.ResidentParams.FirstName}";
                                 ChangeHealthBasedOnIllness(residentIndex, illness, true);
                             }
                             catch (Exception nEx)
@@ -345,10 +354,10 @@ namespace BusinessLogical
                         {
                             try
                             {
-                                if (!Residents[residentIndex].ResidentParams.HealthPrescriptions.ContainsKey(illness))
+                                if (!resident.ResidentParams.HealthPrescriptions.ContainsKey(illness))
                                 {
-                                    Residents[residentIndex].ResidentParams.HealthPrescriptions.Add(illness, prescription);
-                                    ExitMessage = $"Успешно добавлена болезнь {illness} у {Residents[residentIndex].ResidentParams.FirstName} и успешно предписаны пути лечения";
+                                    resident.ResidentParams.HealthPrescriptions.Add(illness, prescription);
+                                    ExitMessage = $"Успешно добавлена болезнь {illness} у {resident.ResidentParams.FirstName} и успешно предписаны пути лечения";
                                     ChangeHealthBasedOnIllness(residentIndex, illness, false);
                                 }
                             }
@@ -370,6 +379,7 @@ namespace BusinessLogical
                     ExitMessage = $"Ошибка: параметра {parameterName} не существует";
                     break;
             }
+            repository.Update(resident);
         }
 
         /// <summary>
@@ -378,20 +388,22 @@ namespace BusinessLogical
         /// <param name="resident">Житель</param>
         public void DeleteResident(Resident resident)
         {
-            if (resident == null)
-            {
-                ExitMessage = "Ошибка удаления: Null житель";
-                return;
-            }
-            try
-            {
-                Residents.Remove(resident);
-                ExitMessage = $"Житель {resident.ResidentParams.FirstName} успешно удален";
-            }
-            catch (Exception ex)
-            {
-                ExitMessage = $"Ошибка удаления: {ex.Message}";
-            }
+            repository.Delete(resident);
+            // legacy
+            //if (resident == null)
+            //{
+            //    ExitMessage = "Ошибка удаления: Null житель";
+            //    return;
+            //}
+            //try
+            //{
+            //    Residents.Remove(resident);
+            //    ExitMessage = $"Житель {resident.ResidentParams.FirstName} успешно удален";
+            //}
+            //catch (Exception ex)
+            //{
+            //    ExitMessage = $"Ошибка удаления: {ex.Message}";
+            //}
         }
 
         /// <summary>
@@ -401,7 +413,8 @@ namespace BusinessLogical
         public List<Resident> GetIllResidents(string illnessName)
         {
             List<Resident> IllResidents = new List<Resident>();
-            foreach (Resident resident in Residents)
+            List<Resident> tempResident = repository.ReadAll().ToList(); 
+            foreach (Resident resident in tempResident)
             {
                 if (resident.ResidentParams.HealthPrescriptions.ContainsKey(illnessName))
                 {
@@ -419,10 +432,11 @@ namespace BusinessLogical
         public List<Resident> GetRuleViolators(Warning.WarningType warningType)
         {
             List<Resident> RuleViolators = new List<Resident>();
+            List<Resident> tempResident = repository.ReadAll().ToList();
             switch (warningType)
             {
                 case Warning.WarningType.AntiSanitation:
-                    foreach (Resident resident in Residents)
+                    foreach (Resident resident in tempResident)
                     {
                         bool check = false;
                         foreach (Warning warning in resident.ResidentParams.Warnings)
@@ -433,7 +447,7 @@ namespace BusinessLogical
                     }
                     break;
                 case Warning.WarningType.DisciplinaryOffense:
-                    foreach (Resident resident in Residents)
+                    foreach (Resident resident in tempResident)
                     {
                         bool check = false;
                         foreach (Warning warning in resident.ResidentParams.Warnings)
@@ -457,7 +471,8 @@ namespace BusinessLogical
         public List<Resident> GetRuleViolators(int amount)
         {
             List<Resident> RuleViolators = new List<Resident>();
-            foreach (Resident resident in Residents)
+            List<Resident> tempResident = repository.ReadAll().ToList();
+            foreach (Resident resident in tempResident)
             {
                 if (resident.ResidentParams.Warnings.Count >= amount)
                 {
@@ -475,7 +490,8 @@ namespace BusinessLogical
         public List<Resident> GetRuleViolators()
         {
             List<Resident> RuleViolators = new List<Resident>();
-            foreach (Resident resident in Residents)
+            List<Resident> tempResident = repository.ReadAll().ToList();
+            foreach (Resident resident in tempResident)
             {
                 if (resident.ResidentParams.Warnings.Count >= ResidentParams.MAX_AMOUNT_OF_WARNINGS)
                 {
@@ -492,7 +508,8 @@ namespace BusinessLogical
         public List<Resident> GetDebtors()
         {
             List<Resident> Debtors = new List<Resident>();
-            foreach (Resident resident in Residents)
+            List<Resident> tempResident = repository.ReadAll().ToList();
+            foreach (Resident resident in tempResident)
             {
                 if (resident.ResidentParams.Balance < 0) { Debtors.Add(resident); }
             }
@@ -504,33 +521,36 @@ namespace BusinessLogical
         /// </summary>
         public void ChargeDaily()
         {
-            if (Residents.Count == 0) { ExitMessage = "Ошибка: жители отсутствуют"; return; }
-            foreach (Resident resident in Residents)
+            List<Resident> tempResident = repository.ReadAll().ToList();
+            if (tempResident.Count == 0) { ExitMessage = "Ошибка: жители отсутствуют"; return; }
+            foreach (Resident resident in tempResident)
             {
                 resident.ResidentParams.Balance -= MAX_COST_PER_DAY;
             }
-            ExitMessage = $"Успешно списано {MAX_COST_PER_DAY} рублей у {Residents.Count} жителей";
+            ExitMessage = $"Успешно списано {MAX_COST_PER_DAY} рублей у {tempResident.Count} жителей";
         }
         ///
         private void ChangeHealthBasedOnIllness(int residentIndex, string illnessName, bool incrementHealth)
         {
-            if (Residents[residentIndex].ResidentParams.Health < 5)
+            List<Resident> tempResidents = repository.ReadAll().ToList();
+            if (tempResidents[residentIndex].ResidentParams.Health < 5)
             {
-                Residents[residentIndex].ResidentParams.Health = 1;
+                tempResidents[residentIndex].ResidentParams.Health = 1;
                 ExitMessage = "";
                 return; 
             }
             if (!incrementHealth)
             {
                 int amount = (int)illnesses[illnessName];
-                int newHealth = (int)Residents[residentIndex].ResidentParams.Health - amount;
-                if (newHealth <= 0) { Residents[residentIndex].ResidentParams.Health = 0; }
-                else { Residents[residentIndex].ResidentParams.Health -= (uint)amount; }
+                int newHealth = (int)tempResidents[residentIndex].ResidentParams.Health - amount;
+                if (newHealth <= 0) { tempResidents[residentIndex].ResidentParams.Health = 0; }
+                else { tempResidents[residentIndex].ResidentParams.Health -= (uint)amount; }
             }
             else
             {
-                Residents[residentIndex].ResidentParams.Health += illnesses[illnessName];
+                tempResidents[residentIndex].ResidentParams.Health += illnesses[illnessName];
             }
+            repository.UpdateAll(tempResidents);
         }
     }
 }

@@ -6,8 +6,9 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class Resident
+    public class Resident : IDomainObject
     {
+        public int Id { get; set; }
         public ResidentParams ResidentParams { get; set; }
         public Resident(ResidentParams ResidentParams)
         {

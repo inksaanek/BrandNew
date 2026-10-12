@@ -6,12 +6,13 @@ using System.Threading.Tasks;
 
 namespace DataAccessLayer
 {
-    internal interface IRepository<T> : IDisposable where T : class
+    public interface IRepository<T> : IDisposable where T : class
     {
-        void Add();
-        void Delete();
-        void ReadAll();
-        void ReadById();
-        void Update();
+        IEnumerable<T> ReadAll();
+        void Add(T obj);
+        void Delete(T obj);
+        T ReadById(int Id);
+        void Update(T obj);
+        void UpdateAll(List<T> list);
     }
 }

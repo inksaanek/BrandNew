@@ -3,10 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Model;
 
 namespace DataAccessLayer
 {
-    internal class EntityRepository<T> : IRepository
+    internal class EntityRepository<T> : IRepository<T> where T : class, IDomainObject, new()
     {
     }
 }
