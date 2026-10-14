@@ -15,17 +15,17 @@ using System.Windows.Forms;
 namespace EldersResidence
 {
     /// <summary>
-    /// Форма со списком нарушителей. Позволяет фильтровать по типу или по числу нарушений.
+    /// Форма со списком нарушителей.
     /// </summary>
     public partial class ViolatorsForm : Form
     {
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт форму нарушителей.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
         public ViolatorsForm(Logic logic)
         {
             InitializeComponent();
@@ -33,6 +33,7 @@ namespace EldersResidence
             _logic = logic;
             FillTypesCombo();
         }
+
         /// <summary>
         /// Заполняет ComboBox режимов поиска нарушителей.
         /// </summary>
@@ -44,6 +45,7 @@ namespace EldersResidence
             comboBoxType.Items.Add("7 и больше предупреждений");
             comboBoxType.SelectedIndex = 0;
         }
+
         /// <summary>
         /// Заполняет таблицу нарушителями по выбранному режиму.
         /// </summary>
@@ -70,22 +72,24 @@ namespace EldersResidence
             {
                 violators = _logic.GetRuleViolators();
             }
+
             for (int i = 0; i < violators.Count; i++)
             {
-                ResidentParams rp = violators[i].ResidentParams;
+                Resident r = violators[i];
                 dataGridViewViolators.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Warnings.Count);
+                    r.FirstName,
+                    r.LastName,
+                    r.Patronymic,
+                    r.Age,
+                    r.RoomNumber,
+                    r.Warnings.Count);
             }
             if (violators.Count == 0)
             {
                 MessageBox.Show("Нарушителей не найдено");
             }
         }
+
         /// <summary>
         /// Закрывает форму.
         /// </summary>
@@ -94,6 +98,9 @@ namespace EldersResidence
             this.Close();
         }
 
+        /// <summary>
+        /// Выселяет всех нарушителей.
+        /// </summary>
         private void RemoveRuleViolatorsButton_Click(object sender, EventArgs e)
         {
             List<Resident> ruleViolators = _logic.GetRuleViolators();
@@ -101,29 +108,38 @@ namespace EldersResidence
             {
                 _logic.DeleteResident(ruleViolator);
             }
-            if (ruleViolators.Count > 0) {
+            if (ruleViolators.Count > 0)
+            {
                 soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
                 soundPlayer.Play();
                 RefreshGrid();
                 MessageBox.Show("Все нарушители успешно выселены!");
-            } else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
+            }
+            else
+            {
+                RefreshGrid();
+                MessageBox.Show("Нарушителей нет!");
+            }
             RefreshGrid();
         }
 
+        /// <summary>
+        /// Обновляет таблицу.
+        /// </summary>
         private void RefreshGrid()
         {
             dataGridViewViolators.Rows.Clear();
             List<Resident> ruleViolators = _logic.GetRuleViolators();
             for (int i = 0; i < ruleViolators.Count; i++)
             {
-                ResidentParams rp = ruleViolators[i].ResidentParams;
+                Resident r = ruleViolators[i];
                 dataGridViewViolators.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance);
+                    r.FirstName,
+                    r.LastName,
+                    r.Patronymic,
+                    r.Age,
+                    r.RoomNumber,
+                    r.Balance);
             }
         }
     }

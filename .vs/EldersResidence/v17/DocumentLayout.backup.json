@@ -1,98 +1,138 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\",
+  "WorkspaceRootPath": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\model\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|solutionrelative:model\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\model\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|solutionrelative:model\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|solutionrelative:eldersconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|c:\\users\\creator\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\github\\brandnew\\model\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|solutionrelative:model\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\model\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|solutionrelative:model\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersconsoleapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|solutionrelative:eldersconsoleapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\dataaccesslayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\violatorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\violatorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\illnessform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\illnessform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\debtorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\debtorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\violatorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\debtorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\illnessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -102,8 +142,157 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 20,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ViolatorsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ViolatorsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\ViolatorsForm.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:25:56.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ResidentsList.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ResidentsList.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\ResidentsList.Designer.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAQwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:25:11.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ResidentRedactionForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.Designer.cs",
+              "ViewState": "AgIAAMQBAAAAAAAAAAAQwN0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:24:23.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ResidentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ResidentForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\ResidentForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:23:23.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IllnessForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\IllnessForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\IllnessForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:22:34.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:21:43.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DebtorsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\DebtorsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\DebtorsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T23:21:01.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T08:54:01.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersConsoleApp\\App.config",
+              "RelativeDocumentMoniker": "EldersConsoleApp\\App.config",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersConsoleApp\\App.config",
+              "RelativeToolTip": "EldersConsoleApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-12T06:38:17.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "app.config",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\app.config",
+              "RelativeDocumentMoniker": "DataAccessLayer\\app.config",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\app.config",
+              "RelativeToolTip": "DataAccessLayer\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-12T06:36:42.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\App.config",
+              "RelativeDocumentMoniker": "EldersResidence\\App.config",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\App.config",
+              "RelativeToolTip": "EldersResidence\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-12T06:34:50.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Resident.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeDocumentMoniker": "Model\\Resident.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeToolTip": "Model\\Resident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T11:06:27.947Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
@@ -113,77 +302,48 @@
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Resident.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeDocumentMoniker": "Model\\Resident.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeToolTip": "Model\\Resident.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-10T11:06:27.947Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "Context.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Context.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
               "RelativeToolTip": "DataAccessLayer\\Context.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-02T05:43:29.367Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 13,
               "Title": "DapperRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\DapperRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
               "RelativeToolTip": "DataAccessLayer\\DapperRepository.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGYAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T09:01:25.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-28T09:01:25.806Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "EntityRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\EntityRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
               "RelativeToolTip": "DataAccessLayer\\EntityRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-28T09:00:36.644Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\IRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T08:54:01.769Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "IDomainObject.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
               "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
               "RelativeToolTip": "Model\\IDomainObject.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -191,198 +351,198 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "Logic.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
               "RelativeToolTip": "BusinessLogical\\Logic.cs",
-              "ViewState": "AgIAAKgAAAAAAAAAAAAAwJcAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOABAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:05:46.336Z",
+              "WhenOpened": "2026-09-25T04:05:46.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T04:01:11.045Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:01:11.045Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 28,
               "Title": "ResidentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\ResidentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:22.918Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 27,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
               "RelativeDocumentMoniker": "EldersResidence\\Form1.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-20T12:49:25.767Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
               "RelativeDocumentMoniker": "EldersResidence\\Form1.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
               "RelativeToolTip": "EldersResidence\\Form1.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAgwBQAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:53:31.555Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 29,
               "Title": "ViolatorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ViolatorsForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\ViolatorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:43.896Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 3,
               "Title": "ViolatorsForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ViolatorsForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
               "RelativeToolTip": "EldersResidence\\ViolatorsForm.cs",
-              "ViewState": "AgIAAFgAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwJAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:45.453Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
               "RelativeDocumentMoniker": "EldersResidence\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
               "RelativeToolTip": "EldersResidence\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-25T05:48:53.423Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 32,
               "Title": "ResidentsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentsList.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\ResidentsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:38.523Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 4,
               "Title": "ResidentsList.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentsList.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
               "RelativeToolTip": "EldersResidence\\ResidentsList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABAAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwH0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:40.267Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 5,
               "Title": "ResidentRedactionForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
               "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4BAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0BAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:32.796Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:29.418Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 6,
               "Title": "ResidentForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
               "RelativeToolTip": "EldersResidence\\ResidentForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:25.254Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 7,
               "Title": "IllnessForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\IllnessForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
               "RelativeToolTip": "EldersResidence\\IllnessForm.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDoAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwFUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:18.287Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 31,
               "Title": "IllnessForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\IllnessForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\IllnessForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:15.53Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 9,
               "Title": "DebtorsForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\DebtorsForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
               "RelativeToolTip": "EldersResidence\\DebtorsForm.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAowFQAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:10.416Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 30,
               "Title": "DebtorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\DebtorsForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "EldersResidence\\DebtorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T16:54:08.124Z"

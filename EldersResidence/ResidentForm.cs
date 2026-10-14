@@ -19,38 +19,38 @@ namespace EldersResidence
     {
         private readonly Logic _logic;
         private readonly Resident _resident;
+
         /// <summary>
         /// Создаёт карточку жителя.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        /// <param name="resident">Житель из списка.</param>
         public ResidentForm(Logic logic, Resident resident)
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
             _resident = resident;
-            this.Text = "Житель: " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName;
+            this.Text = "Житель: " + resident.LastName + " " + resident.FirstName;
             FillFields();
         }
+
         /// <summary>
         /// Заполняет лейблы данными жителя.
         /// </summary>
         private void FillFields()
         {
-            ResidentParams rp = _resident.ResidentParams;
-            labelFirstNameValue.Text = rp.FirstName;
-            labelLastNameValue.Text = rp.LastName;
-            labelPatronymicValue.Text = rp.Patronymic;
-            labelAgeValue.Text = rp.Age.ToString();
-            labelRoomValue.Text = rp.RoomNumber.ToString();
-            labelBalanceValue.Text = rp.Balance.ToString();
-            labelHealthValue.Text = rp.Health.ToString();
-            labelWarningsValue.Text = rp.Warnings.Count.ToString() + " / " + ResidentParams.MAX_AMOUNT_OF_WARNINGS;
-            labelIllnessesValue.Text = rp.HealthPrescriptions.Count.ToString();
+            labelFirstNameValue.Text = _resident.FirstName;
+            labelLastNameValue.Text = _resident.LastName;
+            labelPatronymicValue.Text = _resident.Patronymic;
+            labelAgeValue.Text = _resident.Age.ToString();
+            labelRoomValue.Text = _resident.RoomNumber.ToString();
+            labelBalanceValue.Text = _resident.Balance.ToString();
+            labelHealthValue.Text = _resident.Health.ToString();
+            labelWarningsValue.Text = _resident.Warnings.Count.ToString() + " / " + Resident.MAX_AMOUNT_OF_WARNINGS;
+            labelIllnessesValue.Text = _resident.HealthPrescriptions.Count.ToString();
         }
+
         /// <summary>
-        /// Открывает форму редактирования и после закрытия обновляет данные.
+        /// Открывает форму редактирования.
         /// </summary>
         private void buttonEdit_Click(object sender, EventArgs e)
         {
@@ -58,6 +58,7 @@ namespace EldersResidence
             redactionForm.ShowDialog();
             FillFields();
         }
+
         /// <summary>
         /// Удаляет жителя.
         /// </summary>
@@ -76,6 +77,7 @@ namespace EldersResidence
                 this.Close();
             }
         }
+
         /// <summary>
         /// Закрывает карточку.
         /// </summary>

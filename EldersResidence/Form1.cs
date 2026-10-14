@@ -21,6 +21,7 @@ namespace EldersResidence
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт главное меню.
         /// </summary>
@@ -31,6 +32,7 @@ namespace EldersResidence
             this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
+
         /// <summary>
         /// Открывает список всех жителей.
         /// </summary>
@@ -39,6 +41,7 @@ namespace EldersResidence
             ResidentsList residentsList = new ResidentsList(_logic);
             residentsList.ShowDialog();
         }
+
         /// <summary>
         /// Открывает форму поиска больных по болезни.
         /// </summary>
@@ -47,6 +50,7 @@ namespace EldersResidence
             IllnessForm illnessForm = new IllnessForm(_logic);
             illnessForm.ShowDialog();
         }
+
         /// <summary>
         /// Открывает список нарушителей.
         /// </summary>
@@ -55,6 +59,7 @@ namespace EldersResidence
             ViolatorsForm violatorsForm = new ViolatorsForm(_logic);
             violatorsForm.ShowDialog();
         }
+
         /// <summary>
         /// Открывает список должников.
         /// </summary>
@@ -63,6 +68,7 @@ namespace EldersResidence
             DebtorsForm debtorsForm = new DebtorsForm(_logic);
             debtorsForm.ShowDialog();
         }
+
         /// <summary>
         /// Списывает аренду за день у всех жителей.
         /// </summary>
@@ -79,6 +85,7 @@ namespace EldersResidence
             MessageBox.Show(_logic.ExitMessage);
             _logic.ResetExitMessage();
         }
+
         /// <summary>
         /// Закрывает приложение.
         /// </summary>
@@ -89,12 +96,10 @@ namespace EldersResidence
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
         }
 
         private void labelTitle_Click(object sender, EventArgs e)
         {
-
         }
     }
 }

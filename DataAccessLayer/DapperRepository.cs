@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
@@ -7,134 +8,216 @@ using System.Text;
 using System.Threading.Tasks;
 using Dapper;
 using Model;
-using System.Text.Json;
 
 namespace DataAccessLayer
 {
-    public class DapperRepository: IRepository<Resident>
+    // <summary>
+    /// Репозиторий на базе Dapper.
+    /// </summary>
+    public class DapperRepository : IRepository<Resident>
     {
-        static string connectionString = "data source=(localdb)" + "\\MSSQLLocalDB; Initial Catalog=DbConnection; Integrated Security=True";
+        /// <summary>
+        /// Строка подключения.
+        /// </summary>
+        private string connectionString;
 
-        IDbConnection db = new SqlConnection(connectionString);
+        /// <summary>
+        /// Создаёт репозиторий, читает строку подключения из app.config.
+        /// </summary>
+        public DapperRepository()
+        {
+            connectionString = ConfigurationManager.ConnectionStrings["DefaultConnection"].ConnectionString;
+        }
+
+        /// <summary>
+        /// Прочитать всех жителей с их предупреждениями и лечениями.
+        /// </summary>
         public IEnumerable<Resident> ReadAll()
         {
-            return db.Query<Resident>("SELECT * FROM Residents").ToList();
-        }
-        public void Add(Resident resident) 
-        {
-            //this.FirstName = FirstName;
-            //this.LastName = LastName;
-            //this.Patronymic = Patronymic;
-            //this.Age = Age;
-            //this.RoomNumber = RoomNumber;
-            //this.Balance = Balance;
-            //this.Health = Health;
-            //this.Warnings = Warnings;
-            var sqlQuery = "INSERT INTO Residents (FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, WarningsJson)" + "VALUES (@FirstName, @LastName, @Patronymic, @Age, @RoomNumber, @Balance, @Health, @WarningsJson)" + "SELECT CAST(SCOPE_IDENTITY() as int)";
-
-            var tempParameters = new
+            using (IDbConnection db = new SqlConnection(connectionString))
             {
-                FirstName = resident.ResidentParams.FirstName,
-                LastName = resident.ResidentParams.LastName,
-                Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
-                Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings)
-            };
-
-            int residentId = db.Query<int>(sqlQuery, tempParameters).FirstOrDefault();
-            resident.Id = residentId;
+                List<Resident> residents = db.Query<Resident>("SELECT * FROM Residents").ToList();
+                for (int i = 0; i < residents.Count; i++)
+                {
+                    residents[i].Warnings = LoadWarnings(residents[i].Id);
+                    residents[i].HealthPrescriptions = LoadHealthPrescriptions(residents[i].Id);
+                }
+                return residents;
+            }
         }
+
+        /// <summary>
+        /// Добавить жителя вместе с предупреждениями и лечениями.
+        /// </summary>
+        public void Add(Resident resident)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                string sqlQuery =
+                    "INSERT INTO Residents (FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health) " +
+                    "VALUES (@FirstName, @LastName, @Patronymic, @Age, @RoomNumber, @Balance, @Health); " +
+                    "SELECT CAST(SCOPE_IDENTITY() as int)";
+
+                int residentId = db.Query<int>(sqlQuery, new
+                {
+                    FirstName = resident.FirstName,
+                    LastName = resident.LastName,
+                    Patronymic = resident.Patronymic,
+                    Age = resident.Age,
+                    RoomNumber = resident.RoomNumber,
+                    Balance = resident.Balance,
+                    Health = resident.Health
+                }).FirstOrDefault();
+
+                resident.Id = residentId;
+
+                // Сохраняем предупреждения
+                if (resident.Warnings != null)
+                {
+                    for (int i = 0; i < resident.Warnings.Count; i++)
+                    {
+                        InsertWarning(db, resident.Warnings[i], residentId);
+                    }
+                }
+
+                // Сохраняем лечения
+                if (resident.HealthPrescriptions != null)
+                {
+                    for (int i = 0; i < resident.HealthPrescriptions.Count; i++)
+                    {
+                        InsertHealthPrescription(db, resident.HealthPrescriptions[i], residentId);
+                    }
+                }
+            }
+        }
+
+        /// <summary>
+        /// Удалить жителя (связанные удалятся каскадом).
+        /// </summary>
         public void Delete(Resident resident)
         {
-            var sqlQuery = "DELETE FROM Residents WHERE Id = " + resident.Id;
-            db.Execute(sqlQuery);
-        }
-        public Resident ReadById(int Id) 
-        {
-            var sqlQuery = "SELECT * FROM Residents WHERE Id = " + Id;
-            var residentParams = db.Query(sqlQuery).FirstOrDefault();
-            List<Warning> warnings = JsonSerializer.Deserialize<List<Warning>>(residentParams.Warnings);
-            Resident resident = new Resident(new ResidentParams
-                (
-                    (string)residentParams.FirstName,
-                    (string)residentParams.LastName,
-                    (string)residentParams.Patronymic,
-                    (uint)residentParams.Age,
-                    (uint)residentParams.RoomNumber,
-                    (int)residentParams.Balance,
-                    (uint)residentParams.Health,
-                    warnings
-                )
-                );
-            return resident;
-        }
-        public void Update(Resident resident) 
-        {
-            var sqlQuery = "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson";
-
-            var tempParameters = new
+            using (IDbConnection db = new SqlConnection(connectionString))
             {
-                FirstName = resident.ResidentParams.FirstName,
-                LastName = resident.ResidentParams.LastName,
-                Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
-                Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings)
-            };
-
-            db.Execute(sqlQuery, tempParameters);
-        }
-        public void UpdateAll(List<Resident> residents) 
-        {
-            DataTable dataTable = new DataTable();
-            dataTable.Columns.Add("Id", typeof(int));
-            dataTable.Columns.Add("FirstName", typeof(string));
-            dataTable.Columns.Add("LastName", typeof(string));
-            dataTable.Columns.Add("Patronymic", typeof(string));
-            dataTable.Columns.Add("Age", typeof(uint));
-            dataTable.Columns.Add("RoomNumber", typeof(uint));
-            dataTable.Columns.Add("Balance", typeof(int));
-            dataTable.Columns.Add("Health", typeof(uint));
-            dataTable.Columns.Add("WarningsJson", typeof(string));
-
-            foreach (Resident res in residents) 
-            {
-                string warnings = JsonSerializer.Serialize(res.ResidentParams.Warnings);
-                dataTable.Rows.Add(res.Id, res.ResidentParams.FirstName, res.ResidentParams.LastName, res.ResidentParams.Patronymic, res.ResidentParams.Age, res.ResidentParams.RoomNumber, res.ResidentParams.Balance, res.ResidentParams.Health, warnings);
-            }
-
-            var tvp = dataTable.AsTableValuedParameter("ResidentParamsUpdateTable");
-            var sqlQuery = "UPDATE R SET FirstName = T.FirstName, LastName = T.LastName, Patronymic = T.Patronymic, Age = T.Age, RoomNumber = T.RoomNumber, Balance = T.Balance, Health = T.Health, WarningsJson = T.WarningsJson" +
-                "FROM Residents R" +
-                "INNER JOIN @tvp T ON R.Id = T.Id";
-
-            db.Execute(sqlQuery, new { tvp });
-
-            //foreach (Resident resident in residents)
-            //{
-            //    var sqlQuery = "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson" + "WHERE Id = @Id";
-
-            //    var tempParameters = new
-            //    {
-            //        FirstName = resident.ResidentParams.FirstName,
-            //        LastName = resident.ResidentParams.LastName,
-            //        Patronymic = resident.ResidentParams.Patronymic,
-            //        Age = resident.ResidentParams.Age,
-            //        RoomNumber = resident.ResidentParams.RoomNumber,
-            //        Balance = resident.ResidentParams.Balance,
-            //        Health = resident.ResidentParams.Health,
-            //        WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings),
-            //        Id = resident.Id
-            //    };
-
-            //    db.Execute(sqlQuery, tempParameters);
+                db.Execute("DELETE FROM Residents WHERE Id = @Id", new { Id = resident.Id });
             }
         }
-        
+
+        /// <summary>
+        /// Прочитать жителя по идентификатору.
+        /// </summary>
+        public Resident ReadById(int Id)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                Resident resident = db.Query<Resident>(
+                    "SELECT * FROM Residents WHERE Id = @Id",
+                    new { Id = Id }).FirstOrDefault();
+
+                if (resident != null)
+                {
+                    resident.Warnings = LoadWarnings(resident.Id);
+                    resident.HealthPrescriptions = LoadHealthPrescriptions(resident.Id);
+                }
+                return resident;
+            }
+        }
+
+        /// <summary>
+        /// Обновить жителя и полностью перезаписать его связанные записи.
+        /// </summary>
+        public void Update(Resident resident)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                db.Execute(
+                    "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, " +
+                    "Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health " +
+                    "WHERE Id = @Id",
+                    new
+                    {
+                        Id = resident.Id,
+                        FirstName = resident.FirstName,
+                        LastName = resident.LastName,
+                        Patronymic = resident.Patronymic,
+                        Age = resident.Age,
+                        RoomNumber = resident.RoomNumber,
+                        Balance = resident.Balance,
+                        Health = resident.Health
+                    });
+
+                // Перезаписываем предупреждения
+                db.Execute("DELETE FROM Warnings WHERE ResidentId = @Id", new { Id = resident.Id });
+                if (resident.Warnings != null)
+                {
+                    for (int i = 0; i < resident.Warnings.Count; i++)
+                    {
+                        InsertWarning(db, resident.Warnings[i], resident.Id);
+                    }
+                }
+
+                // Перезаписываем лечения
+                db.Execute("DELETE FROM HealthPrescriptions WHERE ResidentId = @Id", new { Id = resident.Id });
+                if (resident.HealthPrescriptions != null)
+                {
+                    for (int i = 0; i < resident.HealthPrescriptions.Count; i++)
+                    {
+                        InsertHealthPrescription(db, resident.HealthPrescriptions[i], resident.Id);
+                    }
+                }
+            }
+        }
+
+        /// <summary>
+        /// Освобождает ресурсы (заглушка).
+        /// </summary>
+        public void Dispose() { }
+
+        // ============ вспомогательные ============
+
+        /// <summary>
+        /// Загружает предупреждения по Id жителя.
+        /// </summary>
+        private List<Warning> LoadWarnings(int residentId)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                return db.Query<Warning>(
+                    "SELECT * FROM Warnings WHERE ResidentId = @Id",
+                    new { Id = residentId }).ToList();
+            }
+        }
+
+        /// <summary>
+        /// Загружает лечения по Id жителя.
+        /// </summary>
+        private List<HealthPrescription> LoadHealthPrescriptions(int residentId)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                return db.Query<HealthPrescription>(
+                    "SELECT * FROM HealthPrescriptions WHERE ResidentId = @Id",
+                    new { Id = residentId }).ToList();
+            }
+        }
+
+        /// <summary>
+        /// Вставляет предупреждение.
+        /// </summary>
+        private void InsertWarning(IDbConnection db, Warning warning, int residentId)
+        {
+            db.Execute(
+                "INSERT INTO Warnings (ResidentId, warningType, Message) VALUES (@ResidentId, @warningType, @Message)",
+                new { ResidentId = residentId, warningType = (int)warning.warningType, Message = warning.Message });
+        }
+
+        /// <summary>
+        /// Вставляет назначение лечения.
+        /// </summary>
+        private void InsertHealthPrescription(IDbConnection db, HealthPrescription h, int residentId)
+        {
+            db.Execute(
+                "INSERT INTO HealthPrescriptions (ResidentId, Illness, Treatment) VALUES (@ResidentId, @Illness, @Treatment)",
+                new { ResidentId = residentId, Illness = h.Illness, Treatment = h.Treatment });
+        }
     }
 }

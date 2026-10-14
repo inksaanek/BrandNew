@@ -6,42 +6,146 @@ using System.Threading.Tasks;
 
 namespace Model
 {
+    /// <summary>
+    /// Житель дома престарелых.
+    /// </summary>
     public class Resident : IDomainObject
     {
+        /// <summary>
+        /// Максимально допустимое здоровье.
+        /// </summary>
+        public const uint GOOD_HEALTH = 70;
+
+        /// <summary>
+        /// Максимальное количество предупреждений до статуса "нарушитель".
+        /// </summary>
+        public const int MAX_AMOUNT_OF_WARNINGS = 7;
+
+        /// <summary>
+        /// Идентификатор.
+        /// </summary>
         public int Id { get; set; }
-        public ResidentParams ResidentParams { get; set; }
-        public Resident(ResidentParams ResidentParams)
+
+        /// <summary>
+        /// Имя.
+        /// </summary>
+        public string FirstName { get; set; }
+
+        /// <summary>
+        /// Фамилия.
+        /// </summary>
+        public string LastName { get; set; }
+
+        /// <summary>
+        /// Отчество.
+        /// </summary>
+        public string Patronymic { get; set; }
+
+        /// <summary>
+        /// Возраст.
+        /// </summary>
+        public uint Age { get; set; }
+
+        /// <summary>
+        /// Номер комнаты.
+        /// </summary>
+        public uint RoomNumber { get; set; }
+
+        /// <summary>
+        /// Баланс (может быть отрицательным).
+        /// </summary>
+        public int Balance { get; set; }
+
+        /// <summary>
+        /// Здоровье (0-100).
+        /// </summary>
+        public uint Health { get; set; }
+
+        /// <summary>
+        /// Предупреждения жителя.
+        /// </summary>
+        public List<Warning> Warnings { get; set; }
+
+        /// <summary>
+        /// Назначенные лечения.
+        /// </summary>
+        public List<HealthPrescription> HealthPrescriptions { get; set; }
+
+        /// <summary>
+        /// Создаёт жителя.
+        /// </summary>
+        public Resident()
         {
-            this.ResidentParams = ResidentParams;
+            Warnings = new List<Warning>();
+            HealthPrescriptions = new List<HealthPrescription>();
         }
-        public Resident() { }
     }
-    public class Warning
+    /// <summary>
+    /// Предупреждение жителя.
+    /// </summary>
+    public class Warning : IDomainObject
     {
-        public enum WarningType
-        {
-            DisciplinaryOffense,
-            AntiSanitation,
-            NULL
-        }
-        public string Message { get; set; }
+        /// <summary>
+        /// Идентификатор.
+        /// </summary>
+        public int Id { get; set; }
+
+        /// <summary>
+        /// Идентификатор жителя, которому принадлежит предупреждение.
+        /// </summary>
+        public int ResidentId { get; set; }
+
+        /// <summary>
+        /// Тип предупреждения.
+        /// </summary>
         public WarningType warningType { get; set; }
+
+        /// <summary>
+        /// Текст предупреждения.
+        /// </summary>
+        public string Message { get; set; }
+
+        /// <summary>
+        /// Создаёт предупреждение.
+        /// </summary>
         public Warning(WarningType warningType, string message)
         {
             this.warningType = warningType;
             Message = message;
         }
 
+        /// <summary>
+        /// Пустой конструктор для EF.
+        /// </summary>
+        public Warning() { }
+
+        /// <summary>
+        /// Тип предупреждения.
+        /// </summary>
+        public enum WarningType
+        {
+            DisciplinaryOffense,
+            AntiSanitation,
+            NULL
+        }
+
+        /// <summary>
+        /// Возвращает индекс конца типа в строке (до символа '*').
+        /// </summary>
         public static int GetWarningTypeEndIndex(string warningType)
         {
             for (int i = 0; i < warningType.Length; i++)
                 if (warningType[i] == '*') return i;
             return warningType.Length;
         }
+
+        /// <summary>
+        /// Возвращает тип предупреждения по строке.
+        /// </summary>
         public static WarningType GetWarningType(string warningType)
         {
             int subStrIndex = GetWarningTypeEndIndex(warningType);
-            switch (warningType.ToLower())
+            switch (warningType.Substring(0, subStrIndex).ToLower())
             {
                 case "disciplinaryoffense":
                     return WarningType.DisciplinaryOffense;
@@ -53,112 +157,43 @@ namespace Model
             return WarningType.NULL;
         }
     }
-
-    public class ResidentParams
+    /// <summary>
+    /// Назначенное лечение: болезнь и способ лечения.
+    /// </summary>
+    public class HealthPrescription : IDomainObject
     {
-        public const uint GOOD_HEALTH = 70;
-        public const int MAX_AMOUNT_OF_WARNINGS = 7;
-
-        private string _firstName;
-        private string _lastName;
-        private string _patronymic;
-
-        private uint _age;
-        private uint _roomNumber;
-        private int _balance;
-        private uint _health;
-        public List<Warning> Warnings { get; set; }
+        /// <summary>
+        /// Идентификатор.
+        /// </summary>
+        public int Id { get; set; }
 
         /// <summary>
-        /// Key - болезнь, Value - назначенное лечение 
+        /// Идентификатор жителя, которому назначено лечение.
         /// </summary>
-        public Dictionary<string, string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
-        public void RemoveWarningByString(string warningMessage)
+        public int ResidentId { get; set; }
+
+        /// <summary>
+        /// Название болезни.
+        /// </summary>
+        public string Illness { get; set; }
+
+        /// <summary>
+        /// Способ лечения.
+        /// </summary>
+        public string Treatment { get; set; }
+
+        /// <summary>
+        /// Создаёт назначение.
+        /// </summary>
+        public HealthPrescription(string illness, string treatment)
         {
-            if (warningMessage.EndsWith("-1"))
-            {
-                warningMessage = warningMessage.Substring(0, warningMessage.Length - 2);
-            }
-            for (int i = Warnings.Count - 1; i >= 0; i--)
-            {
-                if (Warnings[i].Message == warningMessage)
-                {
-                    Warnings.RemoveAt(i);
-                    return;
-                }
-            }
+            Illness = illness;
+            Treatment = treatment;
         }
 
-        public ResidentParams(string FirstName, string LastName, string Patronymic, uint Age, uint RoomNumber, int Balance, uint Health, List<Warning> Warnings)
-        {
-            this.FirstName = FirstName;
-            this.LastName = LastName;
-            this.Patronymic = Patronymic;
-            this.Age = Age;
-            this.RoomNumber = RoomNumber;
-            this.Balance = Balance;
-            this.Health = Health;
-            this.Warnings = Warnings;
-        }
-
-
-        public int Balance { get { return _balance; } set { _balance = value; } }
-        public uint Health
-        {
-            get { return _health; }
-            set { if (value <= 100) { _health = value; } else { _health = 100; } }
-        }
-        public string FirstName
-        {
-            get
-            {
-                return _firstName;
-            }
-            set
-            {
-                if (value.Length > 100) { _firstName = value.Substring(0, 100); }
-                else { _firstName = value; }
-            }
-        }
-
-        public string LastName
-        {
-            get
-            {
-                return _lastName;
-            }
-            set
-            {
-                if (value.Length > 100) { _lastName = value.Substring(0, 100); }
-                else { _lastName = value; }
-            }
-        }
-
-        public string Patronymic
-        {
-            get
-            {
-                return _patronymic;
-            }
-            set
-            {
-                if (value.Length > 100) { _patronymic = value.Substring(0, 100); }
-                else { _patronymic = value; }
-            }
-        }
-
-        public uint Age
-        {
-            get { return _age; }
-            set { if (value <= 120) { _age = value; } else { _age = 120; } }
-        }
-
-        public uint RoomNumber
-        {
-            get { return _roomNumber; }
-            set { if (value > 0 && value <= 9999) { _roomNumber = value; } else { _roomNumber = 0; } }
-        }
-
-
+        /// <summary>
+        /// Пустой конструктор для EF.
+        /// </summary>
+        public HealthPrescription() { }
     }
 }

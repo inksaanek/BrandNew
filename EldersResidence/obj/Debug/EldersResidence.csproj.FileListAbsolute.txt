@@ -43,3 +43,35 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResiden
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\here comes the money.wav
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\money2.wav
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\yay.wav
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\localdb.mdf
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\localdb_log.ldf
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\here comes the money.wav
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\money2.wav
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Sounds\yay.wav
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\DataAccessLayer.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Buffers.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Memory.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Text.Json.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\EntityFramework.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Dapper.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\BusinessLogical.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\DataAccessLayer.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Buffers.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Memory.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Text.Json.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\EntityFramework.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Dapper.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentRedactionForm.resources

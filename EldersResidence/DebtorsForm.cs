@@ -22,16 +22,17 @@ namespace EldersResidence
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт форму должников.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
         public DebtorsForm(Logic logic)
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
+
         /// <summary>
         /// При открытии формы заполняет таблицу должниками.
         /// </summary>
@@ -39,6 +40,7 @@ namespace EldersResidence
         {
             RefreshGrid();
         }
+
         /// <summary>
         /// Обновляет данные в таблице.
         /// </summary>
@@ -48,16 +50,17 @@ namespace EldersResidence
             List<Resident> debtors = _logic.GetDebtors();
             for (int i = 0; i < debtors.Count; i++)
             {
-                ResidentParams rp = debtors[i].ResidentParams;
+                Resident r = debtors[i];
                 dataGridViewDebtors.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance);
+                    r.FirstName,
+                    r.LastName,
+                    r.Patronymic,
+                    r.Age,
+                    r.RoomNumber,
+                    r.Balance);
             }
         }
+
         /// <summary>
         /// Закрывает форму.
         /// </summary>
@@ -65,11 +68,14 @@ namespace EldersResidence
         {
             this.Close();
         }
+
         private void labelTitle_Click(object sender, EventArgs e)
         {
-
         }
 
+        /// <summary>
+        /// Выселяет всех должников.
+        /// </summary>
         private void RemoveDebtorsButton_Click(object sender, EventArgs e)
         {
             List<Resident> debtors = _logic.GetDebtors();
@@ -77,13 +83,18 @@ namespace EldersResidence
             {
                 _logic.DeleteResident(debtor);
             }
-            if (debtors.Count > 0) {
+            if (debtors.Count > 0)
+            {
                 soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
                 soundPlayer.Play();
                 RefreshGrid();
                 MessageBox.Show("Все должники успешно выселены!");
-            } else { RefreshGrid(); MessageBox.Show("Должников нет!"); }
-            
+            }
+            else
+            {
+                RefreshGrid();
+                MessageBox.Show("Должников нет!");
+            }
         }
     }
 }

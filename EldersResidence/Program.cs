@@ -1,9 +1,9 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using System.Configuration;
 using System.Windows.Forms;
 using BusinessLogical;
+using DataAccessLayer;
+using Model;
 
 namespace EldersResidence
 {
@@ -17,7 +17,20 @@ namespace EldersResidence
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Logic logic = new Logic();
+
+            // Выбор репозитория из app.config
+            string repoType = ConfigurationManager.AppSettings["RepositoryType"];
+            IRepository<Resident> repository;
+            if (repoType == "Dapper")
+            {
+                repository = new DapperRepository();
+            }
+            else
+            {
+                repository = new EntityRepository<Resident>();
+            }
+
+            Logic logic = new Logic(repository);
             Application.Run(new Form1(logic));
         }
     }

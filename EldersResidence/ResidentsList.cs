@@ -18,16 +18,17 @@ namespace EldersResidence
     public partial class ResidentsList : Form
     {
         private readonly Logic _logic;
+
         /// <summary>
         /// Создаёт форму со списком жителей.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
         public ResidentsList(Logic logic)
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
             _logic = logic;
         }
+
         /// <summary>
         /// При открытии формы заполняет таблицу жителями.
         /// </summary>
@@ -35,28 +36,30 @@ namespace EldersResidence
         {
             RefreshGrid();
         }
+
         /// <summary>
         /// Обновляет данные в таблице.
         /// </summary>
         private void RefreshGrid()
         {
             dataGridViewResidents.Rows.Clear();
-            for (int i = 0; i < _logic.Residents.Count; i++)
+            List<Resident> residents = _logic.Residents;
+            for (int i = 0; i < residents.Count; i++)
             {
-                Resident resident = _logic.Residents[i];
-                ResidentParams rp = resident.ResidentParams;
+                Resident r = residents[i];
                 dataGridViewResidents.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance,
-                    rp.Health,
-                    rp.Warnings.Count,
-                    rp.HealthPrescriptions.Count);
+                    r.FirstName,
+                    r.LastName,
+                    r.Patronymic,
+                    r.Age,
+                    r.RoomNumber,
+                    r.Balance,
+                    r.Health,
+                    r.Warnings.Count,
+                    r.HealthPrescriptions.Count);
             }
         }
+
         /// <summary>
         /// Открывает карточку выбранного жителя.
         /// </summary>
@@ -73,6 +76,7 @@ namespace EldersResidence
             residentForm.ShowDialog();
             RefreshGrid();
         }
+
         /// <summary>
         /// Удаляет выбранного жителя.
         /// </summary>
@@ -86,7 +90,7 @@ namespace EldersResidence
             int index = dataGridViewResidents.SelectedRows[0].Index;
             Resident resident = _logic.Residents[index];
             DialogResult result = MessageBox.Show(
-                "Удалить жителя " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName + "?",
+                "Удалить жителя " + resident.LastName + " " + resident.FirstName + "?",
                 "Подтверждение",
                 MessageBoxButtons.YesNo);
             if (result == DialogResult.Yes)
@@ -97,6 +101,7 @@ namespace EldersResidence
                 RefreshGrid();
             }
         }
+
         /// <summary>
         /// Открывает форму добавления жителя.
         /// </summary>
@@ -104,9 +109,9 @@ namespace EldersResidence
         {
             ResidentRedactionForm redactionForm = new ResidentRedactionForm(_logic, null);
             redactionForm.ShowDialog();
-
             RefreshGrid();
         }
+
         /// <summary>
         /// Закрывает форму.
         /// </summary>
@@ -114,9 +119,9 @@ namespace EldersResidence
         {
             this.Close();
         }
+
         private void dataGridViewResidents_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
-
         }
     }
 }
