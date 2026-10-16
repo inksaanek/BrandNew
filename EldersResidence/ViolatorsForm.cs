@@ -44,6 +44,8 @@ namespace EldersResidence
             comboBoxType.Items.Add("7 и больше предупреждений");
             comboBoxType.SelectedIndex = 0;
         }
+
+        string mode = "";
         /// <summary>
         /// Заполняет таблицу нарушителями по выбранному режиму.
         /// </summary>
@@ -56,7 +58,7 @@ namespace EldersResidence
                 MessageBox.Show("Выберите тип");
                 return;
             }
-            string mode = comboBoxType.SelectedItem.ToString();
+            mode = comboBoxType.SelectedItem.ToString();
             List<Resident> violators;
             if (mode == "Дисциплинарные нарушения")
             {
@@ -96,7 +98,19 @@ namespace EldersResidence
 
         private void RemoveRuleViolatorsButton_Click(object sender, EventArgs e)
         {
-            List<Resident> ruleViolators = _logic.GetRuleViolators();
+            List<Resident> ruleViolators = new List<Resident>();
+            if (mode == "Дисциплинарные нарушения")
+            {
+                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
+            }
+            else if (mode == "Антисанитария")
+            {
+                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
+            }
+            else
+            {
+                ruleViolators = _logic.GetRuleViolators();
+            }
             foreach (Resident ruleViolator in ruleViolators)
             {
                 _logic.DeleteResident(ruleViolator);
@@ -107,7 +121,9 @@ namespace EldersResidence
                 RefreshGrid();
                 MessageBox.Show("Все нарушители успешно выселены!");
             } else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
+            mode = "";
             RefreshGrid();
+            
         }
 
         private void RefreshGrid()

@@ -18,7 +18,9 @@ namespace DataAccessLayer
         private string connectionString;
         public DapperRepository()
         {
-            this.connectionString = ConnectionStringProvider.Build();
+            this.connectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;" +
+                   "AttachDbFilename=C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\localdb.mdf;" +
+                   "Integrated Security=True";
         }
 
         public DapperRepository(string connectionString)
@@ -66,10 +68,10 @@ namespace DataAccessLayer
                 FirstName = resident.ResidentParams.FirstName,
                 LastName = resident.ResidentParams.LastName,
                 Patronymic = resident.ResidentParams.Patronymic,
-                Age = (int)resident.ResidentParams.Age,
-                RoomNumber = (int)resident.ResidentParams.RoomNumber,
+                Age = resident.ResidentParams.Age,
+                RoomNumber = resident.ResidentParams.RoomNumber,
                 Balance = resident.ResidentParams.Balance,
-                Health = (int)resident.ResidentParams.Health,
+                Health = resident.ResidentParams.Health,
                 WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
                 HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions)
             };
@@ -111,10 +113,10 @@ namespace DataAccessLayer
                 FirstName = resident.ResidentParams.FirstName,
                 LastName = resident.ResidentParams.LastName,
                 Patronymic = resident.ResidentParams.Patronymic,
-                Age = (int)resident.ResidentParams.Age,
-                RoomNumber = (int)resident.ResidentParams.RoomNumber,
+                Age = resident.ResidentParams.Age,
+                RoomNumber = resident.ResidentParams.RoomNumber,
                 Balance = resident.ResidentParams.Balance,
-                Health = (int)resident.ResidentParams.Health,
+                Health = resident.ResidentParams.Health,
                 WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
                 HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions),
                 Id = resident.Id
@@ -156,10 +158,10 @@ namespace DataAccessLayer
                     res.ResidentParams.FirstName,
                     res.ResidentParams.LastName,
                     res.ResidentParams.Patronymic,
-                    (int)res.ResidentParams.Age,
-                    (int)res.ResidentParams.RoomNumber,
+                    res.ResidentParams.Age,
+                    res.ResidentParams.RoomNumber,
                     res.ResidentParams.Balance,
-                    (int)res.ResidentParams.Health,
+                    res.ResidentParams.Health,
                     warningsJson,
                     prescriptionsJson);
             }
@@ -207,10 +209,10 @@ namespace DataAccessLayer
                 (string)row.FirstName,
                 (string)row.LastName,
                 (string)row.Patronymic,
-                Convert.ToUInt32(row.Age),
-                Convert.ToUInt32(row.RoomNumber),
+                Convert.ToInt32(row.Age),
+                Convert.ToInt32(row.RoomNumber),
                 Convert.ToInt32(row.Balance),
-                Convert.ToUInt32(row.Health),
+                Convert.ToInt32(row.Health),
                 warnings);
 
             if (healthPrescriptions != null)

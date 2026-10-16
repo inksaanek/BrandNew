@@ -28,7 +28,7 @@ namespace DataAccessLayer
         }
         public void Update(Resident resident)
         {
-            Resident temp = _context.Set<Resident>().Include("ResidentParams").FirstOrDefault(r => r.Id == resident.Id);
+            Resident temp = _context.Set<Resident>().FirstOrDefault(r => r.Id == resident.Id);
             if (temp == null) { return; }
             temp.ResidentParams.FirstName = resident.ResidentParams.FirstName;
             temp.ResidentParams.LastName = resident.ResidentParams.LastName;
@@ -44,7 +44,7 @@ namespace DataAccessLayer
         public void UpdateAll(List<Resident> residents)
         {
             int[] ids = residents.Select(r => r.Id).ToArray();
-            Dictionary<int, Resident> tempResidents = _context.Set<Resident>().Include("ResidentParams").Where(r => ids.Contains(r.Id)).ToDictionary(r => r.Id);
+            Dictionary<int, Resident> tempResidents = _context.Set<Resident>().Where(r => ids.Contains(r.Id)).ToDictionary(r => r.Id);
 
             foreach (Resident resident in residents)
             {

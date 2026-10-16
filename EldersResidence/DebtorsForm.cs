@@ -25,7 +25,7 @@ namespace EldersResidence
         /// <summary>
         /// Создаёт форму должников.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
+        /// <param name="logic">Общий экземпляр бизнес логики</param>
         public DebtorsForm(Logic logic)
         {
             InitializeComponent();
@@ -33,7 +33,7 @@ namespace EldersResidence
             _logic = logic;
         }
         /// <summary>
-        /// При открытии формы заполняет таблицу должниками.
+        /// При открытии формы заполняет таблицу должниками
         /// </summary>
         private void DebtorsForm_Load(object sender, EventArgs e)
         {

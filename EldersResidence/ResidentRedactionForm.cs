@@ -178,14 +178,13 @@ namespace EldersResidence
                     textBoxFirstName.Text,
                     textBoxLastName.Text,
                     textBoxPatronymic.Text,
-                    (uint)numericAge.Value,
-                    (uint)numericRoom.Value,
+                    (int)numericAge.Value,
+                    (int)numericRoom.Value,
                     (int)numericBalance.Value,
                     100,
                     warnings);
-                _logic.CreateResident(rp);
-                MessageBox.Show(_logic.ExitMessage);
-                _logic.ResetExitMessage();
+                string em = _logic.CreateResident(rp);
+                MessageBox.Show(em);
                 this.Close();
                 return;
             }
@@ -193,11 +192,10 @@ namespace EldersResidence
             _logic.UpdateResidentParatemer("firstname", index, textBoxFirstName.Text);
             _logic.UpdateResidentParatemer("lastname", index, textBoxLastName.Text);
             _logic.UpdateResidentParatemer("patronymic", index, textBoxPatronymic.Text);
-            _logic.UpdateResidentParatemer("age", index, (uint)numericAge.Value);
-            _logic.UpdateResidentParatemer("roomnumber", index, (uint)numericRoom.Value);
+            _logic.UpdateResidentParatemer("age", index, (int)numericAge.Value);
+            _logic.UpdateResidentParatemer("roomnumber", index, (int)numericRoom.Value);
             _logic.UpdateResidentParatemer("balance", index, (int)numericBalance.Value);
             MessageBox.Show("Изменения сохранены");
-            _logic.ResetExitMessage();
             this.Close();
         }
         /// <summary>
@@ -225,9 +223,8 @@ namespace EldersResidence
             string type = comboBoxWarningType.SelectedItem.ToString();
             if (type == "Дисциплинарные нарушения") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; } else if (type == "Антисанитария") { type = $"{Warning.WarningType.AntiSanitation.ToString()}"; }
             string value = type + "*" + textBoxWarningMessage.Text;
-            _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
-            MessageBox.Show(_logic.ExitMessage);
-            _logic.ResetExitMessage();
+            string em = _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
+            MessageBox.Show(em);
             textBoxWarningMessage.Text = "";
             RefreshWarningsList();
         }
@@ -241,9 +238,8 @@ namespace EldersResidence
                 return;
             }
             string value = listBoxWarnings.SelectedItem.ToString().Replace("Дисциплинарный проступок: ", "DisciplinaryOffense*").Replace("Антисанитария: ", "AntiSanitation*") + "-1";
-            _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
-            MessageBox.Show(_logic.ExitMessage);
-            _logic.ResetExitMessage();
+            string em = _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
+            MessageBox.Show(em);
             RefreshWarningsList();
         }
         /// <summary>
@@ -263,9 +259,8 @@ namespace EldersResidence
             }
             string illness = comboBoxIllness.SelectedItem.ToString();
             string value = illness + "*" + textBoxTreatment.Text;
-            _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
-            MessageBox.Show(_logic.ExitMessage);
-            _logic.ResetExitMessage();
+            string em = _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
+            MessageBox.Show(em);
             textBoxTreatment.Text = "";
             RefreshIllnessesList();
             RefreshHealthField();
@@ -280,9 +275,8 @@ namespace EldersResidence
                 return;
             }
             string value = listBoxIllnesses.SelectedItem.ToString().Replace(": ", "*") + "-1";
-            _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
-            MessageBox.Show(_logic.ExitMessage);
-            _logic.ResetExitMessage();
+            string em = _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
+            MessageBox.Show(em);
             RefreshIllnessesList();
             RefreshHealthField();
         }

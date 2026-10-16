@@ -68,16 +68,15 @@ namespace EldersResidence
         /// </summary>
         private void buttonChargeAll_Click(object sender, EventArgs e)
         {
-            _logic.ChargeDaily();
+            string em = _logic.ChargeDaily();
             soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "here comes the money.wav");
-            if (!_logic.ExitMessage.StartsWith("Ошибка"))
+            if (!em.StartsWith("Ошибка"))
             {
                 soundPlayer.PlaySync();
                 soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "money2.wav");
                 soundPlayer.Play();
             }
-            MessageBox.Show(_logic.ExitMessage);
-            _logic.ResetExitMessage();
+            MessageBox.Show(em);
         }
         /// <summary>
         /// Закрывает приложение.

@@ -91,9 +91,8 @@ namespace EldersResidence
                 MessageBoxButtons.YesNo);
             if (result == DialogResult.Yes)
             {
-                _logic.DeleteResident(resident);
-                MessageBox.Show(_logic.ExitMessage);
-                _logic.ResetExitMessage();
+                string em = _logic.DeleteResident(resident);
+                MessageBox.Show(em);
                 RefreshGrid();
             }
         }

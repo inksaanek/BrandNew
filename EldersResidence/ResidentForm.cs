@@ -70,9 +70,8 @@ namespace EldersResidence
 
             if (result == DialogResult.Yes)
             {
-                _logic.DeleteResident(_resident);
-                MessageBox.Show(_logic.ExitMessage);
-                _logic.ResetExitMessage();
+                string em = _logic.DeleteResident(_resident);
+                MessageBox.Show(em);
                 this.Close();
             }
         }
