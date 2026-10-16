@@ -12,7 +12,7 @@ namespace EldersConsoleApp
 {
     internal class Program
     {
-        static Logic _logic = new Logic();
+        static Logic _logic = new Logic("EF");
         /// <summary>
         /// Точка входа в консольное приложение.
         /// </summary>

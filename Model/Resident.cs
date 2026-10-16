@@ -1,9 +1,10 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using System.ComponentModel.DataAnnotations.Schema;
 namespace Model
 {
     public class Resident : IDomainObject
@@ -31,7 +32,7 @@ namespace Model
             this.warningType = warningType;
             Message = message;
         }
-
+        public Warning() { }
         public static int GetWarningTypeEndIndex(string warningType)
         {
             for (int i = 0; i < warningType.Length; i++)
@@ -53,7 +54,7 @@ namespace Model
             return WarningType.NULL;
         }
     }
-
+    
     public class ResidentParams
     {
         public const uint GOOD_HEALTH = 70;
@@ -67,12 +68,46 @@ namespace Model
         private uint _roomNumber;
         private int _balance;
         private uint _health;
-        public List<Warning> Warnings { get; set; }
 
+        [NotMapped]
+        public List<Warning> Warnings { get; set; }
+        public string WarningsJson
+        {
+            get { return JsonConvert.SerializeObject(Warnings); }
+            set 
+            {
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    Warnings = new List<Warning>();
+                }
+                else
+                { 
+                    Warnings = JsonConvert.DeserializeObject<List<Warning>>(value);
+                }
+            }
+        }
         /// <summary>
         /// Key - болезнь, Value - назначенное лечение 
         /// </summary>
-        public Dictionary<string, string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
+        /// 
+        [NotMapped]
+        public Dictionary<string,string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
+        public string HealthPrescriptionsJson
+        {
+            get { return JsonConvert.SerializeObject(HealthPrescriptionsJson); }
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    HealthPrescriptions = new Dictionary<string, string>();
+                }
+                else
+                {
+                    HealthPrescriptions = JsonConvert.DeserializeObject<Dictionary<string, string>>(value);
+                }
+            }
+        }
+
         public void RemoveWarningByString(string warningMessage)
         {
             if (warningMessage.EndsWith("-1"))

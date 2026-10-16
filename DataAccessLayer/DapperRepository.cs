@@ -1,140 +1,228 @@
-﻿using System;
+﻿using Dapper;
+using Model;
+using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Dapper;
-using Model;
-using System.Text.Json;
-
+using static Dapper.SqlMapper;
+using System.Configuration;
 namespace DataAccessLayer
 {
-    public class DapperRepository: IRepository<Resident>
+    public class DapperRepository : IRepository<Resident>
     {
-        static string connectionString = "data source=(localdb)" + "\\MSSQLLocalDB; Initial Catalog=DbConnection; Integrated Security=True";
+        private string selectColumns = "Id, FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, WarningsJson, HealthPrescriptionsJson";
+        private string connectionString;
+        public DapperRepository()
+        {
+            this.connectionString = ConnectionStringProvider.Build();
+        }
 
-        IDbConnection db = new SqlConnection(connectionString);
+        public DapperRepository(string connectionString)
+        {
+            this.connectionString = connectionString;
+        }
+
+        private void UseScript(string query, object parameters = null)
+        {
+            if (string.IsNullOrEmpty(query)) { return; }
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                db.Execute(query, parameters);
+            }
+        }
+
         public IEnumerable<Resident> ReadAll()
         {
-            return db.Query<Resident>("SELECT * FROM Residents").ToList();
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                List<dynamic> rows = db.Query("SELECT " + selectColumns + " FROM Residents").ToList();
+                List<Resident> result = new List<Resident>(rows.Count);
+                foreach (dynamic row in rows)
+                {
+                    result.Add(MapRowToResident(row));
+                }
+                return result;
+            }
         }
-        public void Add(Resident resident) 
-        {
-            //this.FirstName = FirstName;
-            //this.LastName = LastName;
-            //this.Patronymic = Patronymic;
-            //this.Age = Age;
-            //this.RoomNumber = RoomNumber;
-            //this.Balance = Balance;
-            //this.Health = Health;
-            //this.Warnings = Warnings;
-            var sqlQuery = "INSERT INTO Residents (FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, WarningsJson)" + "VALUES (@FirstName, @LastName, @Patronymic, @Age, @RoomNumber, @Balance, @Health, @WarningsJson)" + "SELECT CAST(SCOPE_IDENTITY() as int)";
 
-            var tempParameters = new
+        public void Add(Resident resident)
+        {
+            if (resident == null || resident.ResidentParams == null) { return; }
+            string sqlQuery =
+                "INSERT INTO Residents " +
+                "(FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, " +
+                " WarningsJson, HealthPrescriptionsJson) " +
+                "OUTPUT INSERTED.Id " +
+                "VALUES " +
+                "(@FirstName, @LastName, @Patronymic, @Age, @RoomNumber, @Balance, @Health, " +
+                " @WarningsJson, @HealthPrescriptionsJson)";
+
+            object tempParameters = new
             {
                 FirstName = resident.ResidentParams.FirstName,
                 LastName = resident.ResidentParams.LastName,
                 Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
+                Age = (int)resident.ResidentParams.Age,
+                RoomNumber = (int)resident.ResidentParams.RoomNumber,
                 Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings)
+                Health = (int)resident.ResidentParams.Health,
+                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
+                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions)
             };
 
-            int residentId = db.Query<int>(sqlQuery, tempParameters).FirstOrDefault();
-            resident.Id = residentId;
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                int residentId = db.ExecuteScalar<int>(sqlQuery, tempParameters);
+                if (residentId > 0)
+                {
+                    resident.Id = residentId;
+                }
+            }
         }
+
         public void Delete(Resident resident)
         {
-            var sqlQuery = "DELETE FROM Residents WHERE Id = " + resident.Id;
-            db.Execute(sqlQuery);
+            UseScript("DELETE FROM Residents WHERE Id = @Id", new { Id = resident.Id });
         }
-        public Resident ReadById(int Id) 
-        {
-            var sqlQuery = "SELECT * FROM Residents WHERE Id = " + Id;
-            var residentParams = db.Query(sqlQuery).FirstOrDefault();
-            List<Warning> warnings = JsonSerializer.Deserialize<List<Warning>>(residentParams.Warnings);
-            Resident resident = new Resident(new ResidentParams
-                (
-                    (string)residentParams.FirstName,
-                    (string)residentParams.LastName,
-                    (string)residentParams.Patronymic,
-                    (uint)residentParams.Age,
-                    (uint)residentParams.RoomNumber,
-                    (int)residentParams.Balance,
-                    (uint)residentParams.Health,
-                    warnings
-                )
-                );
-            return resident;
-        }
-        public void Update(Resident resident) 
-        {
-            var sqlQuery = "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson";
 
-            var tempParameters = new
+        public Resident ReadById(int Id)
+        {
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                dynamic row = db.QueryFirstOrDefault("SELECT " + selectColumns + " FROM Residents WHERE Id = @Id", new { Id = Id });
+                if (row == null) { return null; }
+                return MapRowToResident(row);
+            }
+        }
+
+        public void Update(Resident resident)
+        {
+            if (resident == null || resident.ResidentParams == null) { return; }
+
+            string sqlQuery =
+                "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson, HealthPrescriptionsJson = @HealthPrescriptionsJson WHERE Id = @Id";
+
+            object tempParameters = new
             {
                 FirstName = resident.ResidentParams.FirstName,
                 LastName = resident.ResidentParams.LastName,
                 Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
+                Age = (int)resident.ResidentParams.Age,
+                RoomNumber = (int)resident.ResidentParams.RoomNumber,
                 Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings)
+                Health = (int)resident.ResidentParams.Health,
+                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
+                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions),
+                Id = resident.Id
             };
 
-            db.Execute(sqlQuery, tempParameters);
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                db.Execute(sqlQuery, tempParameters);
+            }
         }
-        public void UpdateAll(List<Resident> residents) 
+
+        public void UpdateAll(List<Resident> residents)
         {
+            if (residents == null || residents.Count == 0) { return; }
+
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("Id", typeof(int));
             dataTable.Columns.Add("FirstName", typeof(string));
             dataTable.Columns.Add("LastName", typeof(string));
             dataTable.Columns.Add("Patronymic", typeof(string));
-            dataTable.Columns.Add("Age", typeof(uint));
-            dataTable.Columns.Add("RoomNumber", typeof(uint));
+            dataTable.Columns.Add("Age", typeof(int));
+            dataTable.Columns.Add("RoomNumber", typeof(int));
             dataTable.Columns.Add("Balance", typeof(int));
-            dataTable.Columns.Add("Health", typeof(uint));
+            dataTable.Columns.Add("Health", typeof(int));
             dataTable.Columns.Add("WarningsJson", typeof(string));
+            dataTable.Columns.Add("HealthPrescriptionsJson", typeof(string));
 
-            foreach (Resident res in residents) 
+            // Age, RoomNumber, Health переведены в int т.к unit не поддерживается в tvp
+
+            foreach (Resident res in residents)
             {
-                string warnings = JsonSerializer.Serialize(res.ResidentParams.Warnings);
-                dataTable.Rows.Add(res.Id, res.ResidentParams.FirstName, res.ResidentParams.LastName, res.ResidentParams.Patronymic, res.ResidentParams.Age, res.ResidentParams.RoomNumber, res.ResidentParams.Balance, res.ResidentParams.Health, warnings);
+                if (res == null || res.ResidentParams == null) { continue; }
+
+                string warningsJson = JsonConvert.SerializeObject(res.ResidentParams.Warnings);
+                string prescriptionsJson = JsonConvert.SerializeObject(res.ResidentParams.HealthPrescriptions);
+
+                dataTable.Rows.Add(
+                    res.Id,
+                    res.ResidentParams.FirstName,
+                    res.ResidentParams.LastName,
+                    res.ResidentParams.Patronymic,
+                    (int)res.ResidentParams.Age,
+                    (int)res.ResidentParams.RoomNumber,
+                    res.ResidentParams.Balance,
+                    (int)res.ResidentParams.Health,
+                    warningsJson,
+                    prescriptionsJson);
             }
 
-            var tvp = dataTable.AsTableValuedParameter("ResidentParamsUpdateTable");
-            var sqlQuery = "UPDATE R SET FirstName = T.FirstName, LastName = T.LastName, Patronymic = T.Patronymic, Age = T.Age, RoomNumber = T.RoomNumber, Balance = T.Balance, Health = T.Health, WarningsJson = T.WarningsJson" +
-                "FROM Residents R" +
-                "INNER JOIN @tvp T ON R.Id = T.Id";
+            ICustomQueryParameter tvp = dataTable.AsTableValuedParameter("ResidentParamsUpdateTable");
 
-            db.Execute(sqlQuery, new { tvp });
+            string sqlQuery =
+                "UPDATE R SET FirstName = T.FirstName, LastName = T.LastName, Patronymic = T.Patronymic, Age = T.Age, RoomNumber = T.RoomNumber, Balance = T.Balance, Health = T.Health, WarningsJson = T.WarningsJson, HealthPrescriptionsJson = T.HealthPrescriptionsJson FROM Residents R INNER JOIN @tvp T ON R.Id = T.Id";
 
-            //foreach (Resident resident in residents)
-            //{
-            //    var sqlQuery = "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson" + "WHERE Id = @Id";
-
-            //    var tempParameters = new
-            //    {
-            //        FirstName = resident.ResidentParams.FirstName,
-            //        LastName = resident.ResidentParams.LastName,
-            //        Patronymic = resident.ResidentParams.Patronymic,
-            //        Age = resident.ResidentParams.Age,
-            //        RoomNumber = resident.ResidentParams.RoomNumber,
-            //        Balance = resident.ResidentParams.Balance,
-            //        Health = resident.ResidentParams.Health,
-            //        WarningsJson = JsonSerializer.Serialize(resident.ResidentParams.Warnings),
-            //        Id = resident.Id
-            //    };
-
-            //    db.Execute(sqlQuery, tempParameters);
+            using (IDbConnection db = new SqlConnection(connectionString))
+            {
+                db.Execute(sqlQuery, new { tvp = tvp });
             }
         }
-        
+
+        /// <summary>
+        /// преобразовать dynamic row из Dapper в Resident
+        /// </summary>
+        private Resident MapRowToResident(dynamic row)
+        {
+            string warningsJson = (string)row.WarningsJson;
+            string prescriptionsJson = (string)row.HealthPrescriptionsJson;
+
+            List<Warning> warnings;
+            if (string.IsNullOrWhiteSpace(warningsJson))
+            {
+                warnings = new List<Warning>();
+            }
+            else
+            {
+                warnings = JsonConvert.DeserializeObject<List<Warning>>(warningsJson);
+            }
+
+            Dictionary<string, string> healthPrescriptions;
+            if (string.IsNullOrWhiteSpace(prescriptionsJson))
+            {
+                healthPrescriptions = new Dictionary<string, string>();
+            }
+            else
+            {
+                healthPrescriptions = JsonConvert.DeserializeObject<Dictionary<string, string>>(prescriptionsJson);
+            }
+
+            ResidentParams residentParams = new ResidentParams(
+                (string)row.FirstName,
+                (string)row.LastName,
+                (string)row.Patronymic,
+                Convert.ToUInt32(row.Age),
+                Convert.ToUInt32(row.RoomNumber),
+                Convert.ToInt32(row.Balance),
+                Convert.ToUInt32(row.Health),
+                warnings);
+
+            if (healthPrescriptions != null)
+            {
+                residentParams.HealthPrescriptions = healthPrescriptions;
+            }
+
+            Resident resident = new Resident(residentParams);
+            resident.Id = (int)row.Id;
+            return resident;
+        }
+
+        public void Dispose() { }
     }
 }

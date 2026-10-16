@@ -10,11 +10,32 @@ namespace BusinessLogical
 {
     public class Logic
     {
-        public Logic() { }
+        
 
-        //public List<Resident> Residents { get; private set; } = new List<Resident>();
-        IRepository<Resident> repository = new DapperRepository();
-
+        //---------------------------------------------------------
+        //вот тут тип бд задать VVV
+        private Context _context;
+        private IRepository<Resident> repository;
+        public List<Resident> Residents { get; private set; } = new List<Resident>();
+        //IRepository<Resident> repository = new DapperRepository();
+        public Logic(string repType)
+        {
+            if (repType == "EF")
+            {
+                _context = new Context();
+                repository = new EntityRepository(_context); 
+            }
+            else
+            {
+                repository = new DapperRepository();
+            }
+            ReloadResidents();
+        }
+        //---------------------------------------------------------
+        private void ReloadResidents()
+        {
+            Residents = repository.ReadAll().ToList();
+        }
         public string ExitMessage { get; private set; }
         public int MAX_COST_PER_DAY { get; set; } = 1000;
         Dictionary<string, uint> illnesses = new Dictionary<string, uint>()
