@@ -11,12 +11,15 @@ namespace Model
     {
         public int Id { get; set; }
         public ResidentParams ResidentParams { get; set; }
+
         public Resident(ResidentParams ResidentParams)
         {
             this.ResidentParams = ResidentParams;
         }
+
         public Resident() { }
     }
+
     public class Warning
     {
         public enum WarningType
@@ -25,36 +28,29 @@ namespace Model
             AntiSanitation,
             NULL
         }
+
         public string Message { get; set; }
         public WarningType warningType { get; set; }
+
         public Warning(WarningType warningType, string message)
         {
             this.warningType = warningType;
             Message = message;
         }
+
         public Warning() { }
+
         public static int GetWarningTypeEndIndex(string warningType)
         {
-            for (int i = 0; i < warningType.Length; i++)
-                if (warningType[i] == '*') return i;
-            return warningType.Length;
+            return WarningParser.GetWarningTypeEndIndex(warningType);
         }
+
         public static WarningType GetWarningType(string warningType)
         {
-            int subStrIndex = GetWarningTypeEndIndex(warningType);
-            switch (warningType.ToLower())
-            {
-                case "disciplinaryoffense":
-                    return WarningType.DisciplinaryOffense;
-                case "antisanitation":
-                    return WarningType.AntiSanitation;
-                default:
-                    break;
-            }
-            return WarningType.NULL;
+            return WarningParser.GetWarningType(warningType);
         }
     }
-    
+
     public class ResidentParams
     {
         public const uint GOOD_HEALTH = 70;
@@ -64,72 +60,45 @@ namespace Model
         private string _lastName;
         private string _patronymic;
 
-
-        
-
         private int _age;
         private int _roomNumber;
         private int _health;
         private int _balance;
+
         public int Age
         {
             get { return _age; }
-            set { if (value >= 0 && value <= 120) { _age = value; } else { _age = 120; } }
+            set { _age = ResidentValidator.ValidateAge(value); }
         }
 
         public int RoomNumber
         {
             get { return _roomNumber; }
-            set { if (value > 0 && value <= 9999) { _roomNumber = value; } else { _roomNumber = 0; } }
+            set { _roomNumber = ResidentValidator.ValidateRoomNumber(value); }
         }
 
         public int Health
         {
             get { return _health; }
-            set { if (value >= 0 && value <= 100) { _health = value; } else { _health = 100; } }
+            set { _health = ResidentValidator.ValidateHealth(value); }
         }
-
-
-
-
 
         [NotMapped]
         public List<Warning> Warnings { get; set; }
+
         public string WarningsJson
         {
-            get { return JsonConvert.SerializeObject(Warnings); }
-            set 
-            {
-                if (string.IsNullOrWhiteSpace(value))
-                {
-                    Warnings = new List<Warning>();
-                }
-                else
-                { 
-                    Warnings = JsonConvert.DeserializeObject<List<Warning>>(value);
-                }
-            }
+            get { return ResidentJsonSerializer.SerializeWarnings(Warnings); }
+            set { Warnings = ResidentJsonSerializer.DeserializeWarnings(value); }
         }
-        /// <summary>
-        /// Key - болезнь, Value - назначенное лечение 
-        /// </summary>
-        /// 
+
         [NotMapped]
-        public Dictionary<string,string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
+        public Dictionary<string, string> HealthPrescriptions { get; set; } = new Dictionary<string, string>();
+
         public string HealthPrescriptionsJson
         {
-            get { return JsonConvert.SerializeObject(HealthPrescriptions); }
-            set
-            {
-                if (string.IsNullOrWhiteSpace(value))
-                {
-                    HealthPrescriptions = new Dictionary<string, string>();
-                }
-                else
-                {
-                    HealthPrescriptions = JsonConvert.DeserializeObject<Dictionary<string, string>>(value);
-                }
-            }
+            get { return ResidentJsonSerializer.SerializeHealthPrescriptions(HealthPrescriptions); }
+            set { HealthPrescriptions = ResidentJsonSerializer.DeserializeHealthPrescriptions(value); }
         }
 
         public void RemoveWarningByString(string warningMessage)
@@ -147,11 +116,13 @@ namespace Model
                 }
             }
         }
+
         public ResidentParams()
         {
             Warnings = new List<Warning>();
             HealthPrescriptions = new Dictionary<string, string>();
         }
+
         public ResidentParams(string FirstName, string LastName, string Patronymic, int Age, int RoomNumber, int Balance, int Health, List<Warning> Warnings)
         {
             this.FirstName = FirstName;
@@ -164,47 +135,122 @@ namespace Model
             this.Warnings = Warnings;
         }
 
+        public int Balance
+        {
+            get { return _balance; }
+            set { _balance = ResidentValidator.ValidateBalance(value); }
+        }
 
-        public int Balance { get { return _balance; } set { _balance = value; } }
         public string FirstName
         {
-            get
-            {
-                return _firstName;
-            }
-            set
-            {
-                if (value.Length > 100) { _firstName = value.Substring(0, 100); }
-                else { _firstName = value; }
-            }
+            get { return _firstName; }
+            set { _firstName = ResidentValidator.ValidateName(value); }
         }
 
         public string LastName
         {
-            get
-            {
-                return _lastName;
-            }
-            set
-            {
-                if (value.Length > 100) { _lastName = value.Substring(0, 100); }
-                else { _lastName = value; }
-            }
+            get { return _lastName; }
+            set { _lastName = ResidentValidator.ValidateName(value); }
         }
 
         public string Patronymic
         {
-            get
-            {
-                return _patronymic;
-            }
-            set
-            {
-                if (value.Length > 100) { _patronymic = value.Substring(0, 100); }
-                else { _patronymic = value; }
-            }
+            get { return _patronymic; }
+            set { _patronymic = ResidentValidator.ValidateName(value); }
+        }
+    }
+
+    /// <summary>
+    /// SRP: валидация полей жителя.
+    /// </summary>
+    public static class ResidentValidator
+    {
+        public static string ValidateName(string value)
+        {
+            if (value == null) return "";
+            if (value.Length > 100) return value.Substring(0, 100);
+            return value;
         }
 
+        public static int ValidateAge(int value)
+        {
+            if (value >= 0 && value <= 120) return value;
+            return 120;
+        }
 
+        public static int ValidateRoomNumber(int value)
+        {
+            if (value > 0 && value <= 9999) return value;
+            return 0;
+        }
+
+        public static int ValidateHealth(int value)
+        {
+            if (value >= 0 && value <= 100) return value;
+            return 100;
+        }
+
+        public static int ValidateBalance(int value)
+        {
+            return value;
+        }
+    }
+
+    /// <summary>
+    /// SRP: парсинг типа предупреждения из строки.
+    /// </summary>
+    public static class WarningParser
+    {
+        public static int GetWarningTypeEndIndex(string warningType)
+        {
+            for (int i = 0; i < warningType.Length; i++)
+                if (warningType[i] == '*') return i;
+            return warningType.Length;
+        }
+
+        public static Warning.WarningType GetWarningType(string warningType)
+        {
+            int subStrIndex = GetWarningTypeEndIndex(warningType);
+            switch (warningType.Substring(0, subStrIndex).ToLower())
+            {
+                case "disciplinaryoffense":
+                    return Warning.WarningType.DisciplinaryOffense;
+                case "antisanitation":
+                    return Warning.WarningType.AntiSanitation;
+                default:
+                    break;
+            }
+            return Warning.WarningType.NULL;
+        }
+    }
+
+    /// <summary>
+    /// SRP: JSON-сериализация полей ResidentParams.
+    /// </summary>
+    public static class ResidentJsonSerializer
+    {
+        public static string SerializeWarnings(List<Warning> warnings)
+        {
+            return JsonConvert.SerializeObject(warnings);
+        }
+
+        public static List<Warning> DeserializeWarnings(string json)
+        {
+            if (string.IsNullOrWhiteSpace(json))
+                return new List<Warning>();
+            return JsonConvert.DeserializeObject<List<Warning>>(json);
+        }
+
+        public static string SerializeHealthPrescriptions(Dictionary<string, string> health)
+        {
+            return JsonConvert.SerializeObject(health);
+        }
+
+        public static Dictionary<string, string> DeserializeHealthPrescriptions(string json)
+        {
+            if (string.IsNullOrWhiteSpace(json))
+                return new Dictionary<string, string>();
+            return JsonConvert.DeserializeObject<Dictionary<string, string>>(json);
+        }
     }
 }

@@ -16,10 +16,11 @@ namespace DataAccessLayer
     {
         private string selectColumns = "Id, FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, WarningsJson, HealthPrescriptionsJson";
         private string connectionString;
+
         public DapperRepository()
         {
             this.connectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;" +
-                   "AttachDbFilename=C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\localdb.mdf;" +
+                   "AttachDbFilename=C:\\Users\\Creator\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\localdb.mdf;" +
                    "Integrated Security=True";
         }
 
@@ -45,7 +46,7 @@ namespace DataAccessLayer
                 List<Resident> result = new List<Resident>(rows.Count);
                 foreach (dynamic row in rows)
                 {
-                    result.Add(MapRowToResident(row));
+                    result.Add(DapperResidentMapper.MapRowToResident(row));
                 }
                 return result;
             }
@@ -63,18 +64,7 @@ namespace DataAccessLayer
                 "(@FirstName, @LastName, @Patronymic, @Age, @RoomNumber, @Balance, @Health, " +
                 " @WarningsJson, @HealthPrescriptionsJson)";
 
-            object tempParameters = new
-            {
-                FirstName = resident.ResidentParams.FirstName,
-                LastName = resident.ResidentParams.LastName,
-                Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
-                Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
-                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions)
-            };
+            object tempParameters = DapperResidentMapper.ToInsertParams(resident);
 
             using (IDbConnection db = new SqlConnection(connectionString))
             {
@@ -97,7 +87,7 @@ namespace DataAccessLayer
             {
                 dynamic row = db.QueryFirstOrDefault("SELECT " + selectColumns + " FROM Residents WHERE Id = @Id", new { Id = Id });
                 if (row == null) { return null; }
-                return MapRowToResident(row);
+                return DapperResidentMapper.MapRowToResident(row);
             }
         }
 
@@ -108,19 +98,7 @@ namespace DataAccessLayer
             string sqlQuery =
                 "UPDATE Residents SET FirstName = @FirstName, LastName = @LastName, Patronymic = @Patronymic, Age = @Age, RoomNumber = @RoomNumber, Balance = @Balance, Health = @Health, WarningsJson = @WarningsJson, HealthPrescriptionsJson = @HealthPrescriptionsJson WHERE Id = @Id";
 
-            object tempParameters = new
-            {
-                FirstName = resident.ResidentParams.FirstName,
-                LastName = resident.ResidentParams.LastName,
-                Patronymic = resident.ResidentParams.Patronymic,
-                Age = resident.ResidentParams.Age,
-                RoomNumber = resident.ResidentParams.RoomNumber,
-                Balance = resident.ResidentParams.Balance,
-                Health = resident.ResidentParams.Health,
-                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
-                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions),
-                Id = resident.Id
-            };
+            object tempParameters = DapperResidentMapper.ToUpdateParams(resident);
 
             using (IDbConnection db = new SqlConnection(connectionString))
             {
@@ -144,7 +122,6 @@ namespace DataAccessLayer
             dataTable.Columns.Add("WarningsJson", typeof(string));
             dataTable.Columns.Add("HealthPrescriptionsJson", typeof(string));
 
-            // Age, RoomNumber, Health переведены в int т.к unit не поддерживается в tvp
 
             foreach (Resident res in residents)
             {
@@ -177,10 +154,15 @@ namespace DataAccessLayer
             }
         }
 
-        /// <summary>
-        /// преобразовать dynamic row из Dapper в Resident
-        /// </summary>
-        private Resident MapRowToResident(dynamic row)
+        public void Dispose() { }
+    }
+
+    /// <summary>
+    /// SRP: маппинг между строкой Dapper и Resident.
+    /// </summary>
+    public static class DapperResidentMapper
+    {
+        public static Resident MapRowToResident(dynamic row)
         {
             string warningsJson = (string)row.WarningsJson;
             string prescriptionsJson = (string)row.HealthPrescriptionsJson;
@@ -225,6 +207,37 @@ namespace DataAccessLayer
             return resident;
         }
 
-        public void Dispose() { }
+        public static object ToInsertParams(Resident resident)
+        {
+            return new
+            {
+                FirstName = resident.ResidentParams.FirstName,
+                LastName = resident.ResidentParams.LastName,
+                Patronymic = resident.ResidentParams.Patronymic,
+                Age = resident.ResidentParams.Age,
+                RoomNumber = resident.ResidentParams.RoomNumber,
+                Balance = resident.ResidentParams.Balance,
+                Health = resident.ResidentParams.Health,
+                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
+                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions)
+            };
+        }
+
+        public static object ToUpdateParams(Resident resident)
+        {
+            return new
+            {
+                FirstName = resident.ResidentParams.FirstName,
+                LastName = resident.ResidentParams.LastName,
+                Patronymic = resident.ResidentParams.Patronymic,
+                Age = resident.ResidentParams.Age,
+                RoomNumber = resident.ResidentParams.RoomNumber,
+                Balance = resident.ResidentParams.Balance,
+                Health = resident.ResidentParams.Health,
+                WarningsJson = JsonConvert.SerializeObject(resident.ResidentParams.Warnings),
+                HealthPrescriptionsJson = JsonConvert.SerializeObject(resident.ResidentParams.HealthPrescriptions),
+                Id = resident.Id
+            };
+        }
     }
 }
