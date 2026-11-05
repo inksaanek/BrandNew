@@ -55,3 +55,7 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Dapper.xml
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EntityFramework.SqlServer.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Model.dll.config
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Ninject.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Ninject.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\System.Configuration.ConfigurationManager.xml

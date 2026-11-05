@@ -1,5 +1,6 @@
 ﻿using BusinessLogical;
 using Model;
+using Ninject;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -7,24 +8,28 @@ using System.Linq;
 using System.Media;
 using System.Text;
 using System.Threading.Tasks;
+using DataAccessLayer;
 
 namespace EldersConsoleApp
 {
     internal class Program
     {
-        static Logic _logic;
 
+        static Logic _logic;
         static void Main(string[] args)
         {
-            Console.Title = "Дом престарелых (консоль)";
+            IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
+            _logic = ninjectKernel.Get<Logic>();
 
-            Console.WriteLine("Выберите репозиторий:");
-            Console.WriteLine("1 - Entity Framework");
-            Console.WriteLine("2 - Dapper");
-            Console.Write("> ");
-            string kind = Console.ReadLine();
-            if (kind == "2") { _logic = new Logic("Dapper"); }
-            else { _logic = new Logic("EF"); }
+            //Console.Title = "Дом престарелых (консоль)";
+
+            //Console.WriteLine("Выберите репозиторий:");
+            //Console.WriteLine("1 - Entity Framework");
+            //Console.WriteLine("2 - Dapper");
+            //Console.Write("> ");
+            //string kind = Console.ReadLine();
+            //if (kind == "2") { _logic = new Logic("Dapper"); }
+            //else { _logic = new Logic("EF"); }
 
             MainMenu();
         }

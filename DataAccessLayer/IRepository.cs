@@ -13,13 +13,5 @@ namespace DataAccessLayer
     /// Репозиторий на слое доступа к данным, CRUD-операции
     /// </summary>
     /// <typeparam name="T">Тип Т, являющийся сущностью в рамках данной работы</typeparam>
-    public interface IRepository<T> where T : class, IDomainObject
-    {
-        IEnumerable<T> ReadAll();
-        void Add(T obj);
-        void Delete(T obj);
-        T ReadById(int Id);
-        void Update(T obj);
-        void UpdateAll(List<T> list);
-    }
+    public interface IRepository<T> : IReadRepository<T>, IWriteRepository<T>, IBulkWriteRepository<T> where T : class, IDomainObject { }
 }

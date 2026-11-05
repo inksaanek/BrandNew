@@ -80,3 +80,7 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\System.Text.Encodings.Web.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\System.Threading.Tasks.Extensions.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\Dapper.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\Ninject.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\Ninject.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\System.Configuration.ConfigurationManager.xml

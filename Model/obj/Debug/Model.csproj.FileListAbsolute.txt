@@ -60,3 +60,7 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\bin\Debug\Sys
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\bin\Debug\System.Text.Encodings.Web.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\bin\Debug\System.Threading.Tasks.Extensions.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Model\obj\Debug\Model.csproj.Up2Date
+C:\Users\sanek\Documents\GitHub\BrandNew\Model\bin\Debug\Ninject.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\Model\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\Model\bin\Debug\Ninject.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\Model\bin\Debug\System.Configuration.ConfigurationManager.xml

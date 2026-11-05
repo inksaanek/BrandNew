@@ -57,8 +57,6 @@ namespace DataAccessLayer
             _context.Set<Resident>().Remove(resident);
             _context.SaveChanges();
         }
-
-        public void Dispose() { }
     }
 
     /// <summary>

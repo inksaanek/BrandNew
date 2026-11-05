@@ -10,9 +10,7 @@ namespace DataAccessLayer
 {
     public class Context : DbContext
     {
-        public Context() : base("Data Source=(LocalDB)\\MSSQLLocalDB;" +
-                   "AttachDbFilename=C:\\Users\\Creator\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\localdb.mdf;" +
-                   "Integrated Security=True")
+        public Context() : base(ConnectionString.connectionString)
         {
             Database.SetInitializer(new DropCreateDatabaseIfModelChanges<Context>());
         }

@@ -11,92 +11,44 @@ namespace BusinessLogical
     /// <summary>
     /// Фасад бизнес-логики. Делегирует вызовы сервисам.
     /// </summary>
-    public class Logic
+    public class Logic : IResidentFacade, IHealthFacade, IWarningFacade, IPaymentFacade
     {
-        private readonly ResidentService _residentService;
-        private readonly HealthService _healthService;
-        private readonly WarningService _warningService;
-        private readonly PaymentService _paymentService;
+        private readonly IResidentService _residentService;
+        private readonly IHealthService _healthService;
+        private readonly IWarningService _warningService;
+        private readonly IPaymentService _paymentService;
 
         /// <summary>
         /// Создаёт бизнес-логику с выбранным репозиторием.
         /// </summary>
         /// <param name="repType">Тип репозитория: "EF" или "Dapper".</param>
-        public Logic(string repType)
+        public Logic(IResidentService _residentService, IHealthService _healthService, IWarningService _warningService, IPaymentService _paymentService)
         {
-            IRepository<Resident> repository = RepositoryFactory.Create(repType);
-            _residentService = new ResidentService(repository);
-            _healthService = new HealthService(_residentService);
-            _warningService = new WarningService(_residentService);
-            _paymentService = new PaymentService(_residentService);
+            this._residentService = _residentService;
+            this._healthService = _healthService;
+            this._warningService = _warningService;
+            this._paymentService = _paymentService;
         }
-
-        /// <summary>
-        /// Список всех жителей.
-        /// </summary>
         public List<Resident> Residents
         {
             get { return _residentService.GetAll(); }
         }
-
-        /// <summary>
-        /// Стоимость проживания в день.
-        /// </summary>
         public int MAX_COST_PER_DAY
         {
             get { return _paymentService.MAX_COST_PER_DAY; }
             set { _paymentService.MAX_COST_PER_DAY = value; }
         }
 
-        /// <summary>
-        /// C-операция. Создать жителя.
-        /// </summary>
-        public string CreateResident(ResidentParams rp) => _residentService.Create(rp);
-
-        /// <summary>
-        /// R-операция. Прочитать все параметры жителя одной строкой.
-        /// </summary>
-        public string ReadResidentParatemers(int index) => _residentService.Read(index);
-
-        /// <summary>
-        /// U-операция. Обновить один параметр жителя.
-        /// </summary>
-        public string UpdateResidentParatemer(string parameterName, int index, object value) => _residentService.Update(parameterName, index, value);
-
-        /// <summary>
-        /// D-операция. Удалить жителя.
-        /// </summary>
-        public string DeleteResident(Resident resident) => _residentService.Delete(resident);
-
-        /// <summary>
-        /// Список больных жителей по названию болезни.
-        /// </summary>
-        public List<Resident> GetIllResidents(string illnessName) => _healthService.GetIllResidents(illnessName);
-
-        /// <summary>
-        /// Список нарушителей по типу предупреждения.
-        /// </summary>
-        public List<Resident> GetRuleViolators(Warning.WarningType type) => _warningService.GetViolatorsByType(type);
-
-        /// <summary>
-        /// Список нарушителей по числу предупреждений.
-        /// </summary>
-        public List<Resident> GetRuleViolators(int amount) => _warningService.GetViolatorsByCount(amount);
-
-        /// <summary>
-        /// Список нарушителей по максимальному числу предупреждений.
-        /// </summary>
-        public List<Resident> GetRuleViolators() => _warningService.GetViolatorsByCount(ResidentParams.MAX_AMOUNT_OF_WARNINGS);
-
-        /// <summary>
-        /// Список должников.
-        /// </summary>
-        public List<Resident> GetDebtors() => _paymentService.GetDebtors();
-
-        /// <summary>
-        /// Списать аренду за день у всех жителей.
-        /// </summary>
-        public string ChargeDaily() => _paymentService.ChargeDaily();
+        public string CreateResident(ResidentParams rp) { return _residentService.Create(rp); }
+        public string ReadResidentParatemers(int index) { return _residentService.Read(index); }
+        public string UpdateResidentParatemer(string parameterName, int index, object value) { return _residentService.Update(parameterName, index, value); }
+        public string DeleteResident(Resident resident) { return _residentService.Delete(resident); }
+        public List<Resident> GetIllResidents(string illnessName) { return _healthService.GetIllResidents(illnessName); }
+        public List<Resident> GetRuleViolators(Warning.WarningType type) { return _warningService.GetViolatorsByType(type); }
+        public List<Resident> GetRuleViolators(int amount) { return _warningService.GetViolatorsByCount(amount); }
+        public List<Resident> GetRuleViolators() { return _warningService.GetViolatorsByCount(ResidentParams.MAX_AMOUNT_OF_WARNINGS); }
+        public List<Resident> GetDebtors() { return _paymentService.GetDebtors(); }
+        public string ChargeDaily() { return _paymentService.ChargeDaily(); }
     }
 
     /// <summary>
@@ -129,7 +81,7 @@ namespace BusinessLogical
     /// <summary>
     /// SRP: операции CRUD над жителями и кэш.
     /// </summary>
-    public class ResidentService
+    public class ResidentService : IResidentService
     {
         private readonly IRepository<Resident> _repository;
         private readonly ResidentParameterUpdater _updater;
@@ -153,15 +105,7 @@ namespace BusinessLogical
         {
             _cache = _repository.ReadAll().ToList();
         }
-
-        /// <summary>
-        /// Возвращает кэш жителей.
-        /// </summary>
-        public List<Resident> GetAll() => _cache;
-
-        /// <summary>
-        /// Создаёт жителя и добавляет в кэш.
-        /// </summary>
+        public List<Resident> GetAll() { return _cache; }
         public string Create(ResidentParams rp)
         {
             Resident resident = new Resident(rp);
@@ -169,10 +113,6 @@ namespace BusinessLogical
             _cache.Add(resident);
             return $"Житель {rp.FirstName} успешно добавлен";
         }
-
-        /// <summary>
-        /// Возвращает все параметры жителя одной строкой.
-        /// </summary>
         public string Read(int index)
         {
             Resident resident = _cache[index];
@@ -230,10 +170,6 @@ namespace BusinessLogical
                    resident.ResidentParams.Health + "; " +
                    warnings + "; " + healthPrescriptions;
         }
-
-        /// <summary>
-        /// Обновляет параметр жителя через стратегии и сохраняет в репозиторий.
-        /// </summary>
         public string Update(string parameterName, int index, object value)
         {
             Resident resident = _cache[index];
@@ -241,20 +177,12 @@ namespace BusinessLogical
             _repository.Update(resident);
             return message;
         }
-
-        /// <summary>
-        /// Удаляет жителя из репозитория и кэша.
-        /// </summary>
         public string Delete(Resident resident)
         {
             _repository.Delete(resident);
             _cache.Remove(resident);
             return $"Житель {resident.ResidentParams.FirstName} успешно удален";
         }
-
-        /// <summary>
-        /// Возвращает индекс жителя в кэше.
-        /// </summary>
         public int IndexOf(Resident resident)
         {
             for (int i = 0; i < _cache.Count; i++)
@@ -519,7 +447,7 @@ namespace BusinessLogical
     /// <summary>
     /// SRP: сервис поиска больных.
     /// </summary>
-    public class HealthService
+    public class HealthService : IHealthService
     {
         private readonly ResidentService _residentService;
 
@@ -530,10 +458,6 @@ namespace BusinessLogical
         {
             _residentService = residentService;
         }
-
-        /// <summary>
-        /// Возвращает список больных по болезни.
-        /// </summary>
         public List<Resident> GetIllResidents(string illnessName)
         {
             List<Resident> illResidents = new List<Resident>();
@@ -552,7 +476,7 @@ namespace BusinessLogical
     /// <summary>
     /// SRP: сервис поиска нарушителей.
     /// </summary>
-    public class WarningService
+    public class WarningService : IWarningService
     {
         private readonly ResidentService _residentService;
 
@@ -563,10 +487,6 @@ namespace BusinessLogical
         {
             _residentService = residentService;
         }
-
-        /// <summary>
-        /// Нарушители по типу предупреждения.
-        /// </summary>
         public List<Resident> GetViolatorsByType(Warning.WarningType warningType)
         {
             List<Resident> ruleViolators = new List<Resident>();
@@ -587,10 +507,6 @@ namespace BusinessLogical
             }
             return ruleViolators;
         }
-
-        /// <summary>
-        /// Нарушители по числу предупреждений.
-        /// </summary>
         public List<Resident> GetViolatorsByCount(int amount)
         {
             List<Resident> ruleViolators = new List<Resident>();
@@ -609,7 +525,7 @@ namespace BusinessLogical
     /// <summary>
     /// SRP: сервис оплаты и должников.
     /// </summary>
-    public class PaymentService
+    public class PaymentService : IPaymentService
     {
         private readonly ResidentService _residentService;
 
@@ -626,9 +542,6 @@ namespace BusinessLogical
             _residentService = residentService;
         }
 
-        /// <summary>
-        /// Список должников.
-        /// </summary>
         public List<Resident> GetDebtors()
         {
             List<Resident> debtors = new List<Resident>();
@@ -640,9 +553,6 @@ namespace BusinessLogical
             return debtors;
         }
 
-        /// <summary>
-        /// Списывает аренду за день у всех жителей.
-        /// </summary>
         public string ChargeDaily()
         {
             List<Resident> all = _residentService.GetAll();

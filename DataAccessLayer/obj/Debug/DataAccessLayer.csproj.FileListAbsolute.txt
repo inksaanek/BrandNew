@@ -74,3 +74,7 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\obj
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\obj\Debug\DataAcce.E67BD773.Up2Date
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\obj\Debug\DataAccessLayer.dll
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\obj\Debug\DataAccessLayer.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.xml

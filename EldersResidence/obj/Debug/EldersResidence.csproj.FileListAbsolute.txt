@@ -111,3 +111,7 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\DataAccessLayer.dll.config
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Dapper.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentRedactionForm.resources
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.xml

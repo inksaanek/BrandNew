@@ -19,9 +19,7 @@ namespace DataAccessLayer
 
         public DapperRepository()
         {
-            this.connectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;" +
-                   "AttachDbFilename=C:\\Users\\Creator\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\localdb.mdf;" +
-                   "Integrated Security=True";
+            this.connectionString = ConnectionString.connectionString;
         }
 
         public DapperRepository(string connectionString)
@@ -153,8 +151,6 @@ namespace DataAccessLayer
                 db.Execute(sqlQuery, new { tvp = tvp });
             }
         }
-
-        public void Dispose() { }
     }
 
     /// <summary>
