@@ -3,8 +3,64 @@
   "WorkspaceRootPath": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ihealthfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ihealthfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\simpleconfigmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\simpleconfigmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iwarningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\iwarningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iresidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\iresidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\ibulkwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\ibulkwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ipaymentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ipaymentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ihealthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ihealthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,52 +79,8 @@
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\ibulkwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\ibulkwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\dataaccesslayer\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{78CF3785-8794-42E5-BB82-7E173695F853}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iwarningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\iwarningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iwarningfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\iwarningfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iresidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\iresidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\iresidentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -77,18 +89,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ipaymentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ipaymentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ihealthfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ihealthfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ihealthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ihealthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersconsoleapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -198,7 +198,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -214,15 +214,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DapperRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\DapperRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\DapperRepository.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAABBAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Logic.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "RelativeToolTip": "BusinessLogical\\Logic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T09:01:25.806Z",
+              "WhenOpened": "2026-09-25T04:05:46.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Context.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
+              "RelativeToolTip": "DataAccessLayer\\Context.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T05:43:29.367Z",
               "EditorCaption": ""
             },
             {
@@ -233,170 +246,27 @@
               "RelativeDocumentMoniker": "DataAccessLayer\\IRepository.cs",
               "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
               "RelativeToolTip": "DataAccessLayer\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-28T08:54:01.769Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IResidentService.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentService.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\IResidentService.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentService.cs",
+              "RelativeToolTip": "BusinessLogical\\IResidentService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T05:24:20.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Context.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Context.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
-              "RelativeToolTip": "DataAccessLayer\\Context.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBwAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-02T05:43:29.367Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:01:11.045Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
-              "RelativeToolTip": "EldersResidence\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T05:48:53.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IDomainObject.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
-              "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
-              "RelativeToolTip": "Model\\IDomainObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T08:49:46.021Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Resident.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeDocumentMoniker": "Model\\Resident.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeToolTip": "Model\\Resident.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-10T11:06:27.947Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SimpleConfigModule.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\SimpleConfigModule.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\SimpleConfigModule.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\SimpleConfigModule.cs",
-              "RelativeToolTip": "BusinessLogical\\SimpleConfigModule.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T14:06:53.323Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IBulkWriteRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\IBulkWriteRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\IBulkWriteRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T10:58:06.577Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "IReadRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\IReadRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\IReadRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T10:55:28.855Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "IWriteRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\IWriteRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\IWriteRepository.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T10:57:15.697Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EntityRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\EntityRepository.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
-              "RelativeToolTip": "DataAccessLayer\\EntityRepository.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAgwBgAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T09:00:36.644Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ConnectionString.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionString.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
-              "RelativeToolTip": "DataAccessLayer\\ConnectionString.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T09:58:59.146Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Logic.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
-              "RelativeToolTip": "BusinessLogical\\Logic.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAEwDQAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:05:46.336Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
               "Title": "IWarningService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IWarningService.cs",
@@ -409,72 +279,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IWarningFacade.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningFacade.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\IWarningFacade.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningFacade.cs",
-              "RelativeToolTip": "BusinessLogical\\IWarningFacade.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBYAAABEAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "SimpleConfigModule.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\SimpleConfigModule.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\SimpleConfigModule.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\SimpleConfigModule.cs",
+              "RelativeToolTip": "BusinessLogical\\SimpleConfigModule.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T14:28:48.077Z",
+              "WhenOpened": "2026-11-04T14:06:53.323Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "IResidentService.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentService.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\IResidentService.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentService.cs",
-              "RelativeToolTip": "BusinessLogical\\IResidentService.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAwCUAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T05:24:20.097Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "IResidentFacade.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentFacade.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\IResidentFacade.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentFacade.cs",
-              "RelativeToolTip": "BusinessLogical\\IResidentFacade.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwCAAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T14:27:34.08Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IPaymentService.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentService.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\IPaymentService.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentService.cs",
-              "RelativeToolTip": "BusinessLogical\\IPaymentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T05:47:31.207Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IPaymentFacade.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentFacade.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\IPaymentFacade.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentFacade.cs",
-              "RelativeToolTip": "BusinessLogical\\IPaymentFacade.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T14:29:23.402Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 2,
               "Title": "IHealthFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthFacade.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IHealthFacade.cs",
@@ -487,16 +305,191 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 1,
+              "Title": "DapperRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DapperRepository.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\DapperRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T09:01:25.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\IWriteRepository.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\IWriteRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T10:57:15.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EntityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\EntityRepository.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\EntityRepository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowBgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T09:00:36.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\IReadRepository.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\IReadRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T10:55:28.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBulkWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\IBulkWriteRepository.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\IBulkWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T10:58:06.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPaymentFacade.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentFacade.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\IPaymentFacade.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentFacade.cs",
+              "RelativeToolTip": "BusinessLogical\\IPaymentFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T14:29:23.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "IHealthService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IHealthService.cs",
               "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthService.cs",
               "RelativeToolTip": "BusinessLogical\\IHealthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-05T05:54:53.326Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConnectionString.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionString.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
+              "RelativeToolTip": "DataAccessLayer\\ConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T09:58:59.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Resident.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeDocumentMoniker": "Model\\Resident.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeToolTip": "Model\\Resident.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T11:06:27.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDomainObject.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "RelativeToolTip": "Model\\IDomainObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T08:49:46.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\Program.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
+              "RelativeToolTip": "EldersResidence\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T05:48:53.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T04:01:11.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IWarningFacade.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningFacade.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\IWarningFacade.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningFacade.cs",
+              "RelativeToolTip": "BusinessLogical\\IWarningFacade.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T14:28:48.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IResidentFacade.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentFacade.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\IResidentFacade.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentFacade.cs",
+              "RelativeToolTip": "BusinessLogical\\IResidentFacade.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T14:27:34.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\IPaymentService.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentService.cs",
+              "RelativeToolTip": "BusinessLogical\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T05:47:31.207Z"
             },
             {
               "$type": "Document",

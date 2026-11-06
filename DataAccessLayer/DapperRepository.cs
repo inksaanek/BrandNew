@@ -179,7 +179,7 @@ namespace DataAccessLayer
     }
 
     /// <summary>
-    /// SRP: маппинг между строкой Dapper и Resident
+    /// S: маппинг между строкой Dapper и Resident
     /// </summary>
     public static class DapperResidentMapper
     {

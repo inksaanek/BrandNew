@@ -19,7 +19,7 @@ namespace BusinessLogical
         private readonly IPaymentService _paymentService;
 
         /// <summary>
-        /// Создаёт бизнес-логику
+        /// Создаёт бизнес логику
         /// </summary>
         public Logic(IResidentService _residentService, IHealthService _healthService, IWarningService _warningService, IPaymentService _paymentService)
         {
