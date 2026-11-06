@@ -15,7 +15,7 @@ namespace EldersResidence
 
 
         /// <summary>
-        /// Главная точка входа для приложения.
+        /// Главная точка входа для приложения
         /// </summary>
         /// 
         [STAThread]
@@ -26,7 +26,6 @@ namespace EldersResidence
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            //Logic logic = new Logic("EF");
             Application.Run(new Form1(_logic));
         }
     }

@@ -8,28 +8,53 @@ using System.Threading.Tasks;
 
 namespace DataAccessLayer
 {
+    /// <summary>
+    /// Репозиторий для работы с бд через EF
+    /// </summary>
     public class EntityRepository : IRepository<Resident>
     {
         private readonly Context _context;
 
+        /// <summary>
+        /// Инициализирует репозиторий с заданным контекстом бд
+        /// </summary>
+        /// <param name="context">Контекст EF</param>
         public EntityRepository(Context context) { _context = context; }
 
+        /// <summary>
+        /// Добавляет нового жителя в бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Add(Resident resident)
         {
+            if (resident == null || resident.ResidentParams == null) { return; }
             _context.Set<Resident>().Add(resident);
             _context.SaveChanges();
         }
 
+        /// <summary>
+        /// Возвращает жителя по его Id
+        /// </summary>
+        /// <param name="id">Id жителя</param>
+        /// <returns>Объект Resident или null</returns>
         public Resident ReadById(int id)
         {
             return _context.Set<Resident>().Find(id);
         }
 
+        /// <summary>
+        /// Возвращает список всех жителей из бд
+        /// </summary>
+        /// <returns>Коллекция объектов Resident</returns>
         public IEnumerable<Resident> ReadAll()
         {
             return _context.Set<Resident>().ToList();
         }
 
+        /// <summary>
+        /// Обновляет данные существующего жителя в бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Update(Resident resident)
         {
             Resident temp = _context.Set<Resident>().FirstOrDefault(r => r.Id == resident.Id);
@@ -38,6 +63,10 @@ namespace DataAccessLayer
             _context.SaveChanges();
         }
 
+        /// <summary>
+        /// Массово обновляет данные жителей в бд
+        /// </summary>
+        /// <param name="residents">Список жителей</param>
         public void UpdateAll(List<Resident> residents)
         {
             int[] ids = residents.Select(r => r.Id).ToArray();
@@ -52,15 +81,20 @@ namespace DataAccessLayer
             _context.SaveChanges();
         }
 
+        /// <summary>
+        /// Удаляет жителя из бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Delete(Resident resident)
         {
+            if (resident == null || resident.ResidentParams == null) { return; }
             _context.Set<Resident>().Remove(resident);
             _context.SaveChanges();
         }
     }
 
     /// <summary>
-    /// SRP: копирование полей Resident → Resident (для обновления).
+    /// S: копирование полей с жителя на другог жителя (для обновления)
     /// </summary>
     public static class ResidentFieldCopier
     {

@@ -10,16 +10,16 @@ namespace BusinessLogical
     public interface IPaymentService
     {
         /// <summary>
-        /// Максимальная сумма оплаты проживания.
+        /// Максимальная сумма оплаты проживания
         /// </summary>
         int MAX_COST_PER_DAY { get; set; }
         /// <summary>
-        /// Список должников.
+        /// Возвращает список должников
         /// </summary>
         List<Resident> GetDebtors();
 
         /// <summary>
-        /// Списывает аренду за день у всех жителей.
+        /// Списать аренду за день у всех жителей
         /// </summary>
         string ChargeDaily();
     }

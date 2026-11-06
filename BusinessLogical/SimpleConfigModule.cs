@@ -8,6 +8,9 @@ using System.Threading.Tasks;
 using System.Configuration;
 namespace BusinessLogical
 {
+    /// <summary>
+    /// Конфигурация зависимостей через модуль Ninject
+    /// </summary>
     public class SimpleConfigModule : Ninject.Modules.NinjectModule
     {
         public override void Load()

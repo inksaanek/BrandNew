@@ -8,12 +8,22 @@ using Model;
 
 namespace DataAccessLayer
 {
+    /// <summary>
+    /// Контекст EF для работы с бд
+    /// </summary>
     public class Context : DbContext
     {
+        /// <summary>
+        /// Инициализирует контекст бд со строкой поделючения по умолчанию
+        /// </summary>
         public Context() : base(ConnectionString.connectionString)
         {
             Database.SetInitializer(new DropCreateDatabaseIfModelChanges<Context>());
         }
+
+        /// <summary>
+        /// Набор сущностей жителей в бд
+        /// </summary>
         public DbSet<Resident> residents { get; set; }
 
         protected override void OnModelCreating(DbModelBuilder mb)

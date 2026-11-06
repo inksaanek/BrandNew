@@ -10,7 +10,7 @@ namespace BusinessLogical
     public interface IHealthService
     {
         /// <summary>
-        /// Возвращает список больных по болезни.
+        /// Возвращает список больных по болезни
         /// </summary>
         List<Resident> GetIllResidents(string illnessName);
     }

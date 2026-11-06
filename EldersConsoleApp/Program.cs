@@ -20,17 +20,6 @@ namespace EldersConsoleApp
         {
             IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
             _logic = ninjectKernel.Get<Logic>();
-
-            //Console.Title = "Дом престарелых (консоль)";
-
-            //Console.WriteLine("Выберите репозиторий:");
-            //Console.WriteLine("1 - Entity Framework");
-            //Console.WriteLine("2 - Dapper");
-            //Console.Write("> ");
-            //string kind = Console.ReadLine();
-            //if (kind == "2") { _logic = new Logic("Dapper"); }
-            //else { _logic = new Logic("EF"); }
-
             MainMenu();
         }
 

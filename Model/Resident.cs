@@ -7,6 +7,9 @@ using System.Threading.Tasks;
 using System.ComponentModel.DataAnnotations.Schema;
 namespace Model
 {
+    /// <summary>
+    /// Класс, представляющий жителя дома престарелых
+    /// </summary>
     public class Resident : IDomainObject
     {
         public int Id { get; set; }
@@ -20,6 +23,9 @@ namespace Model
         public Resident() { }
     }
 
+    /// <summary>
+    /// Класс, представляющий предупреждение жителя
+    /// </summary>
     public class Warning
     {
         public enum WarningType
@@ -51,6 +57,9 @@ namespace Model
         }
     }
 
+    /// <summary>
+    /// Параметры жителя
+    /// </summary>
     public class ResidentParams
     {
         public const uint GOOD_HEALTH = 70;
@@ -161,7 +170,7 @@ namespace Model
     }
 
     /// <summary>
-    /// SRP: валидация полей жителя.
+    /// S: валидация полей жителя
     /// </summary>
     public static class ResidentValidator
     {
@@ -197,7 +206,7 @@ namespace Model
     }
 
     /// <summary>
-    /// SRP: парсинг типа предупреждения из строки.
+    /// S: парсинг типа предупреждения из строки
     /// </summary>
     public static class WarningParser
     {
@@ -225,7 +234,7 @@ namespace Model
     }
 
     /// <summary>
-    /// SRP: JSON-сериализация полей ResidentParams.
+    /// S: JSON сериализация полей ResidentParams
     /// </summary>
     public static class ResidentJsonSerializer
     {

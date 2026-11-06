@@ -9,7 +9,7 @@ using DataAccessLayer;
 namespace BusinessLogical
 {
     /// <summary>
-    /// Фасад бизнес-логики. Делегирует вызовы сервисам.
+    /// фасад бизнес-логики (делегирует вызовы сервисам)
     /// </summary>
     public class Logic : IResidentFacade, IHealthFacade, IWarningFacade, IPaymentFacade
     {
@@ -19,9 +19,8 @@ namespace BusinessLogical
         private readonly IPaymentService _paymentService;
 
         /// <summary>
-        /// Создаёт бизнес-логику с выбранным репозиторием.
+        /// Создаёт бизнес-логику
         /// </summary>
-        /// <param name="repType">Тип репозитория: "EF" или "Dapper".</param>
         public Logic(IResidentService _residentService, IHealthService _healthService, IWarningService _warningService, IPaymentService _paymentService)
         {
             this._residentService = _residentService;
@@ -52,34 +51,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// OCP: фабрика репозиториев. Создание по типу.
-    /// </summary>
-    public static class RepositoryFactory
-    {
-        private static readonly Dictionary<string, Func<IRepository<Resident>>> _creators =
-            new Dictionary<string, Func<IRepository<Resident>>>
-            {
-                { "EF", () => new EntityRepository(new Context()) },
-                { "Dapper", () => new DapperRepository() }
-            };
-
-        /// <summary>
-        /// Создаёт репозиторий по строковому типу.
-        /// </summary>
-        /// <param name="repType">"EF" или "Dapper".</param>
-        /// <returns>Экземпляр репозитория.</returns>
-        public static IRepository<Resident> Create(string repType)
-        {
-            if (repType != null && _creators.ContainsKey(repType))
-            {
-                return _creators[repType]();
-            }
-            return _creators["EF"]();
-        }
-    }
-
-    /// <summary>
-    /// SRP: операции CRUD над жителями и кэш.
+    /// S: операции CRUD над жителями и кэш
     /// </summary>
     public class ResidentService : IResidentService
     {
@@ -88,9 +60,9 @@ namespace BusinessLogical
         private List<Resident> _cache = new List<Resident>();
 
         /// <summary>
-        /// Создаёт сервис жителей с указанным репозиторием.
+        /// Создаёт сервис жителей с указанным репозиторием
         /// </summary>
-        /// <param name="repository">Репозиторий (EF или Dapper).</param>
+        /// <param name="repository">Репозиторий (EF или Dapper)</param>
         public ResidentService(IRepository<Resident> repository)
         {
             _repository = repository;
@@ -99,7 +71,7 @@ namespace BusinessLogical
         }
 
         /// <summary>
-        /// Перезагружает кэш из репозитория.
+        /// Перезагружает кэш из репозитория
         /// </summary>
         private void ReloadResidents()
         {
@@ -192,25 +164,25 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// OCP: интерфейс стратегии обновления параметра.
+    /// O: интерфейс стратегии обновления параметра
     /// </summary>
     public interface IResidentUpdater
     {
         /// <summary>
-        /// Обновляет параметр жителя и возвращает сообщение.
+        /// Обновляет параметр жителя и возвращает сообщение
         /// </summary>
         string Update(Resident resident, object value);
     }
 
     /// <summary>
-    /// OCP: словарь стратегий обновления параметров.
+    /// O: словарь стратегий обновления параметров
     /// </summary>
     public class ResidentParameterUpdater
     {
         private readonly Dictionary<string, IResidentUpdater> _updaters;
 
         /// <summary>
-        /// Инициализирует словарь стратегий.
+        /// Инициализирует словарь стратегий
         /// </summary>
         public ResidentParameterUpdater()
         {
@@ -229,7 +201,7 @@ namespace BusinessLogical
         }
 
         /// <summary>
-        /// Обновляет параметр по имени через словарь стратегий.
+        /// Обновляет параметр по имени через словарь стратегий
         /// </summary>
         public string Update(Resident resident, string parameterName, object value)
         {
@@ -243,7 +215,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления имени.
+    /// Стратегия обновления имени
     /// </summary>
     public class FirstNameUpdater : IResidentUpdater
     {
@@ -257,7 +229,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления фамилии.
+    /// Стратегия обновления фамилии
     /// </summary>
     public class LastNameUpdater : IResidentUpdater
     {
@@ -271,7 +243,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления отчества.
+    /// Стратегия обновления отчества
     /// </summary>
     public class PatronymicUpdater : IResidentUpdater
     {
@@ -285,7 +257,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления возраста.
+    /// Стратегия обновления возраста
     /// </summary>
     public class AgeUpdater : IResidentUpdater
     {
@@ -299,7 +271,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления номера комнаты.
+    /// Стратегия обновления номера комнаты
     /// </summary>
     public class RoomNumberUpdater : IResidentUpdater
     {
@@ -313,7 +285,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления баланса.
+    /// Стратегия обновления баланса
     /// </summary>
     public class BalanceUpdater : IResidentUpdater
     {
@@ -327,7 +299,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления здоровья.
+    /// Стратегия обновления здоровья
     /// </summary>
     public class HealthUpdater : IResidentUpdater
     {
@@ -341,7 +313,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления предупреждений.
+    /// Стратегия обновления предупреждений
     /// </summary>
     public class WarningsUpdater : IResidentUpdater
     {
@@ -372,7 +344,7 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// Стратегия обновления болезней.
+    /// Стратегия обновления болезней
     /// </summary>
     public class HealthPrescriptionsUpdater : IResidentUpdater
     {
@@ -420,7 +392,7 @@ namespace BusinessLogical
         }
 
         /// <summary>
-        /// Изменяет здоровье жителя в зависимости от болезни.
+        /// Изменяет здоровье жителя в зависимости от болезни
         /// </summary>
         private void ChangeHealthBasedOnIllness(Resident resident, string illnessName, bool incrementHealth)
         {
@@ -445,16 +417,16 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// SRP: сервис поиска больных.
+    /// S: сервис поиска больных
     /// </summary>
     public class HealthService : IHealthService
     {
-        private readonly ResidentService _residentService;
+        private readonly IResidentService _residentService;
 
         /// <summary>
-        /// Создаёт сервис с доступом к списку жителей.
+        /// Создаёт сервис с доступом к списку жителей
         /// </summary>
-        public HealthService(ResidentService residentService)
+        public HealthService(IResidentService residentService)
         {
             _residentService = residentService;
         }
@@ -474,16 +446,16 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// SRP: сервис поиска нарушителей.
+    /// S: сервис поиска нарушителей
     /// </summary>
     public class WarningService : IWarningService
     {
-        private readonly ResidentService _residentService;
+        private readonly IResidentService _residentService;
 
         /// <summary>
-        /// Создаёт сервис с доступом к списку жителей.
+        /// Создаёт сервис с доступом к списку жителей
         /// </summary>
-        public WarningService(ResidentService residentService)
+        public WarningService(IResidentService residentService)
         {
             _residentService = residentService;
         }
@@ -523,21 +495,17 @@ namespace BusinessLogical
     }
 
     /// <summary>
-    /// SRP: сервис оплаты и должников.
+    /// S: сервис оплаты и должников
     /// </summary>
     public class PaymentService : IPaymentService
     {
-        private readonly ResidentService _residentService;
-
-        /// <summary>
-        /// Стоимость проживания в день.
-        /// </summary>
+        private readonly IResidentService _residentService;
         public int MAX_COST_PER_DAY { get; set; } = 1000;
 
         /// <summary>
-        /// Создаёт сервис с доступом к списку жителей.
+        /// Создаёт сервис с доступом к списку жителей
         /// </summary>
-        public PaymentService(ResidentService residentService)
+        public PaymentService(IResidentService residentService)
         {
             _residentService = residentService;
         }

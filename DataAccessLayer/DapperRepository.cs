@@ -12,19 +12,20 @@ using static Dapper.SqlMapper;
 using System.Configuration;
 namespace DataAccessLayer
 {
+    /// <summary>
+    /// Репозиторий для работы с бд через Dapper
+    /// </summary>
     public class DapperRepository : IRepository<Resident>
     {
         private string selectColumns = "Id, FirstName, LastName, Patronymic, Age, RoomNumber, Balance, Health, WarningsJson, HealthPrescriptionsJson";
         private string connectionString;
 
+        /// <summary>
+        /// Инициализирует реп с строкой подключения по умолчанию
+        /// </summary>
         public DapperRepository()
         {
             this.connectionString = ConnectionString.connectionString;
-        }
-
-        public DapperRepository(string connectionString)
-        {
-            this.connectionString = connectionString;
         }
 
         private void UseScript(string query, object parameters = null)
@@ -36,6 +37,10 @@ namespace DataAccessLayer
             }
         }
 
+        /// <summary>
+        /// Возвращает список всех жителей из бд
+        /// </summary>
+        /// <returns>Коллекция объектов Resident</returns>
         public IEnumerable<Resident> ReadAll()
         {
             using (IDbConnection db = new SqlConnection(connectionString))
@@ -50,6 +55,10 @@ namespace DataAccessLayer
             }
         }
 
+        /// <summary>
+        /// Добавляет нового жителя в бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Add(Resident resident)
         {
             if (resident == null || resident.ResidentParams == null) { return; }
@@ -73,12 +82,20 @@ namespace DataAccessLayer
                 }
             }
         }
-
+        /// <summary>
+        /// Удаляет жителя из бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Delete(Resident resident)
         {
             UseScript("DELETE FROM Residents WHERE Id = @Id", new { Id = resident.Id });
         }
 
+        /// <summary>
+        /// Возвращает жителя по его Id
+        /// </summary>
+        /// <param name="Id">Id жителя</param>
+        /// <returns>Объект Resident или null</returns>
         public Resident ReadById(int Id)
         {
             using (IDbConnection db = new SqlConnection(connectionString))
@@ -89,6 +106,10 @@ namespace DataAccessLayer
             }
         }
 
+        /// <summary>
+        /// Обновляет данные существующего жителя в бд
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
         public void Update(Resident resident)
         {
             if (resident == null || resident.ResidentParams == null) { return; }
@@ -104,6 +125,10 @@ namespace DataAccessLayer
             }
         }
 
+        /// <summary>
+        /// Массово обновляет данные жителей в бд
+        /// </summary>
+        /// <param name="residents">Список жителей</param>
         public void UpdateAll(List<Resident> residents)
         {
             if (residents == null || residents.Count == 0) { return; }
@@ -154,10 +179,14 @@ namespace DataAccessLayer
     }
 
     /// <summary>
-    /// SRP: маппинг между строкой Dapper и Resident.
+    /// SRP: маппинг между строкой Dapper и Resident
     /// </summary>
     public static class DapperResidentMapper
     {
+        /// <summary>
+        /// Преобразует строку из бд в объект Resident
+        /// </summary>
+        /// <param name="row">Динамический объект строки из Dapper</param>
         public static Resident MapRowToResident(dynamic row)
         {
             string warningsJson = (string)row.WarningsJson;
@@ -203,6 +232,11 @@ namespace DataAccessLayer
             return resident;
         }
 
+        /// <summary>
+        /// Формирует параметры для SQL запроса добавления жителя
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
+        /// <returns>Анонимный объект с параметрами</returns>
         public static object ToInsertParams(Resident resident)
         {
             return new
@@ -219,6 +253,11 @@ namespace DataAccessLayer
             };
         }
 
+        /// <summary>
+        /// Формирует параметры для SQL запроса обновления жителя
+        /// </summary>
+        /// <param name="resident">Объект жителя</param>
+        /// <returns>Анонимный объект с параметрами</returns>
         public static object ToUpdateParams(Resident resident)
         {
             return new

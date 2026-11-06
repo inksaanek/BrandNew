@@ -10,8 +10,8 @@ using System.Threading.Tasks;
 namespace DataAccessLayer
 {
     /// <summary>
-    /// Репозиторий на слое доступа к данным, CRUD-операции
+    /// Обьединёный интерфейс репозитория, CRUD-операции
     /// </summary>
-    /// <typeparam name="T">Тип Т, являющийся сущностью в рамках данной работы</typeparam>
+    /// <typeparam name="T">Тип сущности</typeparam>
     public interface IRepository<T> : IReadRepository<T>, IWriteRepository<T>, IBulkWriteRepository<T> where T : class, IDomainObject { }
 }
