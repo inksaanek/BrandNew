@@ -9,7 +9,7 @@ using DataAccessLayer;
 namespace BusinessLogical
 {
     /// <summary>
-    /// фасад бизнес-логики (делегирует вызовы сервисам)
+    /// фасад бизнес логики (делегирует вызовы сервисам)
     /// </summary>
     public class Logic : IResidentFacade, IHealthFacade, IWarningFacade, IPaymentFacade
     {
