@@ -90,17 +90,33 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AgeUpdater.cs" />
+    <Compile Include="BalanceUpdater.cs" />
+    <Compile Include="FirstNameUpdater.cs" />
+    <Compile Include="HealthPrescriptionsUpdater.cs" />
+    <Compile Include="HealthService.cs" />
+    <Compile Include="HealthUpdater.cs" />
     <Compile Include="IHealthFacade.cs" />
     <Compile Include="IHealthService.cs" />
+    <Compile Include="ILogic.cs" />
     <Compile Include="IPaymentFacade.cs" />
     <Compile Include="IPaymentService.cs" />
     <Compile Include="IResidentFacade.cs" />
     <Compile Include="IResidentService.cs" />
+    <Compile Include="IResidentUpdater.cs" />
     <Compile Include="IWarningFacade.cs" />
     <Compile Include="IWarningService.cs" />
+    <Compile Include="LastNameUpdater.cs" />
     <Compile Include="Logic.cs" />
+    <Compile Include="PatronymicUpdater.cs" />
+    <Compile Include="PaymentService.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResidentParameterUpdater.cs" />
+    <Compile Include="ResidentService.cs" />
+    <Compile Include="RoomNumberUpdater.cs" />
     <Compile Include="SimpleConfigModule.cs" />
+    <Compile Include="WarningService.cs" />
+    <Compile Include="WarningsUpdater.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj">

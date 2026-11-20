@@ -3,19 +3,13 @@ using Model;
 using Ninject;
 using System;
 using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Media;
-using System.Text;
-using System.Threading.Tasks;
-using DataAccessLayer;
 
 namespace EldersConsoleApp
 {
     internal class Program
     {
 
-        static Logic _logic;
+        static ILogic _logic;
         static void Main(string[] args)
         {
             IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());

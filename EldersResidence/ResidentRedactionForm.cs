@@ -1,14 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using BusinessLogical;
+﻿using BusinessLogical;
 using Model;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Windows.Forms;
 
 namespace EldersResidence
 {
@@ -118,7 +113,7 @@ namespace EldersResidence
                 {
                     listBoxWarnings.Items.Add("Антисанитария: " + warning.Message);
                 }
-                    
+
             }
         }
         /// <summary>

@@ -1,11 +1,5 @@
 ﻿using DataAccessLayer;
 using Model;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Configuration;
 namespace BusinessLogical
 {
     /// <summary>
@@ -22,10 +16,7 @@ namespace BusinessLogical
             Bind<IWarningService>().To<WarningService>().InSingletonScope();
             Bind<IPaymentService>().To<PaymentService>().InSingletonScope();
 
-            Bind<IResidentFacade>().To<Logic>().InSingletonScope();
-            Bind<IHealthFacade>().To<Logic>().InSingletonScope();
-            Bind<IWarningFacade>().To<Logic>().InSingletonScope();
-            Bind<IPaymentFacade>().To<Logic>().InSingletonScope();
+            Bind<ILogic>().To<Logic>().InSingletonScope();
         }
     }
 }

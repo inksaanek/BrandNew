@@ -2,14 +2,8 @@
 using Model;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
 using System.IO;
-using System.Linq;
 using System.Media;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace EldersResidence
@@ -77,13 +71,15 @@ namespace EldersResidence
             {
                 _logic.DeleteResident(debtor);
             }
-            if (debtors.Count > 0) {
+            if (debtors.Count > 0)
+            {
                 soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
                 soundPlayer.Play();
                 RefreshGrid();
                 MessageBox.Show("Все должники успешно выселены!");
-            } else { RefreshGrid(); MessageBox.Show("Должников нет!"); }
-            
+            }
+            else { RefreshGrid(); MessageBox.Show("Должников нет!"); }
+
         }
     }
 }

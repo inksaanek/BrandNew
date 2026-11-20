@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using BusinessLogical;
+﻿using BusinessLogical;
 using Ninject;
+using System;
+using System.Windows.Forms;
 
 namespace EldersResidence
 {

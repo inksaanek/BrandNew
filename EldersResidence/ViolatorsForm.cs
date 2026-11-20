@@ -2,14 +2,8 @@
 using Model;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
 using System.IO;
-using System.Linq;
 using System.Media;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace EldersResidence
@@ -115,15 +109,17 @@ namespace EldersResidence
             {
                 _logic.DeleteResident(ruleViolator);
             }
-            if (ruleViolators.Count > 0) {
+            if (ruleViolators.Count > 0)
+            {
                 soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
                 soundPlayer.Play();
                 RefreshGrid();
                 MessageBox.Show("Все нарушители успешно выселены!");
-            } else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
+            }
+            else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
             mode = "";
             RefreshGrid();
-            
+
         }
 
         private void RefreshGrid()
