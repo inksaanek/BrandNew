@@ -6,10 +6,10 @@ using System.Threading.Tasks;
 
 namespace Presenter
 {
-    internal class Program
+    public interface ISoundPlayer
     {
-        static void Main(string[] args)
-        {
-        }
+        string SoundPath { get; }
+        void Play();
+        void Stop();
     }
 }

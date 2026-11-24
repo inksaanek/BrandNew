@@ -23,7 +23,7 @@ namespace EldersResidence
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1(_logic));
+            //Application.Run(new Form1(_logic));
         }
     }
 }

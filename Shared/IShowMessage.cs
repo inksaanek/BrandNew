@@ -4,9 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Model
+namespace Presenter
 {
-    public interface IModel
+    public interface IShowMessage
     {
+        void ShowMessage(string message);
     }
 }

@@ -5,13 +5,14 @@ using System.Collections.Generic;
 using System.IO;
 using System.Media;
 using System.Windows.Forms;
+using Shared;
 
 namespace EldersResidence
 {
     /// <summary>
     /// Форма со списком должников (баланс меньше нуля).
     /// </summary>
-    public partial class DebtorsForm : Form
+    public partial class DebtorsForm : Form, IDebtorsForm<Resident>
     {
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");

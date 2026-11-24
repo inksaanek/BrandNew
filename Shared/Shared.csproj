@@ -41,8 +41,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="IDebtorsForm.cs" />
+    <Compile Include="IForm1.cs" />
+    <Compile Include="IIllnessForm.cs" />
+    <Compile Include="IModel.cs" />
+    <Compile Include="IResidentForm.cs" />
+    <Compile Include="IResidentListForm.cs" />
+    <Compile Include="IResidentRedactionForm.cs" />
+    <Compile Include="IShowMessage.cs" />
+    <Compile Include="ISoundPlayer.cs" />
     <Compile Include="IView.cs" />
+    <Compile Include="IViolatorsForm.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Model\Model.csproj">
+      <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
+      <Name>Model</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
