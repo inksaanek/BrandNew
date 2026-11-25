@@ -13,45 +13,42 @@ namespace Presenter
     public class IllnessFormPresenter
     {
         private readonly IIllnessForm<Resident> _view;
-        private readonly Logic _logic;
+        private readonly ILogic _logic;
+        private readonly IModel<Resident> _model;
 
-        public IllnessFormPresenter(IIllnessForm<Resident> view, Logic logic) 
+        public IllnessFormPresenter(IIllnessForm<Resident> view, ILogic logic, IModel<Resident> model) 
         {
             _view = view;
             _logic = logic;
+            _model = model;
+
+            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
 
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.SearchClicked += OnSearchClicked;
         }
 
-        private void OnFormLoad(object sender, EventArgs e) { }
+        private void OnFormLoad(object sender, EventArgs e)
+        {
+            _view.RedrawForm(new List<ResidentEventArgs>());
+        }
         private void OnBackClicked(object sender, EventArgs e) { _view.CloseForm(); }
         private void OnSearchClicked(object sender, EventArgs e)
         {
-            dataGridViewIll.Rows.Clear();
-            if (comboBoxIllness.SelectedItem == null)
+            string selectedIllness = _view.SelectedIllness;
+            if (string.IsNullOrEmpty(selectedIllness))
             {
-                MessageBox.Show("Выберите болезнь");
+                _view.ShowMessage("Выберите болезнь");
                 return;
             }
-            string illness = comboBoxIllness.SelectedItem.ToString();
-            List<Resident> sick = _logic.GetIllResidents(illness);
-            for (int i = 0; i < sick.Count; i++)
+            List<Resident> sick = _logic.GetIllResidents(selectedIllness);
+            List<ResidentEventArgs> sickDto = sick.Select(s => s.ToResidentEventArgs()).ToList();
+            if (sickDto.Count == 0)
             {
-                ResidentParams rp = sick[i].ResidentParams;
-                dataGridViewIll.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Health);
+                _view.ShowMessage("Нарушителей не найдено");
             }
-            if (sick.Count == 0)
-            {
-                MessageBox.Show("Больных с такой болезнью не найдено");
-            }
+            _view.RedrawForm(sickDto);
         }
     }
 }

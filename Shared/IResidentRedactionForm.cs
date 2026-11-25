@@ -10,6 +10,18 @@ namespace Presenter.IViews
     public interface IResidentRedactionForm<T> : IShowMessage, IView<T> where T : class
     {
         Resident Resident { get; }
+        string FirstName { get; }
+        string LastName { get; }
+        string Patronymic { get; }
+        int Age { get; }
+        int RoomNumber { get; }
+        int Balance { get; }
+        string SelectedIllness { get; }
+        string TreatmentInput { get; }
+        string SelectedWarningType { get; }
+        string WarningMessageInput { get; }
+        int GetSelectedWarningIndex();
+        int GetSelectedIllnessIndex();
 
         event EventHandler FormLoad;
         event EventHandler SaveClicked;
@@ -24,9 +36,6 @@ namespace Presenter.IViews
         void DisplayWarnings(IEnumerable<string> warnings);
         void DisplayIllnesses(IEnumerable<string> illnesses);
         void DisplayHealth(int health);
-
-        int GetSelectedWarningIndex();
-        int GetSelectedIllnessIndex();
         void ClearWarningInput();
         void ClearIllnessInput();
     }

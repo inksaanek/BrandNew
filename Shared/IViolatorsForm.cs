@@ -7,16 +7,14 @@ using System.Linq;
 using System.Media;
 using System.Text;
 using System.Threading.Tasks;
-using System.Windows.Forms;
 
 namespace Presenter.IViews
 {
     public interface IViolatorsForm<T> : IShowMessage, ISoundPlayer, IView<T> where T : class
     {
         IEnumerable<Resident> Residents { get; }
-        string SelectedMode { get; }
+        string SelectedItem { get; }
         void PlaySound(string soundPath);
-        void CloseForm();
         /// <summary>
         /// Нажата кнопка "Поиск".
         /// </summary>

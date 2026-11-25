@@ -10,6 +10,7 @@ namespace Presenter.IViews
     public interface IIllnessForm<T> : IShowMessage, IView<T> where T : class
     {
         IEnumerable<Resident> Residents { get; }
+        string SelectedIllness { get; }
         /// <summary>
         /// Нажата кнопка "Поиск".
         /// </summary>

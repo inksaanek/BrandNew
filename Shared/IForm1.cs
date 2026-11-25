@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
 namespace Presenter.IViews
 {
     public interface IForm1<T> : IShowMessage, ISoundPlayer, IView<T> where T : class
@@ -16,5 +17,11 @@ namespace Presenter.IViews
         event EventHandler ChargeAllClicked;
         event EventHandler ExitClicked;
         event EventHandler FormLoad;
+
+        void OpenIllnessForm();
+        void OpenDebtorsForm();
+        void OpenViolatorsForm();
+        void OpenResidentListForm();
+
     }
 }

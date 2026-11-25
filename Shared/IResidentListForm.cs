@@ -8,10 +8,11 @@ using Model;
 
 namespace Presenter.IViews
 {
-    public interface IResidentListForm<T> : IShowMessage, IView<T> where T : class
+    public interface IResidentListForm<T> : IShowMessage, IDialog, IView<T> where T : class
     {
         IEnumerable<Resident> Residents { get; }
         int SelectedResidentIndex { get; }
+        void OpenResidentRedactioForm();
 
         event EventHandler FormLoad;
         event EventHandler OpenClicked;

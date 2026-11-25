@@ -9,9 +9,9 @@ namespace Shared
 {
     public interface IView<T> where T : class
     {
-        
         event Action<IEnumerable<T>> AddDataEvent;
         event Action<int> DeleteDataEvent;
         void RedrawForm(IEnumerable<ResidentEventArgs> data);
+        void CloseForm();
     }
 }

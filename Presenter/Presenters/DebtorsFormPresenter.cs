@@ -15,19 +15,25 @@ namespace Presenter
     public class DebtorsFormPresenter
     {
         private readonly IDebtorsForm<Resident> _view;
-        private readonly Logic _logic;
-
-        public DebtorsFormPresenter(IDebtorsForm<Resident> view, Logic logic)
+        private readonly ILogic _logic;
+        private readonly IModel<Resident> _model;
+        public DebtorsFormPresenter(IDebtorsForm<Resident> view, ILogic logic, IModel<Resident> model)
         {
             _view = view;
             _logic = logic;
+            _model = model;
+
+            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
 
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.RemoveDebtorsClicked += OnRemoveDebtorsClicked;
         }
 
-        private void OnFormLoad(object sender, EventArgs e) { _view.RedrawForm(); }
+        private void OnFormLoad(object sender, EventArgs e)
+        {
+            _view.RedrawForm(new List<ResidentEventArgs>());
+        }
         private void OnBackClicked(object sender, EventArgs e) 
         {
             _view.CloseForm();
@@ -41,12 +47,13 @@ namespace Presenter
             }
             if (debtors.Count > 0)
             {
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
-                soundPlayer.Play();
-                RefreshGrid();
-                MessageBox.Show("Все должники успешно выселены!");
+                _view.Play("yay.wav");
+                _view.ShowMessage("Все должники успешно выселены!");
             }
-            else { RefreshGrid(); MessageBox.Show("Должников нет!"); }
+            else 
+            {
+                _view.ShowMessage("Должников нет!"); 
+            }
         }
     }
 }

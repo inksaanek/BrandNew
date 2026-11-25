@@ -8,7 +8,7 @@ using Model;
 
 namespace Presenter.IViews
 {
-    public interface IResidentForm<T> : IShowMessage, IView<T> where T : class
+    public interface IResidentForm<T> : IShowMessage, IDialog, IView<T> where T : class
     {
         Resident Resident { get; }
 
@@ -28,5 +28,7 @@ namespace Presenter.IViews
         /// Форма загружена (для первичной инициализации).
         /// </summary>
         event EventHandler FormLoad;
+
+        void OpenResidentForm();
     }
 }

@@ -42,6 +42,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="IDebtorsForm.cs" />
+    <Compile Include="IDialog.cs" />
     <Compile Include="IForm1.cs" />
     <Compile Include="IIllnessForm.cs" />
     <Compile Include="IModel.cs" />

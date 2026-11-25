@@ -28,6 +28,20 @@ namespace Model
         /// Пустой конструктор жителя
         /// </summary>
         public Resident() { }
+
+        public ResidentEventArgs ToResidentEventArgs()
+        {
+            return new ResidentEventArgs
+            {
+                FirstName = this.ResidentParams.FirstName,
+                LastName = this.ResidentParams.LastName,
+                Patronymic = this.ResidentParams.Patronymic,
+                Age = this.ResidentParams.Age,
+                RoomNumber = this.ResidentParams.RoomNumber,
+                Balance = this.ResidentParams.Balance,
+                Health = this.ResidentParams.Health,
+            };
+        }
     }
 
     /// <summary>
@@ -86,6 +100,8 @@ namespace Model
         {
             return WarningParser.GetWarningType(warningType);
         }
+
+        
     }
 
     /// <summary>

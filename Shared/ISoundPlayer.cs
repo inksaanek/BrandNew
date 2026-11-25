@@ -8,8 +8,8 @@ namespace Presenter
 {
     public interface ISoundPlayer
     {
-        string SoundPath { get; }
-        void Play();
+        void Play(string soundPath);
+        void PlaySync(string soundPath);
         void Stop();
     }
 }

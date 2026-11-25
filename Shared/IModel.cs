@@ -10,8 +10,8 @@ namespace Model
     public interface IModel<T> where T : class
     {
         event Action<IEnumerable<T>> DataChanged;
-        void Insert(T type);
-        void Delete(int index);
+        
+        IEnumerable<T> GetAll();
 
     }
 }

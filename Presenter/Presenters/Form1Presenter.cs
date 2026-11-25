@@ -15,12 +15,15 @@ namespace Presenter
     public class Form1Presenter
     {
         private readonly IForm1<Resident> _view;
-        private readonly Logic _logic;
-
-        public Form1Presenter(IForm1<Resident> view, Logic logic)
+        private readonly ILogic _logic;
+        private readonly IModel<Resident> _model;
+        public Form1Presenter(IForm1<Resident> view, ILogic logic, IModel<Resident> model)
         {
             _view = view;
             _logic = logic;
+            _model = model;
+
+            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
 
             _view.FormLoad += OnFormLoad;
             _view.ExitClicked += OnExitClicked;
@@ -34,43 +37,39 @@ namespace Presenter
         }
 
         private void OnFormLoad(object sender, EventArgs e)
-        { }
-        private void OnExitClicked(object sender, EventArgs e) { _view.CloseForm(); }
+        { 
+            _view.RedrawForm(new List<ResidentEventArgs>());
+        }
+        private void OnExitClicked(object sender, EventArgs e)
+        {
+            _view.CloseForm();
+        }
         private void OnIllClicked(object sender, EventArgs e)
         {
-            // вот тут аккуратно посмотри, помоему так не должно быть
-            IllnessForm illnessForm = new IllnessForm(_logic);
-            illnessForm.ShowDialog();
+            _view.OpenIllnessForm();
         }
         private void OnResidentsClicked(object sender, EventArgs e)
         {
-            // вот тут аккуратно посмотри, помоему так не должно быть
-            ResidentsList residentsList = new ResidentsList(_logic);
-            residentsList.ShowDialog();
+            _view.OpenResidentListForm();
         }
         private void OnViolatorsClicked(object sender, EventArgs e)
         {
-            // вот тут аккуратно посмотри, помоему так не должно быть
-            ViolatorsForm violatorsForm = new ViolatorsForm(_logic);
-            violatorsForm.ShowDialog();
+            _view.OpenViolatorsForm();
         }
         private void OnDebtorsClicked(object sender, EventArgs e)
         {
-            // вот тут аккуратно посмотри, помоему так не должно быть
-            DebtorsForm debtorsForm = new DebtorsForm(_logic);
-            debtorsForm.ShowDialog();
+            _view.OpenDebtorsForm();
         }
         private void OnChargeAllClicked(object sender, EventArgs e)
         {
             string em = _logic.ChargeDaily();
-            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "here comes the money.wav");
+            
             if (!em.StartsWith("Ошибка"))
             {
-                soundPlayer.PlaySync();
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "money2.wav");
-                soundPlayer.Play();
+                _view.PlaySync("here comes the money.wav");
+                _view.Play("money2.wav");
             }
-            MessageBox.Show(em);
+            _view.ShowMessage(em);
         }
     }
 }

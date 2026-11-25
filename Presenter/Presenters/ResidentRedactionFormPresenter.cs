@@ -14,12 +14,15 @@ namespace Presenter
     public class ResidentRedactionFormPresenter
     {
         private readonly IResidentRedactionForm<Resident> _view;
-        private readonly Logic _logic;
-
-        public ResidentRedactionFormPresenter(IResidentRedactionForm<Resident> view, Logic logic) 
+        private readonly ILogic _logic;
+        private readonly IModel<Resident> _model;
+        public ResidentRedactionFormPresenter(IResidentRedactionForm<Resident> view, ILogic logic, IModel<Resident> model) 
         {
             _view = view;
             _logic = logic;
+            _model = model;
+
+            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
 
             _view.FormLoad += OnFormLoad;
             _view.SaveClicked += OnSaveClicked;
@@ -31,104 +34,176 @@ namespace Presenter
             _view.DeleteWarningClicked += OnDeleteWarningClicked;
         }
 
-        private void OnFormLoad(object sender, EventArgs e) { }
+        private void OnFormLoad(object sender, EventArgs e)
+        {
+            UpdateViewData();
+        }
+        private void UpdateViewData()
+        {
+            if (_view.Resident == null) { return; }
+            ResidentParams rp = _view.Resident.ResidentParams;
+
+            ResidentEventArgs dto = new ResidentEventArgs
+            {
+                FirstName = rp.FirstName,
+                LastName = rp.LastName,
+                Patronymic = rp.Patronymic,
+                Age = rp.Age,
+                RoomNumber = rp.RoomNumber,
+                Balance = rp.Balance,
+                Health = rp.Health
+            };
+            _view.RedrawForm(new List<ResidentEventArgs>{ dto });
+            RefreshLists();
+        }
+
+        private void RefreshLists()
+        {
+            var warnings = _view.Resident?.ResidentParams?.Warnings;
+            if (warnings != null)
+            {
+                List<string> displayWarnings = new List<string>();
+
+                foreach (var w in warnings)
+                {
+                    string typeText;
+                    if (w.warningType == Warning.WarningType.DisciplinaryOffense)
+                    {
+                        typeText = "Дисциплинарный проступок";
+                    }
+                    else
+                    {
+                        typeText = "Антисанитария";
+                    }
+
+                    string fullString = typeText + ": " + w.Message;
+                    displayWarnings.Add(fullString);
+                }
+                _view.DisplayWarnings(displayWarnings);
+            }
+
+            Dictionary<string, string> illnesses = _view.Resident?.ResidentParams?.HealthPrescriptions;
+            if (illnesses != null)
+            {
+                var displayIllnesses = illnesses.Select(kvp => $"{kvp.Key}: {kvp.Value}");
+                _view.DisplayIllnesses(displayIllnesses);
+                _view.DisplayHealth(_view.Resident.ResidentParams.Health);
+            }
+        }
         private void OnSaveClicked(object sender, EventArgs e) 
         {
-            if (textBoxFirstName.Text == "" || textBoxLastName.Text == "")
+            if (string.IsNullOrWhiteSpace(_view.FirstName) || string.IsNullOrWhiteSpace(_view.LastName))
             {
-                MessageBox.Show("Имя и фамилия обязательны");
+                _view.ShowMessage("Имя и фамилия обязательны");
                 return;
             }
-            if (_resident == null)
+
+            if (_view.Resident == null) // Режим создания
             {
                 List<Warning> warnings = new List<Warning>();
-                ResidentParams rp = new ResidentParams(
-                    textBoxFirstName.Text,
-                    textBoxLastName.Text,
-                    textBoxPatronymic.Text,
-                    (int)numericAge.Value,
-                    (int)numericRoom.Value,
-                    (int)numericBalance.Value,
-                    100,
-                    warnings);
+                ResidentParams rp = new ResidentParams(_view.FirstName, _view.LastName, _view.Patronymic, _view.Age, _view.RoomNumber, _view.Balance, 100, warnings);
+
                 string em = _logic.CreateResident(rp);
-                MessageBox.Show(em);
-                this.Close();
+                _view.ShowMessage(em);
+                _view.CloseForm();
                 return;
             }
-            int index = IndexOfResident(_resident);
-            _logic.UpdateResidentParatemer("firstname", index, textBoxFirstName.Text);
-            _logic.UpdateResidentParatemer("lastname", index, textBoxLastName.Text);
-            _logic.UpdateResidentParatemer("patronymic", index, textBoxPatronymic.Text);
-            _logic.UpdateResidentParatemer("age", index, (int)numericAge.Value);
-            _logic.UpdateResidentParatemer("roomnumber", index, (int)numericRoom.Value);
-            _logic.UpdateResidentParatemer("balance", index, (int)numericBalance.Value);
-            MessageBox.Show("Изменения сохранены");
+
+            int index = _logic.Residents.IndexOf(_view.Resident);
+
+            if (index != -1)
+            {
+                _logic.UpdateResidentParatemer("firstname", index, _view.FirstName);
+                _logic.UpdateResidentParatemer("lastname", index, _view.LastName);
+                _logic.UpdateResidentParatemer("patronymic", index, _view.Patronymic);
+                _logic.UpdateResidentParatemer("age", index, _view.Age);
+                _logic.UpdateResidentParatemer("roomnumber", index, _view.RoomNumber);
+                _logic.UpdateResidentParatemer("balance", index, _view.Balance);
+
+                _view.ShowMessage("Изменения сохранены");
+            }
             _view.CloseForm();
         }
         private void OnAddIllnessClicked(object sender, EventArgs e)
         {
-            if (_resident == null)
+            if (_view.Resident == null)
             {
-                MessageBox.Show("Сначала сохраните жителя");
+                _view.ShowMessage("Сначала сохраните жителя");
                 return;
             }
-            if (textBoxTreatment.Text == "")
+            if (string.IsNullOrWhiteSpace(_view.TreatmentInput))
             {
-                MessageBox.Show("Введите лечение");
+                _view.ShowMessage("Введите лечение");
                 return;
             }
-            string illness = comboBoxIllness.SelectedItem.ToString();
-            string value = illness + "*" + textBoxTreatment.Text;
-            string em = _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
-            MessageBox.Show(em);
-            textBoxTreatment.Text = "";
-            RefreshIllnessesList();
-            RefreshHealthField();
+
+            string value = _view.SelectedIllness + "*" + _view.TreatmentInput;
+            int index = _logic.Residents.IndexOf(_view.Resident);
+
+            string em = _logic.UpdateResidentParatemer("healthprescriptions", index, value);
+            _view.ShowMessage(em);
+
+            _view.ClearIllnessInput();
+            RefreshLists();
         }
         private void OnAddWarningClicked(object sender, EventArgs e)
         {
-            if (_resident == null)
+            if (_view.Resident == null)
             {
-                MessageBox.Show("Сначала сохраните жителя");
+                _view.ShowMessage("Сначала сохраните жителя");
                 return;
             }
-            if (textBoxWarningMessage.Text == "")
+            if (string.IsNullOrWhiteSpace(_view.WarningMessageInput))
             {
-                MessageBox.Show("Введите сообщение предупреждения");
+                _view.ShowMessage("Введите сообщение предупреждения");
                 return;
             }
-            string type = comboBoxWarningType.SelectedItem.ToString();
-            if (type == "Дисциплинарные нарушения") { type = $"{Warning.WarningType.DisciplinaryOffense.ToString()}"; } else if (type == "Антисанитария") { type = $"{Warning.WarningType.AntiSanitation.ToString()}"; }
-            string value = type + "*" + textBoxWarningMessage.Text;
-            string em = _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
-            MessageBox.Show(em);
-            textBoxWarningMessage.Text = "";
-            RefreshWarningsList();
+
+            // Формируем строку типа
+            string type = _view.SelectedWarningType == "Дисциплинарные нарушения" ? Warning.WarningType.DisciplinaryOffense.ToString() : Warning.WarningType.AntiSanitation.ToString();
+
+            string value = type + "*" + _view.WarningMessageInput;
+            int index = _logic.Residents.IndexOf(_view.Resident);
+
+            string em = _logic.UpdateResidentParatemer("warnings", index, value);
+            _view.ShowMessage(em);
+
+            _view.ClearWarningInput();
+            RefreshLists();
         }
-        private void OnCancelClicked(object sender, EventArgs e) { _view.CloseForm(); }
+        private void OnCancelClicked(object sender, EventArgs e) 
+        { 
+            _view.CloseForm(); 
+        }
         private void OnDeleteIllnessClicked(object sender, EventArgs e)
         {
-            if (_resident == null || listBoxIllnesses.SelectedItem == null)
-            {
-                return;
-            }
-            string value = listBoxIllnesses.SelectedItem.ToString().Replace(": ", "*") + "-1";
-            string em = _logic.UpdateResidentParatemer("healthprescriptions", IndexOfResident(_resident), value);
-            MessageBox.Show(em);
-            RefreshIllnessesList();
-            RefreshHealthField();
+            int index = _view.GetSelectedIllnessIndex();
+            if (_view.Resident == null || index == -1) return;
+
+            string selectedIllness = _view.SelectedIllness;
+            if (string.IsNullOrEmpty(selectedIllness)) return;
+
+            string value = selectedIllness.Replace(": ", "*") + "-1";
+            int resIndex = _logic.Residents.IndexOf(_view.Resident);
+
+            string em = _logic.UpdateResidentParatemer("healthprescriptions", resIndex, value);
+            _view.ShowMessage(em);
+
+            RefreshLists();
         }
         private void OnDeleteWarningClicked(object sender, EventArgs e)
         {
-            if (_resident == null || listBoxWarnings.SelectedItem == null)
-            {
-                return;
-            }
-            string value = listBoxWarnings.SelectedItem.ToString().Replace("Дисциплинарный проступок: ", "DisciplinaryOffense*").Replace("Антисанитария: ", "AntiSanitation*") + "-1";
-            string em = _logic.UpdateResidentParatemer("warnings", IndexOfResident(_resident), value);
-            MessageBox.Show(em);
-            RefreshWarningsList();
+            int index = _view.GetSelectedWarningIndex();
+            if (_view.Resident == null || index == -1) return;
+
+            Warning warningToRemove = _view.Resident.ResidentParams.Warnings[index];
+            string value = $"{warningToRemove.warningType}*{warningToRemove.Message}-1";
+
+            int resIndex = _logic.Residents.IndexOf(_view.Resident);
+            string em = _logic.UpdateResidentParatemer("warnings", resIndex, value);
+            _view.ShowMessage(em);
+
+            RefreshLists();
         }
     }
 }

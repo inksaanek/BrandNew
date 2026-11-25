@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Presenter.IViews
 {
-    public interface IDebtorsForm<T> : IShowMessage, IView<T> where T : class
+    public interface IDebtorsForm<T> : IShowMessage, ISoundPlayer, IView<T> where T : class
     {
         IEnumerable<Resident> Residents { get; }
 

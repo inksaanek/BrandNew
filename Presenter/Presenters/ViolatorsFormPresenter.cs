@@ -16,12 +16,18 @@ namespace Presenter
     public class ViolatorsFormPresenter
     {
         private readonly IViolatorsForm<Resident> _view;
-        private readonly Logic _logic;
+        private readonly ILogic _logic;
+        private readonly IModel<Resident> _model;
+
+
         private string _currentMode = "";
-        public ViolatorsFormPresenter(IViolatorsForm<Resident> view, Logic logic)
+        public ViolatorsFormPresenter(IViolatorsForm<Resident> view, ILogic logic, IModel<Resident> model)
         {
             _view = view;
             _logic = logic;
+            _model = model;
+
+            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
 
             _view.SearchClicked += OnSearchButtonClicked;
             _view.BackClicked += OnBackButtonClicked;
@@ -30,7 +36,7 @@ namespace Presenter
         }
         private void OnFormLoad(object sender, EventArgs e)
         {
-            _view.RedrawForm(...);
+            _view.RedrawForm(new List<ResidentEventArgs>());
         }
         private void OnRemoveRuleViolatorsClicked(object sender, EventArgs e)
         {
@@ -53,14 +59,14 @@ namespace Presenter
             }
             if (ruleViolators.Count > 0)
             {
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
-                soundPlayer.Play();
-                _view.RedrawForm();
-                MessageBox.Show("Все нарушители успешно выселены!");
+                _view.Play("yay.wav");
+                _view.ShowMessage("Все нарушители успешно выселены!");
             }
-            else { _view.RedrawForm(); _view.ShowMessage("Нарушителей нет!"); }
+            else
+            {
+                _view.ShowMessage("Нарушителей нет!");
+            }
             _currentMode = "";
-            _view.RedrawForm();
         }
         private void OnBackButtonClicked(object sender, EventArgs e)
         {
@@ -68,14 +74,14 @@ namespace Presenter
         }
         private void OnSearchButtonClicked(object sender, EventArgs e)
         {
-            dataGridViewViolators.Rows.Clear();
+            string selectedItem = _view.SelectedItem;
 
-            if (comboBoxType.SelectedItem == null)
+            if (string.IsNullOrEmpty(selectedItem))
             {
-                MessageBox.Show("Выберите тип");
+                _view.ShowMessage("Выберите тип");
                 return;
             }
-            mode = comboBoxType.SelectedItem.ToString();
+            _currentMode = selectedItem;
             List<Resident> violators;
             if (_currentMode == "Дисциплинарные нарушения")
             {
@@ -89,21 +95,13 @@ namespace Presenter
             {
                 violators = _logic.GetRuleViolators();
             }
-            for (int i = 0; i < violators.Count; i++)
-            {
-                ResidentParams rp = violators[i].ResidentParams;
-                dataGridViewViolators.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Warnings.Count);
-            }
+            List<ResidentEventArgs> violatorsDto = violators.Select(v => v.ToResidentEventArgs()).ToList();
             if (violators.Count == 0)
             {
-                MessageBox.Show("Нарушителей не найдено");
+                _view.ShowMessage("Нарушителей не найдено");
             }
+
+            _view.RedrawForm(violatorsDto);
         }
     }
 }
