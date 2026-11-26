@@ -14,20 +14,92 @@ namespace EldersResidence
     /// </summary>
     public partial class ViolatorsForm : Form, IViolatorsForm<Resident>
     {
-        private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт форму нарушителей.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        public ViolatorsForm(Logic logic)
+        public ViolatorsForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
             FillTypesCombo();
         }
+        #region События (View -> Presenter)
+        public event EventHandler FormLoad;
+        public event EventHandler SearchClicked;
+        public event EventHandler BackClicked;
+        public event EventHandler RemoveViolatorsClicked;
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+        #endregion
+        #region Свойства (View -> Presenter)
+        public IEnumerable<Resident> Residents => new List<Resident>();
+
+        /// <summary>
+        /// Выбранный тип предупреждения (режим поиска).
+        /// </summary>
+        public string SelectedItem => comboBoxType.SelectedItem?.ToString();
+        #endregion
+
+        #region Методы интерфейса (Presenter -> View)
+
+        /// <summary>
+        /// Заполняет таблицу нарушителями на основе переданных данных.
+        /// </summary>
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data)
+        {
+            dataGridViewViolators.Rows.Clear();
+            foreach (var resident in data)
+            {
+                dataGridViewViolators.Rows.Add(
+                    resident.FirstName,
+                    resident.LastName,
+                    resident.Patronymic,
+                    resident.Age,
+                    resident.RoomNumber,
+                    0 
+                );
+            }
+        }
+
+        /// <summary>
+        /// Закрывает форму.
+        /// </summary>
+        public void CloseForm()
+        {
+            this.Close();
+        }
+
+        /// <summary>
+        /// Выводит всплывающее сообщение.
+        /// </summary>
+        public void ShowMessage(string message)
+        {
+            MessageBox.Show(message);
+        }
+
+        /// <summary>
+        /// Синхронно проигрывает звук.
+        /// </summary>
+        public void PlaySync(string soundName)
+        {
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.PlaySync();
+        }
+
+        /// <summary>
+        /// Асинхронно проигрывает звук.
+        /// </summary>
+        public void Play(string soundName)
+        {
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.Play();
+        }
+        #endregion
+
+        #region Вспомогательные методы (для дизайнера)
         /// <summary>
         /// Заполняет ComboBox режимов поиска нарушителей.
         /// </summary>
@@ -39,105 +111,28 @@ namespace EldersResidence
             comboBoxType.Items.Add("7 и больше предупреждений");
             comboBoxType.SelectedIndex = 0;
         }
+        #endregion
 
-        string mode = "";
-        /// <summary>
-        /// Заполняет таблицу нарушителями по выбранному режиму.
-        /// </summary>
+        #region Обработчики нажатий кнопок (вызывают события)
+        private void ViolatorsForm_Load(object sender, EventArgs e)
+        {
+            FormLoad?.Invoke(this, EventArgs.Empty);
+        }
+
         private void buttonSearch_Click(object sender, EventArgs e)
         {
-            dataGridViewViolators.Rows.Clear();
-
-            if (comboBoxType.SelectedItem == null)
-            {
-                MessageBox.Show("Выберите тип");
-                return;
-            }
-            mode = comboBoxType.SelectedItem.ToString();
-            List<Resident> violators;
-            if (mode == "Дисциплинарные нарушения")
-            {
-                violators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
-            }
-            else if (mode == "Антисанитария")
-            {
-                violators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
-            }
-            else
-            {
-                violators = _logic.GetRuleViolators();
-            }
-            for (int i = 0; i < violators.Count; i++)
-            {
-                ResidentParams rp = violators[i].ResidentParams;
-                dataGridViewViolators.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Warnings.Count);
-            }
-            if (violators.Count == 0)
-            {
-                MessageBox.Show("Нарушителей не найдено");
-            }
+            SearchClicked?.Invoke(this, EventArgs.Empty);
         }
-        /// <summary>
-        /// Закрывает форму.
-        /// </summary>
+
         private void buttonBack_Click(object sender, EventArgs e)
         {
-            this.Close();
+            BackClicked?.Invoke(this, EventArgs.Empty);
         }
 
         private void RemoveRuleViolatorsButton_Click(object sender, EventArgs e)
         {
-            List<Resident> ruleViolators = new List<Resident>();
-            if (mode == "Дисциплинарные нарушения")
-            {
-                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
-            }
-            else if (mode == "Антисанитария")
-            {
-                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
-            }
-            else
-            {
-                ruleViolators = _logic.GetRuleViolators();
-            }
-            foreach (Resident ruleViolator in ruleViolators)
-            {
-                _logic.DeleteResident(ruleViolator);
-            }
-            if (ruleViolators.Count > 0)
-            {
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
-                soundPlayer.Play();
-                RefreshGrid();
-                MessageBox.Show("Все нарушители успешно выселены!");
-            }
-            else { RefreshGrid(); MessageBox.Show("Нарушителей нет!"); }
-            mode = "";
-            RefreshGrid();
-
+            RemoveViolatorsClicked?.Invoke(this, EventArgs.Empty);
         }
-
-        private void RefreshGrid()
-        {
-            dataGridViewViolators.Rows.Clear();
-            List<Resident> ruleViolators = _logic.GetRuleViolators();
-            for (int i = 0; i < ruleViolators.Count; i++)
-            {
-                ResidentParams rp = ruleViolators[i].ResidentParams;
-                dataGridViewViolators.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance);
-            }
-        }
+        #endregion
     }
 }

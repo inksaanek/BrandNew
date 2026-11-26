@@ -91,7 +91,7 @@ namespace DataAccessLayer
     }
 
     /// <summary>
-    /// S: копирование полей с жителя на другог жителя (для обновления)
+    /// S: копирование полей с жителя на другого жителя (для обновления)
     /// </summary>
     public static class ResidentFieldCopier
     {

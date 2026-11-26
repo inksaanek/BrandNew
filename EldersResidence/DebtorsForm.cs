@@ -14,73 +14,60 @@ namespace EldersResidence
     /// </summary>
     public partial class DebtorsForm : Form, IDebtorsForm<Resident>
     {
-        private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт форму должников.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес логики</param>
-        public DebtorsForm(Logic logic)
+        public DebtorsForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
         }
-        /// <summary>
-        /// При открытии формы заполняет таблицу должниками
-        /// </summary>
-        private void DebtorsForm_Load(object sender, EventArgs e)
-        {
-            RefreshGrid();
-        }
-        /// <summary>
-        /// Обновляет данные в таблице.
-        /// </summary>
-        private void RefreshGrid()
+
+        public event EventHandler FormLoad;
+        public event EventHandler BackClicked;
+        public event EventHandler RemoveDebtorsClicked;
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+
+        public IEnumerable<Resident> Residents => new List<Resident>();
+
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data)
         {
             dataGridViewDebtors.Rows.Clear();
-            List<Resident> debtors = _logic.GetDebtors();
-            for (int i = 0; i < debtors.Count; i++)
+            foreach (var resident in data)
             {
-                ResidentParams rp = debtors[i].ResidentParams;
                 dataGridViewDebtors.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance);
+                    resident.FirstName,
+                    resident.LastName,
+                    resident.Patronymic,
+                    resident.Age,
+                    resident.RoomNumber,
+                    resident.Balance 
+                );
             }
         }
-        /// <summary>
-        /// Закрывает форму.
-        /// </summary>
-        private void buttonBack_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
-        private void labelTitle_Click(object sender, EventArgs e)
-        {
 
+        public void CloseForm() => this.Close();
+        public void ShowMessage(string message) => MessageBox.Show(message);
+
+        public void PlaySync(string soundName)
+        {
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.PlaySync();
         }
 
-        private void RemoveDebtorsButton_Click(object sender, EventArgs e)
+        public void Play(string soundName)
         {
-            List<Resident> debtors = _logic.GetDebtors();
-            foreach (Resident debtor in debtors)
-            {
-                _logic.DeleteResident(debtor);
-            }
-            if (debtors.Count > 0)
-            {
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "yay.wav");
-                soundPlayer.Play();
-                RefreshGrid();
-                MessageBox.Show("Все должники успешно выселены!");
-            }
-            else { RefreshGrid(); MessageBox.Show("Должников нет!"); }
-
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.Play();
         }
+
+        private void DebtorsForm_Load(object sender, EventArgs e) => FormLoad?.Invoke(this, EventArgs.Empty);
+        private void buttonBack_Click(object sender, EventArgs e) => BackClicked?.Invoke(this, EventArgs.Empty);
+        private void RemoveDebtorsButton_Click(object sender, EventArgs e) => RemoveDebtorsClicked?.Invoke(this, EventArgs.Empty);
+        private void labelTitle_Click(object sender, EventArgs e) { }
     }
 }

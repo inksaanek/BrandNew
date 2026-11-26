@@ -10,20 +10,74 @@ namespace EldersResidence
     /// <summary>
     /// Форма поиска больных жителей по названию болезни.
     /// </summary>
-    public partial class IllnessForm : Form , IIllnessForm<Resident>
+    public partial class IllnessForm : Form, IIllnessForm<Resident>
     {
-        private readonly Logic _logic;
         /// <summary>
         /// Создаёт форму поиска больных.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        public IllnessForm(Logic logic)
+        public IllnessForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
             FillIllnessesCombo();
         }
+
+        #region События (View -> Presenter)
+        public event EventHandler FormLoad;
+        public event EventHandler SearchClicked;
+        public event EventHandler BackClicked;
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+        #endregion
+
+        #region Свойства (View -> Presenter)
+        public IEnumerable<Resident> Residents => new List<Resident>();
+
+        /// <summary>
+        /// Выбранная болезнь.
+        /// </summary>
+        public string SelectedIllness => comboBoxIllness.SelectedItem?.ToString();
+        #endregion
+
+        #region Методы интерфейса (Presenter -> View)
+
+        /// <summary>
+        /// Заполняет таблицу больными на основе переданных данных.
+        /// </summary>
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data)
+        {
+            dataGridViewIll.Rows.Clear();
+            foreach (var resident in data)
+            {
+                dataGridViewIll.Rows.Add(
+                    resident.FirstName,
+                    resident.LastName,
+                    resident.Patronymic,
+                    resident.Age,
+                    resident.RoomNumber,
+                    resident.Health
+                );
+            }
+        }
+
+        /// <summary>
+        /// Закрывает форму.
+        /// </summary>
+        public void CloseForm()
+        {
+            this.Close();
+        }
+
+        /// <summary>
+        /// Выводит всплывающее сообщение.
+        /// </summary>
+        public void ShowMessage(string message)
+        {
+            MessageBox.Show(message);
+        }
+        #endregion
+
+        #region Вспомогательные методы (для дизайнера)
         /// <summary>
         /// Заполняет ComboBox болезней.
         /// </summary>
@@ -39,41 +93,23 @@ namespace EldersResidence
             comboBoxIllness.Items.Add("Аритмия");
             comboBoxIllness.SelectedIndex = 0;
         }
-        /// <summary>
-        /// Ищет больных по выбранной болезни и заполняет таблицу.
-        /// </summary>
+        #endregion
+
+        #region Обработчики нажатий кнопок (вызывают события)
+        private void IllnessForm_Load(object sender, EventArgs e)
+        {
+            FormLoad?.Invoke(this, EventArgs.Empty);
+        }
+
         private void buttonSearch_Click(object sender, EventArgs e)
         {
-            dataGridViewIll.Rows.Clear();
-            if (comboBoxIllness.SelectedItem == null)
-            {
-                MessageBox.Show("Выберите болезнь");
-                return;
-            }
-            string illness = comboBoxIllness.SelectedItem.ToString();
-            List<Resident> sick = _logic.GetIllResidents(illness);
-            for (int i = 0; i < sick.Count; i++)
-            {
-                ResidentParams rp = sick[i].ResidentParams;
-                dataGridViewIll.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Health);
-            }
-            if (sick.Count == 0)
-            {
-                MessageBox.Show("Больных с такой болезнью не найдено");
-            }
+            SearchClicked?.Invoke(this, EventArgs.Empty);
         }
-        /// <summary>
-        /// Закрывает форму.
-        /// </summary>
+
         private void buttonBack_Click(object sender, EventArgs e)
         {
-            this.Close();
+            BackClicked?.Invoke(this, EventArgs.Empty);
         }
+        #endregion
     }
 }

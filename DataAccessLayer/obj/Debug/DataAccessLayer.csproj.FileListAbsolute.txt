@@ -78,3 +78,7 @@ C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.xml
 C:\Users\sanek\Documents\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\bin\Debug\Ninject.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\DataAccessLayer\bin\Debug\System.Configuration.ConfigurationManager.xml

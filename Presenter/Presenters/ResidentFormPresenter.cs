@@ -1,4 +1,5 @@
 ﻿using BusinessLogical;
+using EldersResidence;
 using Model;
 using Shared;
 using System;
@@ -16,14 +17,12 @@ namespace Presenter
         private readonly IResidentForm<Resident> _view;
         private readonly ILogic _logic;
         private readonly IModel<Resident> _model;
+
         public ResidentFormPresenter(IResidentForm<Resident> view, ILogic logic, IModel<Resident> model)
         {
             _view = view;
             _logic = logic;
             _model = model;
-
-            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
-
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.DeleteClicked += OnDeleteClicked;
@@ -32,12 +31,17 @@ namespace Presenter
 
         private void OnFormLoad(object sender, EventArgs e)
         {
-            _view.RedrawForm(new List<ResidentEventArgs>());
+            if (_view.Resident != null)
+            {
+                _view.RedrawForm(new List<ResidentEventArgs> { _view.Resident.ToResidentEventArgs() });
+            }
         }
-        private void OnBackClicked(object sender, EventArgs e) 
+
+        private void OnBackClicked(object sender, EventArgs e)
         {
-            _view.CloseForm(); 
+            _view.CloseForm();
         }
+
         private void OnDeleteClicked(object sender, EventArgs e)
         {
             bool confirm = _view.Confirm("Удалить этого жителя?", "Подтверждение");
@@ -48,9 +52,13 @@ namespace Presenter
                 _view.CloseForm();
             }
         }
+
         private void OnEditClicked(object sender, EventArgs e)
         {
-            _view.OpenResidentForm();
+            ResidentRedactionForm form = new ResidentRedactionForm(_view.Resident);
+            new ResidentRedactionFormPresenter(form, _logic, _model);
+            form.ShowDialog();
+            OnFormLoad(this, EventArgs.Empty);
         }
     }
 }

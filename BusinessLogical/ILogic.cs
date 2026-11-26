@@ -11,5 +11,6 @@ namespace BusinessLogical
     /// </summary>
     public interface ILogic : IHealthFacade, IResidentFacade, IWarningFacade, IPaymentFacade
     {
+
     }
 }

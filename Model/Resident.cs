@@ -33,6 +33,7 @@ namespace Model
         {
             return new ResidentEventArgs
             {
+                Id = this.Id, 
                 FirstName = this.ResidentParams.FirstName,
                 LastName = this.ResidentParams.LastName,
                 Patronymic = this.ResidentParams.Patronymic,

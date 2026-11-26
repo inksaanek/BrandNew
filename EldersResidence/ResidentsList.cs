@@ -3,113 +3,61 @@ using Model;
 using System;
 using Shared;
 using System.Windows.Forms;
+using System.Collections.Generic;
 
 namespace EldersResidence
 {
-    /// <summary>
-    /// Форма со списком всех жителей дома престарелых.
-    /// </summary>
     public partial class ResidentsList : Form, IResidentListForm<Resident>
     {
-        private readonly Logic _logic;
-        /// <summary>
-        /// Создаёт форму со списком жителей.
-        /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        public ResidentsList(Logic logic)
+        public ResidentsList()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
         }
-        /// <summary>
-        /// При открытии формы заполняет таблицу жителями.
-        /// </summary>
-        private void ResidentsList_Load(object sender, EventArgs e)
+
+        public event EventHandler FormLoad;
+        public event EventHandler OpenClicked;
+        public event EventHandler AddClicked;
+        public event EventHandler DeleteClicked;
+        public event EventHandler BackClicked;
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+
+        public IEnumerable<Resident> Residents => new List<Resident>();
+
+        public int SelectedResidentIndex
         {
-            RefreshGrid();
+            get
+            {
+                if (dataGridViewResidents.SelectedRows.Count > 0)
+                    return dataGridViewResidents.SelectedRows[0].Index;
+                return -1;
+            }
         }
-        /// <summary>
-        /// Обновляет данные в таблице.
-        /// </summary>
-        private void RefreshGrid()
+
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data)
         {
             dataGridViewResidents.Rows.Clear();
-            for (int i = 0; i < _logic.Residents.Count; i++)
+            foreach (var resident in data)
             {
-                Resident resident = _logic.Residents[i];
-                ResidentParams rp = resident.ResidentParams;
                 dataGridViewResidents.Rows.Add(
-                    rp.FirstName,
-                    rp.LastName,
-                    rp.Patronymic,
-                    rp.Age,
-                    rp.RoomNumber,
-                    rp.Balance,
-                    rp.Health,
-                    rp.Warnings.Count,
-                    rp.HealthPrescriptions.Count);
+                    resident.FirstName, resident.LastName, resident.Patronymic,
+                    resident.Age, resident.RoomNumber, resident.Balance,
+                    resident.Health, 0, 0
+                );
             }
         }
-        /// <summary>
-        /// Открывает карточку выбранного жителя.
-        /// </summary>
-        private void buttonOpen_Click(object sender, EventArgs e)
-        {
-            if (dataGridViewResidents.SelectedRows.Count == 0)
-            {
-                MessageBox.Show("Выберите жителя в таблице");
-                return;
-            }
-            int index = dataGridViewResidents.SelectedRows[0].Index;
-            Resident resident = _logic.Residents[index];
-            ResidentForm residentForm = new ResidentForm(_logic, resident);
-            residentForm.ShowDialog();
-            RefreshGrid();
-        }
-        /// <summary>
-        /// Удаляет выбранного жителя.
-        /// </summary>
-        private void buttonDelete_Click(object sender, EventArgs e)
-        {
-            if (dataGridViewResidents.SelectedRows.Count == 0)
-            {
-                MessageBox.Show("Выберите жителя в таблице");
-                return;
-            }
-            int index = dataGridViewResidents.SelectedRows[0].Index;
-            Resident resident = _logic.Residents[index];
-            DialogResult result = MessageBox.Show(
-                "Удалить жителя " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName + "?",
-                "Подтверждение",
-                MessageBoxButtons.YesNo);
-            if (result == DialogResult.Yes)
-            {
-                string em = _logic.DeleteResident(resident);
-                MessageBox.Show(em);
-                RefreshGrid();
-            }
-        }
-        /// <summary>
-        /// Открывает форму добавления жителя.
-        /// </summary>
-        private void buttonAdd_Click(object sender, EventArgs e)
-        {
-            ResidentRedactionForm redactionForm = new ResidentRedactionForm(_logic, null);
-            redactionForm.ShowDialog();
 
-            RefreshGrid();
-        }
-        /// <summary>
-        /// Закрывает форму.
-        /// </summary>
-        private void buttonBack_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
-        private void dataGridViewResidents_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
+        public void CloseForm() => this.Close();
+        public void ShowMessage(string message) => MessageBox.Show(message);
+        public bool Confirm(string message, string title) => MessageBox.Show(message, title, MessageBoxButtons.YesNo) == DialogResult.Yes;
+        public void OpenResidentRedactionForm() { }
 
-        }
+        private void ResidentsList_Load(object sender, EventArgs e) => FormLoad?.Invoke(this, EventArgs.Empty);
+        private void buttonAdd_Click(object sender, EventArgs e) => AddClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonOpen_Click(object sender, EventArgs e) => OpenClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonDelete_Click(object sender, EventArgs e) => DeleteClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonBack_Click(object sender, EventArgs e) => BackClicked?.Invoke(this, EventArgs.Empty);
+        private void dataGridViewResidents_CellContentClick(object sender, DataGridViewCellEventArgs e) { }
     }
 }

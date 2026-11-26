@@ -2,6 +2,7 @@
 using Model;
 using Shared;
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Media;
 using System.Windows.Forms;
@@ -13,82 +14,63 @@ namespace EldersResidence
     /// </summary>
     public partial class Form1 : Form, IForm1<Resident>
     {
-        private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
+
         /// <summary>
         /// Создаёт главное меню.
         /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        public Form1(Logic logic)
+        public Form1()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
-        }
-        /// <summary>
-        /// Открывает список всех жителей.
-        /// </summary>
-        private void buttonResidents_Click(object sender, EventArgs e)
-        {
-            ResidentsList residentsList = new ResidentsList(_logic);
-            residentsList.ShowDialog();
-        }
-        /// <summary>
-        /// Открывает форму поиска больных по болезни.
-        /// </summary>
-        private void buttonIll_Click(object sender, EventArgs e)
-        {
-            IllnessForm illnessForm = new IllnessForm(_logic);
-            illnessForm.ShowDialog();
-        }
-        /// <summary>
-        /// Открывает список нарушителей.
-        /// </summary>
-        private void buttonViolators_Click(object sender, EventArgs e)
-        {
-            ViolatorsForm violatorsForm = new ViolatorsForm(_logic);
-            violatorsForm.ShowDialog();
-        }
-        /// <summary>
-        /// Открывает список должников.
-        /// </summary>
-        private void buttonDebtors_Click(object sender, EventArgs e)
-        {
-            DebtorsForm debtorsForm = new DebtorsForm(_logic);
-            debtorsForm.ShowDialog();
-        }
-        /// <summary>
-        /// Списывает аренду за день у всех жителей.
-        /// </summary>
-        private void buttonChargeAll_Click(object sender, EventArgs e)
-        {
-            string em = _logic.ChargeDaily();
-            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "here comes the money.wav");
-            if (!em.StartsWith("Ошибка"))
-            {
-                soundPlayer.PlaySync();
-                soundPlayer.SoundLocation = Path.Combine(relativeDirectory, "money2.wav");
-                soundPlayer.Play();
-            }
-            MessageBox.Show(em);
-        }
-        /// <summary>
-        /// Закрывает приложение.
-        /// </summary>
-        private void buttonExit_Click(object sender, EventArgs e)
-        {
-            this.Close();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
-        {
+        #region События (View -> Presenter)
+        public event EventHandler ResidentsClicked;
+        public event EventHandler IllClicked;
+        public event EventHandler ViolatorsClicked;
+        public event EventHandler DebtorsClicked;
+        public event EventHandler ChargeAllClicked;
+        public event EventHandler ExitClicked;
+        public event EventHandler FormLoad;
 
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+        #endregion
+
+        #region Методы интерфейса (Presenter -> View)
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data) { }
+        public void CloseForm() => this.Close();
+        public void ShowMessage(string message) => MessageBox.Show(message);
+
+        public void PlaySync(string soundName)
+        {
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.PlaySync();
         }
 
-        private void labelTitle_Click(object sender, EventArgs e)
+        public void Play(string soundName)
         {
-
+            soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
+            soundPlayer.Play();
         }
+
+        public void OpenIllnessForm() { }
+        public void OpenDebtorsForm() { }
+        public void OpenViolatorsForm() { }
+        public void OpenResidentListForm() { }
+        #endregion
+
+        #region Обработчики кнопок
+        private void buttonResidents_Click(object sender, EventArgs e) => ResidentsClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonIll_Click(object sender, EventArgs e) => IllClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonViolators_Click(object sender, EventArgs e) => ViolatorsClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonDebtors_Click(object sender, EventArgs e) => DebtorsClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonChargeAll_Click(object sender, EventArgs e) => ChargeAllClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonExit_Click(object sender, EventArgs e) => ExitClicked?.Invoke(this, EventArgs.Empty);
+        private void Form1_Load(object sender, EventArgs e) => FormLoad?.Invoke(this, EventArgs.Empty);
+        private void labelTitle_Click(object sender, EventArgs e) { }
+        #endregion
     }
 }

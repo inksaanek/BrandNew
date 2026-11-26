@@ -115,3 +115,9 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.xml
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.xml

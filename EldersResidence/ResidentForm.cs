@@ -2,37 +2,49 @@
 using Model;
 using Shared;
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace EldersResidence
 {
-    /// <summary>
-    /// Карточка жителя. Показывает данные и позволяет редактировать и удалять.
-    /// </summary>
     public partial class ResidentForm : Form, IResidentForm<Resident>
     {
-        private readonly Logic _logic;
-        private readonly Resident _resident;
-        /// <summary>
-        /// Создаёт карточку жителя.
-        /// </summary>
-        /// <param name="logic">Общий экземпляр бизнес-логики.</param>
-        /// <param name="resident">Житель из списка.</param>
-        public ResidentForm(Logic logic, Resident resident)
+        private Resident _resident;
+
+        public ResidentForm(Resident resident)
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _logic = logic;
             _resident = resident;
-            this.Text = "Житель: " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName;
-            FillFields();
+
+            if (_resident != null && _resident.ResidentParams != null)
+            {
+                this.Text = "Житель: " + _resident.ResidentParams.LastName + " " + _resident.ResidentParams.FirstName;
+                FillLabels(_resident.ResidentParams);
+            }
         }
-        /// <summary>
-        /// Заполняет лейблы данными жителя.
-        /// </summary>
-        private void FillFields()
+
+        public event EventHandler FormLoad;
+        public event EventHandler EditClicked;
+        public event EventHandler BackClicked;
+        public event EventHandler DeleteClicked;
+        public event Action<IEnumerable<Resident>> AddDataEvent;
+        public event Action<int> DeleteDataEvent;
+
+        public Resident Resident => _resident;
+
+        public void RedrawForm(IEnumerable<ResidentEventArgs> data)
         {
-            ResidentParams rp = _resident.ResidentParams;
+            var dto = data.FirstOrDefault();
+            if (dto != null && _resident != null)
+            {
+                FillLabels(_resident.ResidentParams);
+            }
+        }
+
+        private void FillLabels(ResidentParams rp)
+        {
             labelFirstNameValue.Text = rp.FirstName;
             labelLastNameValue.Text = rp.LastName;
             labelPatronymicValue.Text = rp.Patronymic;
@@ -40,41 +52,23 @@ namespace EldersResidence
             labelRoomValue.Text = rp.RoomNumber.ToString();
             labelBalanceValue.Text = rp.Balance.ToString();
             labelHealthValue.Text = rp.Health.ToString();
-            labelWarningsValue.Text = rp.Warnings.Count.ToString() + " / " + ResidentParams.MAX_AMOUNT_OF_WARNINGS;
+            labelWarningsValue.Text = rp.Warnings.Count + " / " + ResidentParams.MAX_AMOUNT_OF_WARNINGS;
             labelIllnessesValue.Text = rp.HealthPrescriptions.Count.ToString();
         }
-        /// <summary>
-        /// Открывает форму редактирования и после закрытия обновляет данные.
-        /// </summary>
-        private void buttonEdit_Click(object sender, EventArgs e)
-        {
-            ResidentRedactionForm redactionForm = new ResidentRedactionForm(_logic, _resident);
-            redactionForm.ShowDialog();
-            FillFields();
-        }
-        /// <summary>
-        /// Удаляет жителя.
-        /// </summary>
-        private void buttonDelete_Click(object sender, EventArgs e)
-        {
-            DialogResult result = MessageBox.Show(
-                "Удалить этого жителя?",
-                "Подтверждение",
-                MessageBoxButtons.YesNo);
 
-            if (result == DialogResult.Yes)
-            {
-                string em = _logic.DeleteResident(_resident);
-                MessageBox.Show(em);
-                this.Close();
-            }
-        }
-        /// <summary>
-        /// Закрывает карточку.
-        /// </summary>
-        private void buttonBack_Click(object sender, EventArgs e)
+        public void CloseForm() => this.Close();
+        public void ShowMessage(string message) => MessageBox.Show(message);
+        public bool Confirm(string message, string title) => MessageBox.Show(message, title, MessageBoxButtons.YesNo) == DialogResult.Yes;
+
+        public void OpenResidentForm() { }
+
+        private void buttonEdit_Click(object sender, EventArgs e) => EditClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonDelete_Click(object sender, EventArgs e) => DeleteClicked?.Invoke(this, EventArgs.Empty);
+        private void buttonBack_Click(object sender, EventArgs e) => BackClicked?.Invoke(this, EventArgs.Empty);
+
+        private void ResidentForm_Load(object sender, EventArgs e)
         {
-            this.Close();
+            FormLoad?.Invoke(this, EventArgs.Empty);
         }
     }
 }

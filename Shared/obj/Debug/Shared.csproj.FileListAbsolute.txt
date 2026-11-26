@@ -1,0 +1,12 @@
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Shared.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Shared.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Model.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Model.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Model.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\obj\Debug\Shared.csproj.AssemblyReference.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\obj\Debug\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\obj\Debug\Shared.csproj.Up2Date
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\obj\Debug\Shared.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Shared\obj\Debug\Shared.pdb
