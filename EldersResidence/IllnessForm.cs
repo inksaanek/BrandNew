@@ -3,13 +3,14 @@ using Model;
 using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
+using Shared;
 
 namespace EldersResidence
 {
     /// <summary>
     /// Форма поиска больных жителей по названию болезни.
     /// </summary>
-    public partial class IllnessForm : Form
+    public partial class IllnessForm : Form , IIllnessForm<Resident>
     {
         private readonly Logic _logic;
         /// <summary>

@@ -1,5 +1,6 @@
 ﻿using BusinessLogical;
 using Model;
+using Shared;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -11,7 +12,7 @@ namespace EldersResidence
     /// Форма создания и редактирования жителя.
     /// Если resident == null — режим создания, иначе — редактирование.
     /// </summary>
-    public partial class ResidentRedactionForm : Form
+    public partial class ResidentRedactionForm : Form, IResidentRedactionForm<Resident>
     {
         private readonly Logic _logic;
         private readonly Resident _resident;

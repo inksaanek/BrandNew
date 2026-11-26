@@ -2,6 +2,7 @@
 using Ninject;
 using System;
 using System.Windows.Forms;
+using Presenter;
 
 namespace EldersResidence
 {
@@ -10,11 +11,9 @@ namespace EldersResidence
 
         static Logic _logic;
 
-
         /// <summary>
         /// Главная точка входа для приложения
         /// </summary>
-        /// 
         [STAThread]
         static void Main()
         {
@@ -23,7 +22,11 @@ namespace EldersResidence
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            //Application.Run(new Form1(_logic));
+
+            Form1 view = new Form1(_logic);
+
+            Form1Presenter presenter = new Form1Presenter(view, _logic, _logic);
+            Starter.StartForm(view);
         }
     }
 }

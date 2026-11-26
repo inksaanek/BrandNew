@@ -1,4 +1,6 @@
 ﻿using BusinessLogical;
+using Model;
+using Shared;
 using System;
 using System.IO;
 using System.Media;
@@ -9,7 +11,7 @@ namespace EldersResidence
     /// <summary>
     /// Главное меню приложения "Дом престарелых".
     /// </summary>
-    public partial class Form1 : Form
+    public partial class Form1 : Form, IForm1<Resident>
     {
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");

@@ -127,6 +127,10 @@
       <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
       <Name>Model</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Shared\Shared.csproj">
+      <Project>{91763a50-e49c-4597-86c5-50011956827d}</Project>
+      <Name>Shared</Name>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config" />

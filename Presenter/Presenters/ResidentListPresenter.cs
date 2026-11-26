@@ -1,13 +1,9 @@
 ﻿using BusinessLogical;
-using EldersResidence;
 using Model;
-using Presenter.IViews;
+using Shared;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
 
 namespace Presenter
 {
@@ -40,18 +36,18 @@ namespace Presenter
         }
         private void OnAddClicked(object sender, EventArgs e)
         {
-            _view.OpenResidentRedactioForm();
+            _view.OpenResidentRedactionForm();
         }
         private void OnDeleteClicked(object sender, EventArgs e) 
         {
             int index = _view.SelectedResidentIndex;
-            if (index == -1) //В форме сделай чтоб если ниче не выбрано то возвращало -1 в геттер
+            if (index == -1) //В форме сделай чтоб если ничё не выбрано то возвращало -1 в геттер
             {
                 _view.ShowMessage("Выберите жителя в таблице");
                 return;
             }
             
-            List<Resident> residents = _model.GetAll().ToList();
+            List<Resident> residents = _model.AllItems.ToList();
             if (index >= residents.Count) { return; }
             Resident resident = residents[index];
             string message = "Удалить жителя " + resident.ResidentParams.LastName + " " + resident.ResidentParams.FirstName + "?";

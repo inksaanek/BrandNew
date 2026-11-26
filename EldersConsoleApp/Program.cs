@@ -3,6 +3,7 @@ using Model;
 using Ninject;
 using System;
 using System.Collections.Generic;
+using Shared;
 
 namespace EldersConsoleApp
 {

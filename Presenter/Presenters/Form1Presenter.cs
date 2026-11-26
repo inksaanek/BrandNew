@@ -1,15 +1,10 @@
 ﻿using BusinessLogical;
-using EldersResidence;
 using Model;
-using Presenter.IViews;
+using Shared;
 using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
-using System.Media;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
+
 namespace Presenter
 {
     public class Form1Presenter

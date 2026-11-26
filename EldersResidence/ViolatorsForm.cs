@@ -1,5 +1,6 @@
 ﻿using BusinessLogical;
 using Model;
+using Shared;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -11,7 +12,7 @@ namespace EldersResidence
     /// <summary>
     /// Форма со списком нарушителей. Позволяет фильтровать по типу или по числу нарушений.
     /// </summary>
-    public partial class ViolatorsForm : Form
+    public partial class ViolatorsForm : Form, IViolatorsForm<Resident>
     {
         private readonly Logic _logic;
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");

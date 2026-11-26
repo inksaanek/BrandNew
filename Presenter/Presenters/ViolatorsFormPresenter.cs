@@ -3,16 +3,13 @@ using Model;
 using Shared;
 using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
-using System.Media;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using Presenter.IViews;
 
 namespace Presenter
 {
+    /// <summary>
+    /// Презентер формы нарушителей
+    /// </summary>
     public class ViolatorsFormPresenter
     {
         private readonly IViolatorsForm<Resident> _view;
@@ -21,6 +18,13 @@ namespace Presenter
 
 
         private string _currentMode = "";
+
+        /// <summary>
+        /// Конструктор презентера формы нарушителей
+        /// </summary>
+        /// <param name="view">Вьюха</param>
+        /// <param name="logic"></param>
+        /// <param name="model"></param>
         public ViolatorsFormPresenter(IViolatorsForm<Resident> view, ILogic logic, IModel<Resident> model)
         {
             _view = view;

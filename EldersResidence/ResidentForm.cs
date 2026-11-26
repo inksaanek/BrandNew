@@ -1,5 +1,6 @@
 ﻿using BusinessLogical;
 using Model;
+using Shared;
 using System;
 using System.Windows.Forms;
 
@@ -8,7 +9,7 @@ namespace EldersResidence
     /// <summary>
     /// Карточка жителя. Показывает данные и позволяет редактировать и удалять.
     /// </summary>
-    public partial class ResidentForm : Form
+    public partial class ResidentForm : Form, IResidentForm<Resident>
     {
         private readonly Logic _logic;
         private readonly Resident _resident;

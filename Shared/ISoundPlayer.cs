@@ -4,12 +4,22 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Presenter
+namespace Shared
 {
+    /// <summary>
+    /// Интерфейс для проигрывания аудиофаайлов
+    /// </summary>
     public interface ISoundPlayer
     {
-        void Play(string soundPath);
-        void PlaySync(string soundPath);
-        void Stop();
+        /// <summary>
+        /// Сыграть аудиофайл (асинхронно)
+        /// </summary>
+        /// <param name="soundName">Название аудиофайла</param>
+        void Play(string soundName);
+        /// <summary>
+        /// Сыграть аудиофайл
+        /// </summary>
+        /// <param name="soundName">Название аудиофайла</param>
+        void PlaySync(string soundName);
     }
 }

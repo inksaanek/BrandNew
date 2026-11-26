@@ -133,6 +133,7 @@
     <Compile Include="ResidentsList.Designer.cs">
       <DependentUpon>ResidentsList.cs</DependentUpon>
     </Compile>
+    <Compile Include="Starter.cs" />
     <Compile Include="ViolatorsForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -191,6 +192,10 @@
     <ProjectReference Include="..\Model\Model.csproj">
       <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
       <Name>Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Presenter\Presenter.csproj">
+      <Project>{74df6dc0-d671-45ac-b018-16b040ca029e}</Project>
+      <Name>Presenter</Name>
     </ProjectReference>
     <ProjectReference Include="..\Shared\Shared.csproj">
       <Project>{91763a50-e49c-4597-86c5-50011956827d}</Project>

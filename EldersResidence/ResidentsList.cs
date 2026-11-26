@@ -1,6 +1,7 @@
 ﻿using BusinessLogical;
 using Model;
 using System;
+using Shared;
 using System.Windows.Forms;
 
 namespace EldersResidence
@@ -8,7 +9,7 @@ namespace EldersResidence
     /// <summary>
     /// Форма со списком всех жителей дома престарелых.
     /// </summary>
-    public partial class ResidentsList : Form
+    public partial class ResidentsList : Form, IResidentListForm<Resident>
     {
         private readonly Logic _logic;
         /// <summary>
