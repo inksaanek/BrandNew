@@ -23,7 +23,7 @@ namespace BusinessLogical
         /// <summary>
         /// U-операция. Обновить один параметр жителя
         /// </summary>
-        string UpdateResidentParatemer(string parameterName, int index, object value);
+        string UpdateResidentParameter(string parameterName, int index, object value);
 
         /// <summary>
         /// D-операция. Удалить жителя

@@ -12,17 +12,25 @@ using System.Windows.Forms;
 
 namespace Presenter
 {
+    /// <summary>
+    /// Презентер формы просмотра сущности
+    /// </summary>
     public class ResidentFormPresenter
     {
         private readonly IResidentForm<Resident> _view;
         private readonly ILogic _logic;
         private readonly IModel<Resident> _model;
+        private readonly ResidentRedactionForm _redactionForm;
 
-        public ResidentFormPresenter(IResidentForm<Resident> view, ILogic logic, IModel<Resident> model)
+        public ResidentFormPresenter(
+            IResidentForm<Resident> view, ILogic logic,
+            ResidentRedactionForm redactionForm)
         {
             _view = view;
             _logic = logic;
-            _model = model;
+            _model = logic as IModel<Resident>;
+            _redactionForm = redactionForm;
+
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.DeleteClicked += OnDeleteClicked;
@@ -37,15 +45,11 @@ namespace Presenter
             }
         }
 
-        private void OnBackClicked(object sender, EventArgs e)
-        {
-            _view.CloseForm();
-        }
+        private void OnBackClicked(object sender, EventArgs e) => _view.CloseForm();
 
         private void OnDeleteClicked(object sender, EventArgs e)
         {
-            bool confirm = _view.Confirm("Удалить этого жителя?", "Подтверждение");
-            if (confirm)
+            if (_view.Confirm("Удалить этого жителя?", "Подтверждение"))
             {
                 string em = _logic.DeleteResident(_view.Resident);
                 _view.ShowMessage(em);
@@ -55,9 +59,8 @@ namespace Presenter
 
         private void OnEditClicked(object sender, EventArgs e)
         {
-            ResidentRedactionForm form = new ResidentRedactionForm(_view.Resident);
-            new ResidentRedactionFormPresenter(form, _logic, _model);
-            form.ShowDialog();
+            _redactionForm.SetResident(_view.Resident);
+            _redactionForm.ShowDialog();
             OnFormLoad(this, EventArgs.Empty);
         }
     }

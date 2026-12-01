@@ -12,11 +12,10 @@ namespace EldersResidence
     {
         private Resident _resident;
 
-        public ResidentForm(Resident resident)
+        public ResidentForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _resident = resident;
 
             if (_resident != null && _resident.ResidentParams != null)
             {
@@ -56,10 +55,29 @@ namespace EldersResidence
             labelIllnessesValue.Text = rp.HealthPrescriptions.Count.ToString();
         }
 
-        public void CloseForm() => this.Close();
+        public void CloseForm() => this.Hide();
         public void ShowMessage(string message) => MessageBox.Show(message);
         public bool Confirm(string message, string title) => MessageBox.Show(message, title, MessageBoxButtons.YesNo) == DialogResult.Yes;
 
+        public void SetResident(Resident resident)
+        {
+            _resident = resident;
+
+            // Здесь заполняем лейблы (если форма открывается через ShowDialog)
+            if (resident != null)
+            {
+                ResidentParams rp = resident.ResidentParams;
+                labelFirstNameValue.Text = rp.FirstName;
+                labelLastNameValue.Text = rp.LastName;
+                labelPatronymicValue.Text = rp.Patronymic;
+                labelAgeValue.Text = rp.Age.ToString();
+                labelRoomValue.Text = rp.RoomNumber.ToString();
+                labelBalanceValue.Text = rp.Balance.ToString();
+                labelHealthValue.Text = rp.Health.ToString();
+                labelWarningsValue.Text = $"{rp.Warnings.Count} / {ResidentParams.MAX_AMOUNT_OF_WARNINGS}";
+                labelIllnessesValue.Text = rp.HealthPrescriptions.Count.ToString();
+            }
+        }
         public void OpenResidentForm() { }
 
         private void buttonEdit_Click(object sender, EventArgs e) => EditClicked?.Invoke(this, EventArgs.Empty);

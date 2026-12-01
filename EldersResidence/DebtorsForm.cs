@@ -50,7 +50,7 @@ namespace EldersResidence
             }
         }
 
-        public void CloseForm() => this.Close();
+        public void CloseForm() => this.Hide();
         public void ShowMessage(string message) => MessageBox.Show(message);
 
         public void PlaySync(string soundName)

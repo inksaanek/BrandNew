@@ -1,6 +1,6 @@
 ﻿namespace EldersResidence
 {
-    partial class Form1
+    partial class MainForm
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -23,7 +23,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.labelTitle = new System.Windows.Forms.Label();
             this.buttonResidents = new System.Windows.Forms.Button();
             this.buttonIll = new System.Windows.Forms.Button();

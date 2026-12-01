@@ -13,31 +13,10 @@ namespace EldersResidence
     {
         private Resident _resident;
 
-        public ResidentRedactionForm(Resident resident)
+        public ResidentRedactionForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
-            _resident = resident;
-
-            if (resident == null)
-            {
-                this.Text = "Добавление жителя";
-                WarningsPanel.Visible = false;
-                IllnessesPanel.Visible = false;
-                labelHealth.Visible = false;
-                textBoxHealth.Visible = false;
-                buttonSave.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 30);
-                buttonSave.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonSave.Size.Height);
-                buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 75);
-                buttonCancel.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonCancel.Size.Height);
-                this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
-                this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
-            }
-            else
-            {
-                this.Text = "Редактирование жителя";
-                FillFieldsFromResident(); 
-            }
 
             FillWarningsCombo();
             FillIllnessesCombo();
@@ -86,7 +65,28 @@ namespace EldersResidence
                 textBoxHealth.Text = dto.Health.ToString();
             }
         }
-        public void CloseForm() => this.Close();
+        public void CloseForm() => this.Hide();
+
+        public void SetResident(Resident resident)
+        {
+            _resident = resident;
+
+            if (resident == null)
+            {
+                this.Text = "Добавление жителя";
+                textBoxFirstName.Text = "";
+                textBoxLastName.Text = "";
+                textBoxPatronymic.Text = "";
+                numericAge.Value = 0;
+                numericRoom.Value = 1;
+                numericBalance.Value = 0;
+            }
+            else
+            {
+                this.Text = "Редактирование жителя";
+                FillFieldsFromResident();
+            }
+        }
         public void ShowMessage(string message) => MessageBox.Show(message);
 
         public void DisplayWarnings(IEnumerable<string> warnings)

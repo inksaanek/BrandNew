@@ -65,7 +65,7 @@ namespace EldersResidence
         /// </summary>
         public void CloseForm()
         {
-            this.Close();
+            this.Hide();
         }
 
         /// <summary>

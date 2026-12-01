@@ -12,7 +12,7 @@ namespace EldersResidence
     /// <summary>
     /// Главное меню приложения "Дом престарелых".
     /// </summary>
-    public partial class Form1 : Form, IForm1<Resident>
+    public partial class MainForm : Form, IMainForm<Resident>
     {
         string relativeDirectory = Path.Combine(Application.StartupPath, "Sounds");
         SoundPlayer soundPlayer = new SoundPlayer();
@@ -20,7 +20,7 @@ namespace EldersResidence
         /// <summary>
         /// Создаёт главное меню.
         /// </summary>
-        public Form1()
+        public MainForm()
         {
             InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
@@ -41,7 +41,7 @@ namespace EldersResidence
 
         #region Методы интерфейса (Presenter -> View)
         public void RedrawForm(IEnumerable<ResidentEventArgs> data) { }
-        public void CloseForm() => this.Close();
+        public void CloseForm() => this.Hide();
         public void ShowMessage(string message) => MessageBox.Show(message);
 
         public void PlaySync(string soundName)

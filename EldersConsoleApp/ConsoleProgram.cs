@@ -1,30 +1,43 @@
 ﻿using BusinessLogical;
 using Model;
-using Ninject;
 using System;
 using System.Collections.Generic;
-using Shared;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
 namespace EldersConsoleApp
 {
-    internal class Program
+    /// <summary>
+    /// Консольный интерфейс приложения
+    /// </summary>
+    public class ConsoleProgram
     {
-        private static Logic _logicInstance;
-
-        public static ILogic GetLogic() => _logicInstance;
+        private readonly ILogic _logic;
 
         /// <summary>
-        /// Главная точка входа для консольного приложения.
+        /// Создаёт консольный интерфейс.
         /// </summary>
-        static void Main(string[] args)
+        /// <param name="logic">Фасад бизнес-логики</param>
+        public ConsoleProgram(ILogic logic)
         {
-            IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
-            _logicInstance = ninjectKernel.Get<Logic>();
-
-            MainMenu();
+            _logic = logic;
         }
 
-        static void MainMenu()
+        /// <summary>
+        /// Запуск консольного интерфейса.
+        /// </summary>
+        /// <param name="logic">Фасад бизнес-логики</param>
+        public static void Run(ILogic logic)
+        {
+            ConsoleProgram program = new ConsoleProgram(logic);
+            program.MainMenu();
+        }
+
+        /// <summary>
+        /// Главное меню консольного приложения.
+        /// </summary>
+        private void MainMenu()
         {
             List<string> items = new List<string>
             {
@@ -42,7 +55,10 @@ namespace EldersConsoleApp
             }
         }
 
-        static void ResidentsMenu()
+        /// <summary>
+        /// Меню работы с жильцами.
+        /// </summary>
+        private void ResidentsMenu()
         {
             List<string> items = new List<string> { "Показать всех", "Добавить жителя", "Назад" };
             while (true)
@@ -54,30 +70,33 @@ namespace EldersConsoleApp
             }
         }
 
-        static void ShowResidentsAndOpen()
+        /// <summary>
+        /// Показывает список жителей и открывает карточку выбранного.
+        /// </summary>
+        private void ShowResidentsAndOpen()
         {
-            if (GetLogic().Residents.Count == 0)
+            if (_logic.Residents.Count == 0)
             {
                 ShowMessage("Список жителей пуст.");
                 return;
             }
             List<string> lines = new List<string>();
-            for (int i = 0; i < GetLogic().Residents.Count; i++)
+            for (int i = 0; i < _logic.Residents.Count; i++)
             {
-                Resident resident = GetLogic().Residents[i];
+                Resident resident = _logic.Residents[i];
                 ResidentParams rp = resident.ResidentParams;
-                lines.Add(rp.LastName + " " + rp.FirstName + " " + rp.Patronymic
-                          + " | возраст: " + rp.Age
-                          + " | комната: " + rp.RoomNumber
-                          + " | баланс: " + rp.Balance
-                          + " | здоровье: " + rp.Health);
+                lines.Add(rp.LastName + " " + rp.FirstName + " " + rp.Patronymic + " | возраст: " + rp.Age + " | комната: " + rp.RoomNumber + " | баланс: " + rp.Balance + " | здоровье: " + rp.Health);
             }
             int choice = ShowMenu("Жильцы", lines);
             if (choice < 0) { return; }
-            ResidentCard(GetLogic().Residents[choice]);
+            ResidentCard(_logic.Residents[choice]);
         }
 
-        static void ResidentCard(Resident resident)
+        /// <summary>
+        /// Карточка жителя с действиями.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void ResidentCard(Resident resident)
         {
             while (true)
             {
@@ -97,8 +116,7 @@ namespace EldersConsoleApp
                 Console.WriteLine();
                 List<string> items = new List<string>
                 {
-                    "Редактировать", "Добавить предупреждение", "Удалить предупреждение",
-                    "Добавить болезнь", "Удалить болезнь", "Удалить жителя", "Назад"
+                    "Редактировать", "Добавить предупреждение", "Удалить предупреждение", "Добавить болезнь", "Удалить болезнь", "Удалить жителя", "Назад"
                 };
                 int choice = ShowMenu("Действия", items);
                 if (choice == 0) { EditResident(resident); }
@@ -110,7 +128,7 @@ namespace EldersConsoleApp
                 {
                     if (Confirm("Удалить этого жителя?"))
                     {
-                        string msg = GetLogic().DeleteResident(resident);
+                        string msg = _logic.DeleteResident(resident);
                         ShowMessage(msg);
                         return;
                     }
@@ -118,7 +136,11 @@ namespace EldersConsoleApp
                 else if (choice == 6) { return; }
             }
         }
-        static void AddResident()
+
+        /// <summary>
+        /// Добавление нового жителя.
+        /// </summary>
+        private void AddResident()
         {
             Console.Clear();
             Console.WriteLine("Добавление жителя:");
@@ -134,10 +156,15 @@ namespace EldersConsoleApp
             List<Warning> warnings = new List<Warning>();
             ResidentParams rp = new ResidentParams(firstName, lastName, patronymic, age, room, balance, 100, warnings);
 
-            string msg = GetLogic().CreateResident(rp);
+            string msg = _logic.CreateResident(rp);
             ShowMessage(msg);
         }
-        static void EditResident(Resident resident)
+
+        /// <summary>
+        /// Редактирование жителя.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void EditResident(Resident resident)
         {
             int index = IndexOfResident(resident);
             if (index < 0) { ShowMessage("Житель не найден в списке."); return; }
@@ -153,21 +180,21 @@ namespace EldersConsoleApp
             if (!string.IsNullOrWhiteSpace(s))
             {
                 if (s.Length > 100) { ShowMessage("Имя не должно превышать 100 символов."); return; }
-                GetLogic().UpdateResidentParatemer("firstname", index, s.Trim());
+                _logic.UpdateResidentParameter("firstname", index, s.Trim());
             }
             Console.Write("Фамилия [" + rp.LastName + "]: ");
             s = Console.ReadLine();
             if (!string.IsNullOrWhiteSpace(s))
             {
                 if (s.Length > 100) { ShowMessage("Фамилия не должна превышать 100 символов."); return; }
-                GetLogic().UpdateResidentParatemer("lastname", index, s.Trim());
+                _logic.UpdateResidentParameter("lastname", index, s.Trim());
             }
             Console.Write("Отчество [" + rp.Patronymic + "]: ");
             s = Console.ReadLine();
             if (!string.IsNullOrWhiteSpace(s))
             {
                 if (s.Length > 100) { ShowMessage("Отчество не должно превышать 100 символов."); return; }
-                GetLogic().UpdateResidentParatemer("patronymic", index, s.Trim());
+                _logic.UpdateResidentParameter("patronymic", index, s.Trim());
             }
             Console.Write("Возраст [" + rp.Age + "]: ");
             s = Console.ReadLine();
@@ -179,7 +206,7 @@ namespace EldersConsoleApp
                     ShowMessage("Возраст должен быть числом от 0 до 120.");
                     return;
                 }
-                GetLogic().UpdateResidentParatemer("age", index, age);
+                _logic.UpdateResidentParameter("age", index, age);
             }
             Console.Write("Комната [" + rp.RoomNumber + "]: ");
             s = Console.ReadLine();
@@ -191,7 +218,7 @@ namespace EldersConsoleApp
                     ShowMessage("Комната должна быть числом от 1 до 9999.");
                     return;
                 }
-                GetLogic().UpdateResidentParatemer("roomnumber", index, room);
+                _logic.UpdateResidentParameter("roomnumber", index, room);
             }
             Console.Write("Баланс [" + rp.Balance + "]: ");
             s = Console.ReadLine();
@@ -203,12 +230,16 @@ namespace EldersConsoleApp
                     ShowMessage("Баланс должен быть целым числом.");
                     return;
                 }
-                GetLogic().UpdateResidentParatemer("balance", index, balance);
+                _logic.UpdateResidentParameter("balance", index, balance);
             }
             ShowMessage("Изменения сохранены.");
         }
 
-        static void AddWarning(Resident resident)
+        /// <summary>
+        /// Добавление предупреждения жителю.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void AddWarning(Resident resident)
         {
             if (resident.ResidentParams.Warnings.Count >= ResidentParams.MAX_AMOUNT_OF_WARNINGS)
             {
@@ -227,11 +258,15 @@ namespace EldersConsoleApp
             string value = typeValues[choice].ToString() + "*" + message;
             int index = IndexOfResident(resident);
             if (index < 0) { ShowMessage("Житель не найден в списке."); return; }
-            string msg = GetLogic().UpdateResidentParatemer("warnings", index, value);
+            string msg = _logic.UpdateResidentParameter("warnings", index, value);
             ShowMessage(msg);
         }
 
-        static void DeleteWarning(Resident resident)
+        /// <summary>
+        /// Удаление предупреждения у жителя.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void DeleteWarning(Resident resident)
         {
             if (resident.ResidentParams.Warnings.Count == 0)
             {
@@ -250,11 +285,15 @@ namespace EldersConsoleApp
             string value = selected.warningType.ToString() + "*" + selected.Message + "-1";
             int index = IndexOfResident(resident);
             if (index < 0) { ShowMessage("Житель не найден в списке."); return; }
-            string msg = GetLogic().UpdateResidentParatemer("warnings", index, value);
+            string msg = _logic.UpdateResidentParameter("warnings", index, value);
             ShowMessage(msg);
         }
 
-        static void AddIllness(Resident resident)
+        /// <summary>
+        /// Добавление болезни жителю.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void AddIllness(Resident resident)
         {
             List<string> illnesses = new List<string>
             {
@@ -271,11 +310,15 @@ namespace EldersConsoleApp
             string value = illnesses[choice] + "*" + treatment;
             int index = IndexOfResident(resident);
             if (index < 0) { ShowMessage("Житель не найден в списке."); return; }
-            string msg = GetLogic().UpdateResidentParatemer("healthprescriptions", index, value);
+            string msg = _logic.UpdateResidentParameter("healthprescriptions", index, value);
             ShowMessage(msg);
         }
 
-        static void DeleteIllness(Resident resident)
+        /// <summary>
+        /// Удаление болезни у жителя.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        private void DeleteIllness(Resident resident)
         {
             if (resident.ResidentParams.HealthPrescriptions.Count == 0)
             {
@@ -294,11 +337,14 @@ namespace EldersConsoleApp
             string value = illness + "*-1";
             int index = IndexOfResident(resident);
             if (index < 0) { ShowMessage("Житель не найден в списке."); return; }
-            string msg = GetLogic().UpdateResidentParatemer("healthprescriptions", index, value);
+            string msg = _logic.UpdateResidentParameter("healthprescriptions", index, value);
             ShowMessage(msg);
         }
 
-        static void IllnessSearch()
+        /// <summary>
+        /// Поиск больных по названию болезни.
+        /// </summary>
+        private void IllnessSearch()
         {
             List<string> illnesses = new List<string>
             {
@@ -306,7 +352,7 @@ namespace EldersConsoleApp
             };
             int choice = ShowMenu("Болезнь", illnesses);
             if (choice < 0) { return; }
-            List<Resident> sick = GetLogic().GetIllResidents(illnesses[choice]);
+            List<Resident> sick = _logic.GetIllResidents(illnesses[choice]);
             if (sick.Count == 0)
             {
                 ShowMessage("Больных с такой болезнью не найдено.");
@@ -323,7 +369,10 @@ namespace EldersConsoleApp
             ResidentCard(sick[selected]);
         }
 
-        static void ViolatorsSearch()
+        /// <summary>
+        /// Поиск нарушителей по типу предупреждений или по количеству.
+        /// </summary>
+        private void ViolatorsSearch()
         {
             List<string> modes = new List<string>
             {
@@ -332,9 +381,9 @@ namespace EldersConsoleApp
             int mode = ShowMenu("Режим поиска", modes);
             if (mode < 0) { return; }
             List<Resident> violators;
-            if (mode == 0) { violators = GetLogic().GetRuleViolators(Warning.WarningType.DisciplinaryOffense); }
-            else if (mode == 1) { violators = GetLogic().GetRuleViolators(Warning.WarningType.AntiSanitation); }
-            else { violators = GetLogic().GetRuleViolators(); }
+            if (mode == 0) { violators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense); }
+            else if (mode == 1) { violators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation); }
+            else { violators = _logic.GetRuleViolators(); }
             if (violators.Count == 0)
             {
                 ShowMessage("Нарушителей не найдено.");
@@ -353,9 +402,12 @@ namespace EldersConsoleApp
             ResidentCard(violators[selected]);
         }
 
-        static void DebtorsList()
+        /// <summary>
+        /// Список должников.
+        /// </summary>
+        private void DebtorsList()
         {
-            List<Resident> debtors = GetLogic().GetDebtors();
+            List<Resident> debtors = _logic.GetDebtors();
             if (debtors.Count == 0)
             {
                 ShowMessage("Должников нет.");
@@ -374,19 +426,26 @@ namespace EldersConsoleApp
             ResidentCard(debtors[selected]);
         }
 
-        static void ChargeAll()
+        /// <summary>
+        /// Списание аренды за день для всех жителей.
+        /// </summary>
+        private void ChargeAll()
         {
-            if (GetLogic().Residents.Count == 0)
+            if (_logic.Residents.Count == 0)
             {
                 ShowMessage("Ошибка: жители отсутствуют.");
                 return;
             }
-            if (!Confirm("Списать " + GetLogic().MAX_COST_PER_DAY + " у всех жителей?")) { return; }
-            string msg = GetLogic().ChargeDaily();
+            if (!Confirm("Списать " + _logic.MAX_COST_PER_DAY + " у всех жителей?")) { return; }
+            string msg = _logic.ChargeDaily();
             ShowMessage(msg);
         }
 
-        static void RemoveResidents(List<Resident> residents)
+        /// <summary>
+        /// Массовое удаление жителей.
+        /// </summary>
+        /// <param name="residents">Список жителей</param>
+        private void RemoveResidents(List<Resident> residents)
         {
             if (residents == null || residents.Count == 0)
             {
@@ -396,12 +455,18 @@ namespace EldersConsoleApp
             if (!Confirm("Удалить " + residents.Count + " жителей?")) { return; }
             foreach (Resident resident in residents)
             {
-                GetLogic().DeleteResident(resident);
+                _logic.DeleteResident(resident);
             }
             ShowMessage("Успешно удалено: " + residents.Count);
         }
 
-        static int ShowMenu(string title, List<string> items)
+        /// <summary>
+        /// Отображает меню и возвращает индекс выбранного пункта или -1 при отмене.
+        /// </summary>
+        /// <param name="title">Заголовок меню</param>
+        /// <param name="items">Пункты меню</param>
+        /// <returns>Индекс выбранного пункта или -1</returns>
+        private int ShowMenu(string title, List<string> items)
         {
             if (items == null || items.Count == 0) { return -1; }
             int cursor = 0;
@@ -433,14 +498,23 @@ namespace EldersConsoleApp
             }
         }
 
-        static bool Confirm(string question)
+        /// <summary>
+        /// Запрашивает подтверждение действия.
+        /// </summary>
+        /// <param name="question">Вопрос</param>
+        /// <returns>true, если пользователь выбрал "Да"</returns>
+        private bool Confirm(string question)
         {
             List<string> items = new List<string> { "Да", "Нет" };
             int choice = ShowMenu(question, items);
             return choice == 0;
         }
 
-        static void ShowMessage(string message)
+        /// <summary>
+        /// Показывает сообщение и ждёт нажатия Enter.
+        /// </summary>
+        /// <param name="message">Сообщение</param>
+        private void ShowMessage(string message)
         {
             Console.Clear();
             Console.WriteLine(message);
@@ -449,7 +523,13 @@ namespace EldersConsoleApp
             Console.ReadLine();
         }
 
-        static string AskString(string prompt, int maxLength)
+        /// <summary>
+        /// Запрашивает строку с проверкой длины.
+        /// </summary>
+        /// <param name="prompt">Подсказка</param>
+        /// <param name="maxLength">Максимальная длина</param>
+        /// <returns>Введённая строка</returns>
+        private string AskString(string prompt, int maxLength)
         {
             while (true)
             {
@@ -469,7 +549,14 @@ namespace EldersConsoleApp
             }
         }
 
-        static int AskInt(string prompt, int min, int max)
+        /// <summary>
+        /// Запрашивает целое число в заданном диапазоне.
+        /// </summary>
+        /// <param name="prompt">Подсказка</param>
+        /// <param name="min">Минимум</param>
+        /// <param name="max">Максимум</param>
+        /// <returns>Введённое число</returns>
+        private int AskInt(string prompt, int min, int max)
         {
             while (true)
             {
@@ -484,9 +571,14 @@ namespace EldersConsoleApp
             }
         }
 
-        static int IndexOfResident(Resident resident)
+        /// <summary>
+        /// Возвращает индекс жителя в списке.
+        /// </summary>
+        /// <param name="resident">Житель</param>
+        /// <returns>Индекс или -1</returns>
+        private int IndexOfResident(Resident resident)
         {
-            var residents = GetLogic().Residents;
+            List<Resident> residents = _logic.Residents;
             for (int i = 0; i < residents.Count; i++)
             {
                 if (residents[i] == resident) { return i; }

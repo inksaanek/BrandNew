@@ -101,11 +101,11 @@
     <Compile Include="DebtorsForm.Designer.cs">
       <DependentUpon>DebtorsForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Form1.cs">
+    <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
     </Compile>
     <Compile Include="IllnessForm.cs">
       <SubType>Form</SubType>
@@ -133,7 +133,6 @@
     <Compile Include="ResidentsList.Designer.cs">
       <DependentUpon>ResidentsList.cs</DependentUpon>
     </Compile>
-    <Compile Include="Starter.cs" />
     <Compile Include="ViolatorsForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -143,8 +142,8 @@
     <EmbeddedResource Include="DebtorsForm.resx">
       <DependentUpon>DebtorsForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="IllnessForm.resx">
       <DependentUpon>IllnessForm.cs</DependentUpon>

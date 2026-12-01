@@ -90,3 +90,5 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\Shared.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\Ninject.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\BusinessLogical\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\Shared.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\BusinessLogical\bin\Debug\Shared.pdb

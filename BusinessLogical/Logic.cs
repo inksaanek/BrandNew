@@ -47,7 +47,7 @@ namespace BusinessLogical
         {
             return _residentService.Read(index);
         }
-        public string UpdateResidentParatemer(string parameterName, int index, object value)
+        public string UpdateResidentParameter(string parameterName, int index, object value)
         {
             DataChanged?.Invoke(Residents);
             return _residentService.Update(parameterName, index, value);

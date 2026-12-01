@@ -27,7 +27,6 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Model.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.csproj.AssemblyReference.cache
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.exe.config
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.DebtorsForm.resources
-C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.Form1.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.Properties.Resources.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentForm.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentsList.resources
@@ -121,3 +120,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Ninject.xml
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.dll
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.pdb
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.MainForm.resources

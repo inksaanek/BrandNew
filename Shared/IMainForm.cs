@@ -12,7 +12,7 @@ namespace Shared
     /// Интерфейс для главной формы (landing)
     /// </summary>
     /// <typeparam name="T">Тип сущности</typeparam>
-    public interface IForm1<T> : IShowMessage, ISoundPlayer, IView<T> where T : class
+    public interface IMainForm<T> : IShowMessage, ISoundPlayer, IView<T> where T : class
     {
         /// <summary>
         /// Нажата кнопка "Жители"

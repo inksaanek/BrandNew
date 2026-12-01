@@ -7,18 +7,21 @@ using System.Linq;
 
 namespace Presenter
 {
+    /// <summary>
+    /// Презентер формы редактирования сущности
+    /// </summary>
     public class ResidentRedactionFormPresenter
     {
         private readonly IResidentRedactionForm<Resident> _view;
         private readonly ILogic _logic;
         private readonly IModel<Resident> _model;
 
-        public ResidentRedactionFormPresenter(IResidentRedactionForm<Resident> view, ILogic logic, IModel<Resident> model)
+        public ResidentRedactionFormPresenter(IResidentRedactionForm<Resident> view, ILogic logic)
         {
             _view = view;
             _logic = logic;
-            _model = model;
-            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
+            _model = logic as IModel<Resident>;
+
             _view.FormLoad += OnFormLoad;
             _view.SaveClicked += OnSaveClicked;
             _view.CancelClicked += OnCancelClicked;
@@ -32,7 +35,7 @@ namespace Presenter
 
         private void UpdateViewData()
         {
-            if (_view.Resident == null) { return; }
+            if (_view.Resident == null) return;
             ResidentParams rp = _view.Resident.ResidentParams;
 
             ResidentEventArgs dto = new ResidentEventArgs
@@ -51,11 +54,11 @@ namespace Presenter
 
         private void RefreshLists()
         {
-            var warnings = _view.Resident?.ResidentParams?.Warnings;
+            List<Warning> warnings = _view.Resident?.ResidentParams?.Warnings;
             if (warnings != null)
             {
                 List<string> displayWarnings = new List<string>();
-                foreach (var w in warnings)
+                foreach (Warning w in warnings)
                 {
                     string typeText = w.warningType == Warning.WarningType.DisciplinaryOffense ? "Дисциплинарный проступок" : "Антисанитария";
                     displayWarnings.Add(typeText + ": " + w.Message);
@@ -63,10 +66,10 @@ namespace Presenter
                 _view.DisplayWarnings(displayWarnings);
             }
 
-            var illnesses = _view.Resident?.ResidentParams?.HealthPrescriptions;
+            Dictionary<string, string> illnesses = _view.Resident?.ResidentParams?.HealthPrescriptions;
             if (illnesses != null)
             {
-                var displayIllnesses = illnesses.Select(kvp => $"{kvp.Key}: {kvp.Value}");
+                List<string> displayIllnesses = illnesses.Select(kvp => string.Format("{0}: {1}", kvp.Key, kvp.Value)).ToList();
                 _view.DisplayIllnesses(displayIllnesses);
                 _view.DisplayHealth(_view.Resident.ResidentParams.Health);
             }
@@ -80,41 +83,28 @@ namespace Presenter
                 return;
             }
 
-            if (_view.Resident == null) 
+            if (_view.Resident == null)
             {
                 List<Warning> warnings = new List<Warning>();
                 ResidentParams rp = new ResidentParams(_view.FirstName, _view.LastName, _view.Patronymic, _view.Age, _view.RoomNumber, _view.Balance, 100, warnings);
-
                 string em = _logic.CreateResident(rp);
                 _view.ShowMessage(em);
                 _view.CloseForm();
                 return;
             }
 
-            var original = _logic.Residents.FirstOrDefault(r => r.Id == _view.Resident.Id) ?? _logic.Residents.FirstOrDefault(r => r == _view.Resident);
+            int index = _logic.Residents.IndexOf(_view.Resident);
 
-            if (original != null)
+            if (index != -1)
             {
-                original.ResidentParams.FirstName = _view.FirstName;
-                original.ResidentParams.LastName = _view.LastName;
-                original.ResidentParams.Patronymic = _view.Patronymic;
-                original.ResidentParams.Age = _view.Age;
-                original.ResidentParams.RoomNumber = _view.RoomNumber;
-                original.ResidentParams.Balance = _view.Balance;
-
-                int index = _logic.Residents.IndexOf(original);
-
-                if (index != -1)
-                {
-                    _logic.UpdateResidentParatemer("firstname", index, _view.FirstName);
-                    _view.ShowMessage("Изменения сохранены");
-                }
+                _logic.UpdateResidentParameter("firstname", index, _view.FirstName);
+                _logic.UpdateResidentParameter("lastname", index, _view.LastName);
+                _logic.UpdateResidentParameter("patronymic", index, _view.Patronymic);
+                _logic.UpdateResidentParameter("age", index, _view.Age);
+                _logic.UpdateResidentParameter("roomnumber", index, _view.RoomNumber);
+                _logic.UpdateResidentParameter("balance", index, _view.Balance);
+                _view.ShowMessage("Изменения сохранены");
             }
-            else
-            {
-                _view.ShowMessage("Ошибка: Житель не найден в кэше");
-            }
-
             _view.CloseForm();
         }
 
@@ -124,14 +114,11 @@ namespace Presenter
             if (string.IsNullOrWhiteSpace(_view.TreatmentInput)) { _view.ShowMessage("Введите лечение"); return; }
 
             string value = _view.SelectedIllness + "*" + _view.TreatmentInput;
-
-            int index = -1;
-            var residents = _logic.Residents;
-            for (int i = 0; i < residents.Count; i++) { if (residents[i].Id == _view.Resident.Id || residents[i] == _view.Resident) { index = i; break; } }
+            int index = _logic.Residents.IndexOf(_view.Resident);
 
             if (index != -1)
             {
-                string em = _logic.UpdateResidentParatemer("healthprescriptions", index, value);
+                string em = _logic.UpdateResidentParameter("healthprescriptions", index, value);
                 _view.ShowMessage(em);
                 _view.ClearIllnessInput();
                 RefreshLists();
@@ -145,14 +132,11 @@ namespace Presenter
 
             string type = _view.SelectedWarningType == "Дисциплинарные нарушения" ? Warning.WarningType.DisciplinaryOffense.ToString() : Warning.WarningType.AntiSanitation.ToString();
             string value = type + "*" + _view.WarningMessageInput;
-
-            int index = -1;
-            var residents = _logic.Residents;
-            for (int i = 0; i < residents.Count; i++) { if (residents[i].Id == _view.Resident.Id || residents[i] == _view.Resident) { index = i; break; } }
+            int index = _logic.Residents.IndexOf(_view.Resident);
 
             if (index != -1)
             {
-                string em = _logic.UpdateResidentParatemer("warnings", index, value);
+                string em = _logic.UpdateResidentParameter("warnings", index, value);
                 _view.ShowMessage(em);
                 _view.ClearWarningInput();
                 RefreshLists();
@@ -170,14 +154,11 @@ namespace Presenter
             if (string.IsNullOrEmpty(selectedIllness)) return;
 
             string value = selectedIllness.Replace(": ", "*") + "-1";
-
-            int index = -1;
-            var residents = _logic.Residents;
-            for (int i = 0; i < residents.Count; i++) { if (residents[i].Id == _view.Resident.Id || residents[i] == _view.Resident) { index = i; break; } }
+            int index = _logic.Residents.IndexOf(_view.Resident);
 
             if (index != -1)
             {
-                string em = _logic.UpdateResidentParatemer("healthprescriptions", index, value);
+                string em = _logic.UpdateResidentParameter("healthprescriptions", index, value);
                 _view.ShowMessage(em);
                 RefreshLists();
             }
@@ -189,15 +170,12 @@ namespace Presenter
             if (_view.Resident == null || selectedIdx == -1) return;
 
             Warning warningToRemove = _view.Resident.ResidentParams.Warnings[selectedIdx];
-            string value = $"{warningToRemove.warningType}*{warningToRemove.Message}-1";
-
-            int index = -1;
-            var residents = _logic.Residents;
-            for (int i = 0; i < residents.Count; i++) { if (residents[i].Id == _view.Resident.Id || residents[i] == _view.Resident) { index = i; break; } }
+            string value = string.Format("{0}*{1}-1", warningToRemove.warningType, warningToRemove.Message);
+            int index = _logic.Residents.IndexOf(_view.Resident);
 
             if (index != -1)
             {
-                string em = _logic.UpdateResidentParatemer("warnings", index, value);
+                string em = _logic.UpdateResidentParameter("warnings", index, value);
                 _view.ShowMessage(em);
                 RefreshLists();
             }

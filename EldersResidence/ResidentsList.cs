@@ -48,7 +48,7 @@ namespace EldersResidence
             }
         }
 
-        public void CloseForm() => this.Close();
+        public void CloseForm() => this.Hide();
         public void ShowMessage(string message) => MessageBox.Show(message);
         public bool Confirm(string message, string title) => MessageBox.Show(message, title, MessageBoxButtons.YesNo) == DialogResult.Yes;
         public void OpenResidentRedactionForm() { }

@@ -15,54 +15,46 @@ namespace Presenter
         private readonly IViolatorsForm<Resident> _view;
         private readonly ILogic _logic;
         private readonly IModel<Resident> _model;
-
-
         private string _currentMode = "";
 
         /// <summary>
         /// Конструктор презентера формы нарушителей
         /// </summary>
         /// <param name="view">Вьюха</param>
-        /// <param name="logic"></param>
-        /// <param name="model"></param>
-        public ViolatorsFormPresenter(IViolatorsForm<Resident> view, ILogic logic, IModel<Resident> model)
+        /// <param name="logic">Бизнес-логика</param>
+        public ViolatorsFormPresenter(IViolatorsForm<Resident> view, ILogic logic)
         {
             _view = view;
             _logic = logic;
-            _model = model;
+            _model = logic as IModel<Resident>;
 
-            _model.DataChanged += (IEnumerable<Resident> data) => _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()));
-
+            _model.DataChanged += OnDataChanged;
             _view.SearchClicked += OnSearchButtonClicked;
             _view.BackClicked += OnBackButtonClicked;
             _view.RemoveViolatorsClicked += OnRemoveRuleViolatorsClicked;
             _view.FormLoad += OnFormLoad;
         }
+
+        private void OnDataChanged(IEnumerable<Resident> data)
+        {
+            _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()).ToList());
+        }
+
         private void OnFormLoad(object sender, EventArgs e)
         {
             _view.RedrawForm(new List<ResidentEventArgs>());
         }
+
         private void OnRemoveRuleViolatorsClicked(object sender, EventArgs e)
         {
-            List<Resident> ruleViolators = new List<Resident>();
-            if (_currentMode == "Дисциплинарные нарушения")
-            {
-                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
-            }
-            else if (_currentMode == "Антисанитария")
-            {
-                ruleViolators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
-            }
-            else
-            {
-                ruleViolators = _logic.GetRuleViolators();
-            }
-            foreach (Resident ruleViolator in ruleViolators)
-            {
-                _logic.DeleteResident(ruleViolator);
-            }
+            List<Resident> ruleViolators = GetViolatorsByMode();
+
             if (ruleViolators.Count > 0)
             {
+                foreach (Resident ruleViolator in ruleViolators)
+                {
+                    _logic.DeleteResident(ruleViolator);
+                }
                 _view.Play("yay.wav");
                 _view.ShowMessage("Все нарушители успешно выселены!");
             }
@@ -72,10 +64,9 @@ namespace Presenter
             }
             _currentMode = "";
         }
-        private void OnBackButtonClicked(object sender, EventArgs e)
-        {
-            _view.CloseForm();
-        }
+
+        private void OnBackButtonClicked(object sender, EventArgs e) => _view.CloseForm();
+
         private void OnSearchButtonClicked(object sender, EventArgs e)
         {
             string selectedItem = _view.SelectedItem;
@@ -86,19 +77,8 @@ namespace Presenter
                 return;
             }
             _currentMode = selectedItem;
-            List<Resident> violators;
-            if (_currentMode == "Дисциплинарные нарушения")
-            {
-                violators = _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
-            }
-            else if (_currentMode == "Антисанитария")
-            {
-                violators = _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
-            }
-            else
-            {
-                violators = _logic.GetRuleViolators();
-            }
+
+            List<Resident> violators = GetViolatorsByMode();
             List<ResidentEventArgs> violatorsDto = violators.Select(v => v.ToResidentEventArgs()).ToList();
             if (violators.Count == 0)
             {
@@ -106,6 +86,16 @@ namespace Presenter
             }
 
             _view.RedrawForm(violatorsDto);
+        }
+
+        private List<Resident> GetViolatorsByMode()
+        {
+            if (_currentMode == "Дисциплинарные нарушения")
+                return _logic.GetRuleViolators(Warning.WarningType.DisciplinaryOffense);
+            else if (_currentMode == "Антисанитария")
+                return _logic.GetRuleViolators(Warning.WarningType.AntiSanitation);
+            else
+                return _logic.GetRuleViolators();
         }
     }
 }
