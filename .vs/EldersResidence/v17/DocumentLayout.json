@@ -3,15 +3,23 @@
   "WorkspaceRootPath": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersconsoleapp\\consoleprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|solutionrelative:eldersconsoleapp\\consoleprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\presenter\\presenters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|solutionrelative:presenter\\presenters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Presenter||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\eldersconsoleapp\\consoleprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A013694-3204-4FE9-93D4-6BA6E2CD532B}|EldersConsoleApp\\EldersConsoleApp.csproj|solutionrelative:eldersconsoleapp\\consoleprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Presenter||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\presenter\\presenters\\residentlistpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -238,10 +246,6 @@
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -284,10 +288,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\presenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|solutionrelative:presenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|solutionrelative:eldersresidence\\residentredactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D989DED5-C3DB-4967-B7E3-BA54F3F8161F}|EldersResidence\\EldersResidence.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\eldersresidence\\residentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -380,9 +380,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EldersResidence\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74DF6DC0-D671-45AC-B018-16B040CA029E}|Presenter\\Presenter.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\presenter\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -408,53 +405,78 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\Program.cs",
+              "RelativeDocumentMoniker": "Presenter\\Presenters\\Program.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\Program.cs",
+              "RelativeToolTip": "Presenter\\Presenters\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowCgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:00:24.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Presenter",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenter.csproj",
+              "RelativeDocumentMoniker": "Presenter\\Presenter.csproj",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenter.csproj",
+              "RelativeToolTip": "Presenter\\Presenter.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-26T20:11:40.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResidentFormPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentFormPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\Presenters\\ResidentFormPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentFormPresenter.cs",
+              "RelativeToolTip": "Presenter\\Presenters\\ResidentFormPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T03:19:40.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T16:54:29.418Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "ResidentRedactionForm.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
+              "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwFYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T02:55:47.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "ConsoleProgram.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\ConsoleProgram.cs",
               "RelativeDocumentMoniker": "EldersConsoleApp\\ConsoleProgram.cs",
               "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\ConsoleProgram.cs",
               "RelativeToolTip": "EldersConsoleApp\\ConsoleProgram.cs",
-              "ViewState": "AgIAACsCAAAAAAAAAAAwwE0CAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0CAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T07:02:10.804Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IModel.cs",
-              "RelativeDocumentMoniker": "Shared\\IModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IModel.cs",
-              "RelativeToolTip": "Shared\\IModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:22:02.893Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IIllnessForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IIllnessForm.cs",
-              "RelativeDocumentMoniker": "Shared\\IIllnessForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IIllnessForm.cs",
-              "RelativeToolTip": "Shared\\IIllnessForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T09:02:17.499Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 89,
-              "Title": "IForm1.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
-              "RelativeDocumentMoniker": "Shared\\IForm1.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
-              "RelativeToolTip": "Shared\\IForm1.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T09:02:15.693Z"
             },
             {
               "$type": "Document",
@@ -469,45 +491,44 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\Program.cs",
-              "RelativeDocumentMoniker": "Presenter\\Presenters\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\Program.cs",
-              "RelativeToolTip": "Presenter\\Presenters\\Program.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAADwv1MAAAABAAAAAAAAAA==",
+              "DocumentIndex": 89,
+              "Title": "IForm1.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
+              "RelativeDocumentMoniker": "Shared\\IForm1.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
+              "RelativeToolTip": "Shared\\IForm1.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T09:00:24.472Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T09:02:15.693Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Presenter",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenter.csproj",
-              "RelativeDocumentMoniker": "Presenter\\Presenter.csproj",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenter.csproj",
-              "RelativeToolTip": "Presenter\\Presenter.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-26T20:11:40.8Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ResidentFormPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentFormPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\Presenters\\ResidentFormPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentFormPresenter.cs",
-              "RelativeToolTip": "Presenter\\Presenters\\ResidentFormPresenter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "IIllnessForm.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IIllnessForm.cs",
+              "RelativeDocumentMoniker": "Shared\\IIllnessForm.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IIllnessForm.cs",
+              "RelativeToolTip": "Shared\\IIllnessForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T03:19:40.064Z",
+              "WhenOpened": "2026-11-24T09:02:17.499Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
+              "Title": "IModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IModel.cs",
+              "RelativeDocumentMoniker": "Shared\\IModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IModel.cs",
+              "RelativeToolTip": "Shared\\IModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:22:02.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "ResidentListPresenter.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentListPresenter.cs",
               "RelativeDocumentMoniker": "Presenter\\Presenters\\ResidentListPresenter.cs",
@@ -520,7 +541,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "IResidentForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IResidentForm.cs",
               "RelativeDocumentMoniker": "Shared\\IResidentForm.cs",
@@ -533,7 +554,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "IResidentListForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IResidentListForm.cs",
               "RelativeDocumentMoniker": "Shared\\IResidentListForm.cs",
@@ -546,7 +567,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "IResidentRedactionForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IResidentRedactionForm.cs",
               "RelativeDocumentMoniker": "Shared\\IResidentRedactionForm.cs",
@@ -559,7 +580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "IShowMessage.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IShowMessage.cs",
               "RelativeDocumentMoniker": "Shared\\IShowMessage.cs",
@@ -572,7 +593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "ISoundPlayer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\ISoundPlayer.cs",
               "RelativeDocumentMoniker": "Shared\\ISoundPlayer.cs",
@@ -585,7 +606,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "IView.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IView.cs",
               "RelativeDocumentMoniker": "Shared\\IView.cs",
@@ -598,7 +619,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "IViolatorsForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IViolatorsForm.cs",
               "RelativeDocumentMoniker": "Shared\\IViolatorsForm.cs",
@@ -611,7 +632,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ConnectionString.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionString.cs",
@@ -624,7 +645,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Context.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Context.cs",
@@ -637,7 +658,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "DebtorsForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\DebtorsForm.Designer.cs",
@@ -716,7 +737,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 54,
               "Title": "IRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IRepository.cs",
@@ -729,7 +750,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 49,
               "Title": "WarningsUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\WarningsUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\WarningsUpdater.cs",
@@ -742,7 +763,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 48,
               "Title": "WarningService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\WarningService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\WarningService.cs",
@@ -755,7 +776,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 46,
               "Title": "RoomNumberUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\RoomNumberUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\RoomNumberUpdater.cs",
@@ -768,7 +789,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 44,
               "Title": "ResidentParameterUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ResidentParameterUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\ResidentParameterUpdater.cs",
@@ -781,7 +802,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 43,
               "Title": "PaymentService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\PaymentService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\PaymentService.cs",
@@ -794,7 +815,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 42,
               "Title": "PatronymicUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\PatronymicUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\PatronymicUpdater.cs",
@@ -807,7 +828,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 37,
               "Title": "IResidentUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IResidentUpdater.cs",
@@ -820,7 +841,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "HealthUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\HealthUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\HealthUpdater.cs",
@@ -833,7 +854,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "HealthService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\HealthService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\HealthService.cs",
@@ -846,7 +867,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "HealthPrescriptionsUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\HealthPrescriptionsUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\HealthPrescriptionsUpdater.cs",
@@ -859,7 +880,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "FirstNameUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\FirstNameUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\FirstNameUpdater.cs",
@@ -872,7 +893,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "BalanceUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\BalanceUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\BalanceUpdater.cs",
@@ -898,7 +919,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "AgeUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\AgeUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\AgeUpdater.cs",
@@ -911,7 +932,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 60,
               "Title": "ResidentForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentForm.cs",
@@ -924,20 +945,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
-              "Title": "ResidentRedactionForm.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
-              "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAwwHQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T02:55:47.092Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "ResidentsList.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentsList.cs",
@@ -950,7 +958,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 62,
               "Title": "ViolatorsForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ViolatorsForm.cs",
@@ -974,7 +982,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 59,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Program.cs",
               "RelativeDocumentMoniker": "EldersResidence\\Program.cs",
@@ -987,19 +995,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
-              "Title": "ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "RelativeToolTip": "EldersResidence\\ResidentRedactionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-24T16:54:29.418Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 58,
               "Title": "IllnessForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\IllnessForm.cs",
@@ -1023,7 +1019,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 56,
               "Title": "DebtorsForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\DebtorsForm.cs",
               "RelativeDocumentMoniker": "EldersResidence\\DebtorsForm.cs",
@@ -1036,7 +1032,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 68,
               "Title": "ViolatorsFormPresenter.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ViolatorsFormPresenter.cs",
               "RelativeDocumentMoniker": "Presenter\\Presenters\\ViolatorsFormPresenter.cs",
@@ -1049,7 +1045,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 67,
               "Title": "ResidentRedactionFormPresenter.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\ResidentRedactionFormPresenter.cs",
               "RelativeDocumentMoniker": "Presenter\\Presenters\\ResidentRedactionFormPresenter.cs",
@@ -1062,7 +1058,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 66,
               "Title": "IllnessFormPresenter.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\IllnessFormPresenter.cs",
               "RelativeDocumentMoniker": "Presenter\\Presenters\\IllnessFormPresenter.cs",
@@ -1075,7 +1071,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 65,
               "Title": "DebtorsFormPresenter.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Presenters\\DebtorsFormPresenter.cs",
               "RelativeDocumentMoniker": "Presenter\\Presenters\\DebtorsFormPresenter.cs",
@@ -1088,7 +1084,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 69,
               "Title": "IDialog.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDialog.cs",
               "RelativeDocumentMoniker": "Shared\\IDialog.cs",
@@ -1101,7 +1097,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 70,
               "Title": "IDebtorsForm.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDebtorsForm.cs",
               "RelativeDocumentMoniker": "Shared\\IDebtorsForm.cs",
@@ -1114,7 +1110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 63,
               "Title": "Resident.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
               "RelativeDocumentMoniker": "Model\\Resident.cs",
@@ -1138,7 +1134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 41,
               "Title": "Logic.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
@@ -1151,7 +1147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 45,
               "Title": "ResidentService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ResidentService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\ResidentService.cs",
@@ -1164,7 +1160,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 35,
               "Title": "IResidentFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentFacade.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IResidentFacade.cs",
@@ -1177,7 +1173,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 32,
               "Title": "ILogic.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ILogic.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\ILogic.cs",
@@ -1190,7 +1186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 36,
               "Title": "IResidentService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IResidentService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IResidentService.cs",
@@ -1203,7 +1199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 40,
               "Title": "LastNameUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\LastNameUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\LastNameUpdater.cs",
@@ -1216,7 +1212,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 34,
               "Title": "IPaymentFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentFacade.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IPaymentFacade.cs",
@@ -1241,7 +1237,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 71,
               "Title": "App.config",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\App.config",
               "RelativeDocumentMoniker": "Presenter\\App.config",
@@ -1254,7 +1250,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 57,
               "Title": "ResidentEventArgs.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentEventArgs.cs",
               "RelativeDocumentMoniker": "Model\\ResidentEventArgs.cs",
@@ -1315,7 +1311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 55,
               "Title": "IWriteRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IWriteRepository.cs",
@@ -1328,7 +1324,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 53,
               "Title": "IReadRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IReadRepository.cs",
@@ -1341,7 +1337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 52,
               "Title": "IBulkWriteRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IBulkWriteRepository.cs",
@@ -1354,7 +1350,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 47,
               "Title": "SimpleConfigModule.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\SimpleConfigModule.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\SimpleConfigModule.cs",
@@ -1367,7 +1363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 50,
               "Title": "DapperRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\DapperRepository.cs",
@@ -1380,7 +1376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 38,
               "Title": "IWarningFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningFacade.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IWarningFacade.cs",
@@ -1406,7 +1402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "IHealthFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthFacade.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IHealthFacade.cs",
@@ -1419,7 +1415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 39,
               "Title": "IWarningService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IWarningService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IWarningService.cs",
@@ -1432,7 +1428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 51,
               "Title": "EntityRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\EntityRepository.cs",
@@ -1445,7 +1441,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "IHealthService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IHealthService.cs",
@@ -1458,7 +1454,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 64,
               "Title": "IDomainObject.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
               "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
@@ -1471,7 +1467,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 33,
               "Title": "IPaymentService.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IPaymentService.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\IPaymentService.cs",
@@ -1521,7 +1517,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "IllnessForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\IllnessForm.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\IllnessForm.Designer.cs",
@@ -1534,7 +1530,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "ResidentForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentForm.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentForm.Designer.cs",
@@ -1547,7 +1543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "ResidentRedactionForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentRedactionForm.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentRedactionForm.Designer.cs",
@@ -1560,7 +1556,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "ResidentsList.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ResidentsList.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ResidentsList.Designer.cs",
@@ -1573,7 +1569,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "ViolatorsForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\ViolatorsForm.Designer.cs",
               "RelativeDocumentMoniker": "EldersResidence\\ViolatorsForm.Designer.cs",

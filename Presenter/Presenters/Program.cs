@@ -38,14 +38,14 @@ namespace Presenter
                     RunConsole(logic);
                     break;
                 default: 
-                    Console.WriteLine("Ошибка!");
+                    Console.WriteLine("Ошибка! введены неверные аргументы");
                     break;
             }
         }
         /// <summary>
-        /// Запуск оконного приложения.
+        /// Запуск оконного приложения
         /// </summary>
-        /// <param name="logic">Фасад бизнес-логики</param>
+        /// <param name="logic">Фасад бизнес логики</param>
         private static void RunWinForms(ILogic logic)
         {
             Application.EnableVisualStyles();
@@ -73,9 +73,9 @@ namespace Presenter
         }
 
         /// <summary>
-        /// Запуск консольного приложения.
+        /// Запуск консольного приложения
         /// </summary>
-        /// <param name="logic">Фасад бизнес-логики</param>
+        /// <param name="logic">Фасад бизнес логики</param>
         private static void RunConsole(ILogic logic)
         {
             EldersConsoleApp.ConsoleProgram.Run(logic);

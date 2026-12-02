@@ -52,7 +52,7 @@ namespace EldersResidence
         {
             if (_resident == null) return; 
 
-            var dto = data.FirstOrDefault(r => r.Id == _resident.Id);
+            ResidentEventArgs dto = data.FirstOrDefault(r => r.Id == _resident.Id);
 
             if (dto != null)
             {
@@ -74,6 +74,21 @@ namespace EldersResidence
             if (resident == null)
             {
                 this.Text = "Добавление жителя";
+
+                WarningsPanel.Visible = false;
+                IllnessesPanel.Visible = false;
+                labelHealth.Visible = false;
+                textBoxHealth.Visible = false;
+
+                buttonSave.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 30);
+                buttonSave.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonSave.Size.Height);
+
+                buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 75);
+                buttonCancel.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonCancel.Size.Height);
+
+                this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
+                this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
+
                 textBoxFirstName.Text = "";
                 textBoxLastName.Text = "";
                 textBoxPatronymic.Text = "";
@@ -92,13 +107,13 @@ namespace EldersResidence
         public void DisplayWarnings(IEnumerable<string> warnings)
         {
             listBoxWarnings.Items.Clear();
-            foreach (var w in warnings) listBoxWarnings.Items.Add(w);
+            foreach (string w in warnings) listBoxWarnings.Items.Add(w);
         }
 
         public void DisplayIllnesses(IEnumerable<string> illnesses)
         {
             listBoxIllnesses.Items.Clear();
-            foreach (var i in illnesses) listBoxIllnesses.Items.Add(i);
+            foreach (string i in illnesses) listBoxIllnesses.Items.Add(i);
         }
 
         public void DisplayHealth(int health) => textBoxHealth.Text = health.ToString();
@@ -131,7 +146,7 @@ namespace EldersResidence
         private void FillFieldsFromResident()
         {
             if (_resident?.ResidentParams == null) return;
-            var rp = _resident.ResidentParams;
+            ResidentParams rp = _resident.ResidentParams;
             textBoxFirstName.Text = rp.FirstName;
             textBoxLastName.Text = rp.LastName;
             textBoxPatronymic.Text = rp.Patronymic;
