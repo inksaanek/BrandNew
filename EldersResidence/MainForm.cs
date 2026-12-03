@@ -41,7 +41,7 @@ namespace EldersResidence
 
         #region Методы интерфейса (Presenter -> View)
         public void RedrawForm(IEnumerable<ResidentEventArgs> data) { }
-        public void CloseForm() => this.Hide();
+        public void CloseForm() => this.Close();
         public void ShowMessage(string message) => MessageBox.Show(message);
 
         public void PlaySync(string soundName)

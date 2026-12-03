@@ -7,7 +7,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin\Debug\Model.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.csproj.AssemblyReference.cache
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.DebtorsForm.resources
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.Form1.resources
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.Properties.Resources.resources
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentForm.resources
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentsList.resources
@@ -123,3 +122,4 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\bin
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.MainForm.resources
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.MainForm.resources

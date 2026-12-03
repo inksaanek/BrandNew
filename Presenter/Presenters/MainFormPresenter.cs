@@ -17,7 +17,6 @@ namespace Presenter
         private readonly ILogic _logic;
         private readonly IModel<Resident> _model;
 
-        // Ссылки на формы и их презентеры (создаются в Program.cs)
         private readonly ResidentsList _residentsListForm;
         private readonly ResidentListPresenter _residentsListPresenter;
         private readonly IllnessForm _illnessForm;

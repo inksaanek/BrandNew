@@ -9,7 +9,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\Presenter.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\Presenter.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\BusinessLogical.dll
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersResidence.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\Model.dll
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\Ninject.dll
@@ -21,7 +20,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\BusinessLogical.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\BusinessLogical.dll.config
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.pdb
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.exe.config
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersResidence.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersResidence.exe.config
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\Model.pdb
@@ -90,3 +88,5 @@ C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\obj\Debug\Presenter.exe
 C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\obj\Debug\Presenter.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll.config

@@ -34,5 +34,10 @@ namespace BusinessLogical
         /// Возвращает индекс жителя в кэше
         /// </summary>
         int IndexOf(Resident resident);
+
+        /// <summary>
+        /// Сохраняет все изменения из кэша в базу данных (для массовых операций)
+        /// </summary>
+        void SaveAll();
     }
 }

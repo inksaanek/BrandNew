@@ -1,5 +1,3 @@
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.exe.config
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.pdb
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\BusinessLogical.dll
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Model.dll
@@ -8,7 +6,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bi
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.csproj.AssemblyReference.cache
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.csproj.CoreCompileInputs.cache
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersCo.95AD0E49.Up2Date
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.exe
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\BusinessLogical.dll
@@ -98,3 +95,6 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\Shared.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.dll.config
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\bin\Debug\EldersConsoleApp.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersConsoleApp\obj\Debug\EldersConsoleApp.dll

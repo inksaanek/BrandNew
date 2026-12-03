@@ -70,25 +70,19 @@ namespace EldersResidence
         public void SetResident(Resident resident)
         {
             _resident = resident;
-
-            if (resident == null)
+            if (resident == null) 
             {
                 this.Text = "Добавление жителя";
-
                 WarningsPanel.Visible = false;
                 IllnessesPanel.Visible = false;
                 labelHealth.Visible = false;
                 textBoxHealth.Visible = false;
-
                 buttonSave.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 30);
                 buttonSave.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonSave.Size.Height);
-
                 buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 75);
                 buttonCancel.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonCancel.Size.Height);
-
                 this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
                 this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
-
                 textBoxFirstName.Text = "";
                 textBoxLastName.Text = "";
                 textBoxPatronymic.Text = "";
@@ -96,9 +90,19 @@ namespace EldersResidence
                 numericRoom.Value = 1;
                 numericBalance.Value = 0;
             }
-            else
+            else 
             {
                 this.Text = "Редактирование жителя";
+                WarningsPanel.Visible = true;
+                IllnessesPanel.Visible = true;
+                labelHealth.Visible = true;
+                textBoxHealth.Visible = true;
+                buttonSave.Location = new Point(20, 720);
+                buttonSave.Size = new Size(200, 50);
+                buttonCancel.Location = new Point(500, 720);
+                buttonCancel.Size = new Size(200, 50);
+                this.Height = 790;
+                this.Width = 720;
                 FillFieldsFromResident();
             }
         }

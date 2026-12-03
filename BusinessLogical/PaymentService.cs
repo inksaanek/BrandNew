@@ -11,9 +11,6 @@ namespace BusinessLogical
         private readonly IResidentService _residentService;
         public int MAX_COST_PER_DAY { get; set; } = 1000;
 
-        /// <summary>
-        /// Создаёт сервис с доступом к списку жителей
-        /// </summary>
         public PaymentService(IResidentService residentService)
         {
             _residentService = residentService;
@@ -42,6 +39,8 @@ namespace BusinessLogical
             {
                 resident.ResidentParams.Balance -= MAX_COST_PER_DAY;
             }
+
+            _residentService.SaveAll();
 
             return $"Успешно списано {MAX_COST_PER_DAY} рублей у {all.Count} жителей";
         }

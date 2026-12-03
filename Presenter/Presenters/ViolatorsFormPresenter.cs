@@ -17,31 +17,21 @@ namespace Presenter
         private readonly IModel<Resident> _model;
         private string _currentMode = "";
 
-        /// <summary>
-        /// Конструктор презентера формы нарушителей
-        /// </summary>
-        /// <param name="view">Вьюха</param>
-        /// <param name="logic">Бизнес-логика</param>
         public ViolatorsFormPresenter(IViolatorsForm<Resident> view, ILogic logic)
         {
             _view = view;
             _logic = logic;
             _model = logic as IModel<Resident>;
 
-            _model.DataChanged += OnDataChanged;
             _view.SearchClicked += OnSearchButtonClicked;
             _view.BackClicked += OnBackButtonClicked;
             _view.RemoveViolatorsClicked += OnRemoveRuleViolatorsClicked;
             _view.FormLoad += OnFormLoad;
         }
 
-        private void OnDataChanged(IEnumerable<Resident> data)
-        {
-            _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()).ToList());
-        }
-
         private void OnFormLoad(object sender, EventArgs e)
         {
+
             _view.RedrawForm(new List<ResidentEventArgs>());
         }
 
@@ -63,6 +53,8 @@ namespace Presenter
                 _view.ShowMessage("Нарушителей нет!");
             }
             _currentMode = "";
+
+            _view.RedrawForm(new List<ResidentEventArgs>());
         }
 
         private void OnBackButtonClicked(object sender, EventArgs e) => _view.CloseForm();
@@ -80,6 +72,7 @@ namespace Presenter
 
             List<Resident> violators = GetViolatorsByMode();
             List<ResidentEventArgs> violatorsDto = violators.Select(v => v.ToResidentEventArgs()).ToList();
+
             if (violators.Count == 0)
             {
                 _view.ShowMessage("Нарушителей не найдено");

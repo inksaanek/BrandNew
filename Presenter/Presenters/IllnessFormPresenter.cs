@@ -25,19 +25,16 @@ namespace Presenter
             _logic = logic;
             _model = logic as IModel<Resident>;
 
-            _model.DataChanged += OnDataChanged;
+            // ВАЖНО: Мы убрали подписку на _model.DataChanged, чтобы таблица не сбрасывалась при изменении базы
+
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.SearchClicked += OnSearchClicked;
         }
 
-        private void OnDataChanged(IEnumerable<Resident> data)
-        {
-            _view.RedrawForm(data.Select(r => r.ToResidentEventArgs()).ToList());
-        }
-
         private void OnFormLoad(object sender, EventArgs e)
         {
+            // При открытии формы очищаем таблицу
             _view.RedrawForm(new List<ResidentEventArgs>());
         }
 
@@ -51,12 +48,16 @@ namespace Presenter
                 _view.ShowMessage("Выберите болезнь");
                 return;
             }
+
+            // Ищем больных только по нажатию кнопки
             List<Resident> sick = _logic.GetIllResidents(selectedIllness);
             List<ResidentEventArgs> sickDto = sick.Select(s => s.ToResidentEventArgs()).ToList();
+
             if (sickDto.Count == 0)
             {
-                _view.ShowMessage("Нарушителей не найдено");
+                _view.ShowMessage("Больных с такой болезнью не найдено");
             }
+
             _view.RedrawForm(sickDto);
         }
     }
