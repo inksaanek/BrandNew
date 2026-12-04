@@ -26,7 +26,6 @@ namespace EldersResidence
             this.StartPosition = FormStartPosition.CenterScreen;
         }
 
-        #region События (View -> Presenter)
         public event EventHandler ResidentsClicked;
         public event EventHandler IllClicked;
         public event EventHandler ViolatorsClicked;
@@ -37,9 +36,6 @@ namespace EldersResidence
 
         public event Action<IEnumerable<Resident>> AddDataEvent;
         public event Action<int> DeleteDataEvent;
-        #endregion
-
-        #region Методы интерфейса (Presenter -> View)
         public void RedrawForm(IEnumerable<ResidentEventArgs> data) { }
         public void CloseForm() => this.Close();
         public void ShowMessage(string message) => MessageBox.Show(message);
@@ -60,9 +56,7 @@ namespace EldersResidence
         public void OpenDebtorsForm() { }
         public void OpenViolatorsForm() { }
         public void OpenResidentListForm() { }
-        #endregion
 
-        #region Обработчики кнопок
         private void buttonResidents_Click(object sender, EventArgs e) => ResidentsClicked?.Invoke(this, EventArgs.Empty);
         private void buttonIll_Click(object sender, EventArgs e) => IllClicked?.Invoke(this, EventArgs.Empty);
         private void buttonViolators_Click(object sender, EventArgs e) => ViolatorsClicked?.Invoke(this, EventArgs.Empty);
@@ -71,6 +65,5 @@ namespace EldersResidence
         private void buttonExit_Click(object sender, EventArgs e) => ExitClicked?.Invoke(this, EventArgs.Empty);
         private void Form1_Load(object sender, EventArgs e) => FormLoad?.Invoke(this, EventArgs.Empty);
         private void labelTitle_Click(object sender, EventArgs e) { }
-        #endregion
     }
 }

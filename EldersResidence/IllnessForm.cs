@@ -22,24 +22,18 @@ namespace EldersResidence
             FillIllnessesCombo();
         }
 
-        #region События (View -> Presenter)
         public event EventHandler FormLoad;
         public event EventHandler SearchClicked;
         public event EventHandler BackClicked;
         public event Action<IEnumerable<Resident>> AddDataEvent;
         public event Action<int> DeleteDataEvent;
-        #endregion
 
-        #region Свойства (View -> Presenter)
         public IEnumerable<Resident> Residents => new List<Resident>();
 
         /// <summary>
         /// Выбранная болезнь.
         /// </summary>
         public string SelectedIllness => comboBoxIllness.SelectedItem?.ToString();
-        #endregion
-
-        #region Методы интерфейса (Presenter -> View)
 
         /// <summary>
         /// Заполняет таблицу больными на основе переданных данных.
@@ -75,9 +69,7 @@ namespace EldersResidence
         {
             MessageBox.Show(message);
         }
-        #endregion
 
-        #region Вспомогательные методы (для дизайнера)
         /// <summary>
         /// Заполняет ComboBox болезней.
         /// </summary>
@@ -93,9 +85,7 @@ namespace EldersResidence
             comboBoxIllness.Items.Add("Аритмия");
             comboBoxIllness.SelectedIndex = 0;
         }
-        #endregion
 
-        #region Обработчики нажатий кнопок (вызывают события)
         private void IllnessForm_Load(object sender, EventArgs e)
         {
             FormLoad?.Invoke(this, EventArgs.Empty);
@@ -110,6 +100,5 @@ namespace EldersResidence
         {
             BackClicked?.Invoke(this, EventArgs.Empty);
         }
-        #endregion
     }
 }

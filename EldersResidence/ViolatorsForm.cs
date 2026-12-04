@@ -26,24 +26,19 @@ namespace EldersResidence
             this.StartPosition = FormStartPosition.CenterScreen;
             FillTypesCombo();
         }
-        #region События (View -> Presenter)
         public event EventHandler FormLoad;
         public event EventHandler SearchClicked;
         public event EventHandler BackClicked;
         public event EventHandler RemoveViolatorsClicked;
         public event Action<IEnumerable<Resident>> AddDataEvent;
         public event Action<int> DeleteDataEvent;
-        #endregion
-        #region Свойства (View -> Presenter)
         public IEnumerable<Resident> Residents => new List<Resident>();
 
         /// <summary>
         /// Выбранный тип предупреждения (режим поиска).
         /// </summary>
         public string SelectedItem => comboBoxType.SelectedItem?.ToString();
-        #endregion
 
-        #region Методы интерфейса (Presenter -> View)
 
         /// <summary>
         /// Заполняет таблицу нарушителями на основе переданных данных.
@@ -97,9 +92,7 @@ namespace EldersResidence
             soundPlayer.SoundLocation = Path.Combine(relativeDirectory, soundName);
             soundPlayer.Play();
         }
-        #endregion
 
-        #region Вспомогательные методы (для дизайнера)
         /// <summary>
         /// Заполняет ComboBox режимов поиска нарушителей.
         /// </summary>
@@ -111,9 +104,6 @@ namespace EldersResidence
             comboBoxType.Items.Add("7 и больше предупреждений");
             comboBoxType.SelectedIndex = 0;
         }
-        #endregion
-
-        #region Обработчики нажатий кнопок (вызывают события)
         private void ViolatorsForm_Load(object sender, EventArgs e)
         {
             FormLoad?.Invoke(this, EventArgs.Empty);
@@ -133,6 +123,5 @@ namespace EldersResidence
         {
             RemoveViolatorsClicked?.Invoke(this, EventArgs.Empty);
         }
-        #endregion
     }
 }

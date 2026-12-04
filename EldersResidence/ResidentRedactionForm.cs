@@ -45,7 +45,7 @@ namespace EldersResidence
         public string WarningMessageInput => textBoxWarningMessage.Text;
 
         /// <summary>
-        /// Перерисовывает форму. ВАЖНО: игнорирует входящие данные (data), 
+        /// Перерисовывает форму. игнорирует входящие данные, 
         /// так как они могут принадлежать другому жителю. Берем данные только из _resident.
         /// </summary>
         public void RedrawForm(IEnumerable<ResidentEventArgs> data)
@@ -79,7 +79,7 @@ namespace EldersResidence
                 textBoxHealth.Visible = false;
                 buttonSave.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 30);
                 buttonSave.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonSave.Size.Height);
-                buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 75);
+                buttonCancel.Location = new Point(buttonSave.Location.X, labelBalance.Location.Y + 80);
                 buttonCancel.Size = new Size(textBoxHealth.Location.X + textBoxHealth.Width - 15, buttonCancel.Size.Height);
                 this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
                 this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
@@ -101,8 +101,8 @@ namespace EldersResidence
                 buttonSave.Size = new Size(200, 50);
                 buttonCancel.Location = new Point(500, 720);
                 buttonCancel.Size = new Size(200, 50);
-                this.Height = 790;
-                this.Width = 720;
+                this.Height = buttonCancel.Location.Y + buttonCancel.Height + 55;
+                this.Width = buttonCancel.Location.X + buttonCancel.Width + 35;
                 FillFieldsFromResident();
             }
         }

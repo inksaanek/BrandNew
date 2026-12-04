@@ -25,8 +25,6 @@ namespace Presenter
             _logic = logic;
             _model = logic as IModel<Resident>;
 
-            // ВАЖНО: Мы убрали подписку на _model.DataChanged, чтобы таблица не сбрасывалась при изменении базы
-
             _view.FormLoad += OnFormLoad;
             _view.BackClicked += OnBackClicked;
             _view.SearchClicked += OnSearchClicked;
