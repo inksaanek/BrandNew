@@ -32,7 +32,6 @@ namespace Presenter
 
         private void OnFormLoad(object sender, EventArgs e)
         {
-            // При открытии формы очищаем таблицу
             _view.RedrawForm(new List<ResidentEventArgs>());
         }
 
@@ -47,7 +46,6 @@ namespace Presenter
                 return;
             }
 
-            // Ищем больных только по нажатию кнопки
             List<Resident> sick = _logic.GetIllResidents(selectedIllness);
             List<ResidentEventArgs> sickDto = sick.Select(s => s.ToResidentEventArgs()).ToList();
 

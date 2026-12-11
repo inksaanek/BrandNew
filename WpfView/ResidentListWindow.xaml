@@ -1,0 +1,29 @@
+﻿<Window x:Class="ViewManager.ResidentListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ViewManager"
+        mc:Ignorable="d"
+        Title="ResidentListWindow" Height="450" Width="800">
+    <Grid>
+        <DataGrid Name="DataGridResidents" Margin="29,28,29,81">
+            <DataGrid.Columns>
+                <DataGridCheckBoxColumn Header="Имя"/>
+                <DataGridCheckBoxColumn Header="Фамилия"/>
+                <DataGridCheckBoxColumn Header="Отчество"/>
+                <DataGridCheckBoxColumn Header="Возраст"/>
+                <DataGridCheckBoxColumn Header="Комната"/>
+                <DataGridCheckBoxColumn Header="Баланс"/>
+                <DataGridCheckBoxColumn Header="Здоровье"/>
+                <DataGridCheckBoxColumn Header="Предупреждения"/>
+                <DataGridCheckBoxColumn Header="Болезни"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Name="AddButton" Content="Добавить" HorizontalAlignment="Left" Height="29" Margin="29,379,0,0" VerticalAlignment="Top" Width="108"/>
+        <Button Name="OpenButton" Content="Открыть" HorizontalAlignment="Left" Height="29" Margin="160,379,0,0" VerticalAlignment="Top" Width="108"/>
+        <Button Name="DeleteButton" Content="Удалить" HorizontalAlignment="Left" Height="29" Margin="292,379,0,0" VerticalAlignment="Top" Width="108"/>
+        <Button x:Name="BackButton" Content="Назад" HorizontalAlignment="Left" Height="29" Margin="663,379,0,0" VerticalAlignment="Top" Width="108"/>
+
+    </Grid>
+</Window>

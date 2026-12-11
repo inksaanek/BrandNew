@@ -1,0 +1,17 @@
+﻿<Window x:Class="ViewManager.IllnessWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ViewManager"
+        mc:Ignorable="d"
+        Title="IllnessWindow" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="40,24,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="96"><Run Language="ru-ru" Text="Болезнь"/><Run Text=":"/></TextBlock>
+        <DataGrid Margin="27,109,31,61"/>
+        <Button x:Name="BackButton" Content="Назад" HorizontalAlignment="Left" Height="25" Margin="673,24,0,0" VerticalAlignment="Top" Width="94"/>
+        <Button x:Name="FindIllButton" Content="Найти" HorizontalAlignment="Left" Height="25" Margin="550,24,0,0" VerticalAlignment="Top" Width="94"/>
+        <ComboBox HorizontalAlignment="Left" Height="27" Margin="136,18,0,0" VerticalAlignment="Top" Width="170"/>
+
+    </Grid>
+</Window>
