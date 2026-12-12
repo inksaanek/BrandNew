@@ -64,10 +64,12 @@
     <Compile Include="ResidentWindow.xaml.cs">
       <DependentUpon>ResidentWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="ViewFactory.cs" />
     <Compile Include="ViolatorsWindow.xaml.cs">
       <DependentUpon>ViolatorsWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="ViewManager.cs" />
+    <Compile Include="WpfMessageService.cs" />
     <Page Include="DebtorsWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -136,6 +138,20 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLogical\BusinessLogical.csproj">
+      <Project>{3d014fc9-2c8e-42f2-8312-b24760894a0d}</Project>
+      <Name>BusinessLogical</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Shared\Shared.csproj">
+      <Project>{91763a50-e49c-4597-86c5-50011956827d}</Project>
+      <Name>Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WpfViewModel\WpfViewModel.csproj">
+      <Project>{685d9200-4265-4871-8933-66a47594db7f}</Project>
+      <Name>WpfViewModel</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

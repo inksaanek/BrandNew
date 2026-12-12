@@ -43,12 +43,35 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BaseListViewModel.cs" />
+    <Compile Include="DebtorsViewModel.cs" />
+    <Compile Include="Dictionaries.cs" />
+    <Compile Include="IllnessViewModel.cs" />
+    <Compile Include="MainViewModel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="ViewModel.cs" />
+    <Compile Include="BaseViewModel.cs" />
+    <Compile Include="ResidentListViewModel.cs" />
+    <Compile Include="ResidentRedactionViewModel.cs" />
+    <Compile Include="ResidentViewModel.cs" />
     <Compile Include="ViewModelManager.cs" />
+    <Compile Include="ViolatorsViewModel.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLogical\BusinessLogical.csproj">
+      <Project>{3d014fc9-2c8e-42f2-8312-b24760894a0d}</Project>
+      <Name>BusinessLogical</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Model\Model.csproj">
+      <Project>{38c222db-e491-4a0a-aa7d-8a49e9d6c378}</Project>
+      <Name>Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Shared\Shared.csproj">
+      <Project>{91763a50-e49c-4597-86c5-50011956827d}</Project>
+      <Name>Shared</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

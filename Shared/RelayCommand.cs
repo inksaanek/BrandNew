@@ -10,11 +10,11 @@ namespace Shared
     public class RelayCommand : ICommand
     {
         public event EventHandler CanExecuteChanged;
-        private event Action _execute;
-        public event Func<bool> _canExecute;
+        private readonly Action _execute;
+        public readonly Func<bool> _canExecute;
         public bool CanExecute(object parameter)
         {
-            return _canExecute == null? true : _canExecute();
+            return _canExecute == null ? true : _canExecute();
         }
 
         public void Execute(object parameter)
@@ -23,7 +23,7 @@ namespace Shared
         }
 
         public RelayCommand(Action Execute, Func<bool> CanExecute)
-        { 
+        {
             _execute = Execute;
             _canExecute = CanExecute;
         }
