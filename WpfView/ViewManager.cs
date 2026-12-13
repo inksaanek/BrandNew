@@ -28,7 +28,7 @@ namespace WpfView
         {
             Window window = _viewFactory.CreateView(viewModel);
             window.DataContext = viewModel;
-            window.ShowDialog();
+            window.Show();
         }
 
         private void CloseView(BaseViewModel viewModel) 

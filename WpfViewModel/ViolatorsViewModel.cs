@@ -11,27 +11,29 @@ namespace WpfViewModel
 {
     public class ViolatorsViewModel : BaseListViewModel
     {
-        private List<string> AvailableWarningTypes = Dictionaries.WarningTypes;
+        public List<string> AvailableWarningTypes { get; }
 
         private readonly ILogic _logic;
-        private IShowMessage MessageService;
+        private IShowMessage _messageService;
+
         private string _selectedWarningMode;
+        public string SelectedWarningMode { get { return _selectedWarningMode; } set { _selectedWarningMode = value; OnPropertyChanged(nameof(SelectedWarningMode)); } }
 
         public ICommand Find { get; }
         public ICommand EvictAllViolators { get; }
         public ICommand Back { get; }
-
-        public string SelectedWarningMode { get { return _selectedWarningMode; } set { _selectedWarningMode = value; OnPropertyChanged(nameof(SelectedWarningMode)); } }
+        
         public ViolatorsViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;
-            MessageService = _viewModelManager.MessageService;
+            _messageService = _viewModelManager.MessageService;
+            AvailableWarningTypes = Dictionaries.WarningTypes;
 
             Find = new RelayCommand(OnFind);
             EvictAllViolators = new RelayCommand(OnEvictAllViolators);
             Back = new RelayCommand(OnBack);
 
-            LoadData();
+            SelectedWarningMode = AvailableWarningTypes[0];
         }
 
         private void OnFind() { LoadData(); }
@@ -42,13 +44,13 @@ namespace WpfViewModel
 
             if (toEvict == null || toEvict.Count == 0)
             {
-                MessageService.ShowMessage("Нарушителей нет!"); 
+                _messageService.ShowMessage("Нарушителей нет!"); 
                 return; 
             }
             foreach (Resident resident in toEvict) { _logic.DeleteResident(resident); }
             
             LoadData();
-            MessageService.ShowMessage("Все нарушители успешно выселены!");
+            _messageService.ShowMessage("Все нарушители успешно выселены!");
         }
         
         private void OnBack() { _viewModelManager.CloseViewModel(this); }

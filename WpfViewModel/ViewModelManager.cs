@@ -15,9 +15,14 @@ namespace WpfViewModel
         public event Action<BaseViewModel> OnViewModelCreated;
         public event Action<BaseViewModel> OnViewModelClosed;
         public IShowMessage MessageService { get; }
-        public ViewModelManager(ILogic logic)
+        public IDialog DialogService { get; }
+        public ISoundPlayer SoundService { get; }
+        public ViewModelManager(ILogic logic, IShowMessage messageService,  IDialog dialogService, ISoundPlayer soundService)
         {
             _logic = logic;
+            MessageService = messageService;
+            DialogService = dialogService;
+            SoundService = soundService;
         }
         public void Start()
         {

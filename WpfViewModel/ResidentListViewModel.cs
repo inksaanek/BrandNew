@@ -1,24 +1,72 @@
 ﻿using BusinessLogical;
 using Model;
+using Shared;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Input;
 
 namespace WpfViewModel
 {
     public class ResidentListViewModel : BaseListViewModel
     {
         private readonly ILogic _logic;
+        private IShowMessage _messageService;
+        private IDialog _dialogService;
+        public ICommand Add { get; }
+        public ICommand Remove { get; }
+        public ICommand Open { get; }
+        public ICommand Back { get; }
+
+        private ResidentEventArgs _selectedResident;
+        public ResidentEventArgs SelectedResident
+        {
+            get { return _selectedResident; }
+            set { _selectedResident = value; OnPropertyChanged(nameof(SelectedResident)); }
+        }
         public ResidentListViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;
+            _messageService = viewModelManager.MessageService;
+            _dialogService = viewModelManager.DialogService;
+
             LoadData();
+
+            Add = new RelayCommand(OnAdd);
+            Remove = new RelayCommand(OnRemove);
+            Open = new RelayCommand(OnOpen);
+            Back = new RelayCommand(OnBack);
         }
-        protected override List<Resident> GetSourceData()
+
+        private void OnAdd() { _viewModelManager.OpenResidentRedactionViewModel(null); }
+        private void OnRemove()
         {
-            return _logic.Residents;
+            if (SelectedResident == null) { _messageService.ShowMessage("Выберите жителя в таблице"); return; }
+
+            Resident original = _logic.Residents.FirstOrDefault(r => r.Id == SelectedResident.Id);
+            if (original == null) { return; }
+
+            string message = string.Format("Удалить жителя {0} {1}?", original.ResidentParams.LastName, original.ResidentParams.FirstName);
+            if (_dialogService.Confirm(message, "Подтверждение"))
+            {
+                string em = _logic.DeleteResident(original);
+                _messageService.ShowMessage(em);
+                Items.Remove(SelectedResident);
+            }
         }
+        private void OnOpen() 
+        {
+            if (SelectedResident == null) 
+            {
+                _messageService.ShowMessage("Выберите жителя");
+                return; 
+            }
+            _viewModelManager.OpenResidentViewModel(SelectedResident);
+        }
+        private void OnBack() { _viewModelManager.CloseViewModel(this); }
+        protected override List<Resident> GetSourceData() { return _logic.Residents; }
     }
 }
