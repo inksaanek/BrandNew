@@ -4,7 +4,6 @@ using Shared;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
@@ -27,6 +26,7 @@ namespace WpfViewModel
             get { return _selectedResident; }
             set { _selectedResident = value; OnPropertyChanged(nameof(SelectedResident)); }
         }
+
         public ResidentListViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;
@@ -39,9 +39,19 @@ namespace WpfViewModel
             Remove = new RelayCommand(OnRemove);
             Open = new RelayCommand(OnOpen);
             Back = new RelayCommand(OnBack);
+            _viewModelManager.OnViewModelClosed += OnViewModelClosed;
+        }
+
+        private void OnViewModelClosed(BaseViewModel vm)
+        {
+            if (vm is ResidentRedactionViewModel || vm is ResidentViewModel)
+            {
+                LoadData();
+            }
         }
 
         private void OnAdd() { _viewModelManager.OpenResidentRedactionViewModel(null); }
+
         private void OnRemove()
         {
             if (SelectedResident == null) { _messageService.ShowMessage("Выберите жителя в таблице"); return; }
@@ -57,16 +67,19 @@ namespace WpfViewModel
                 Items.Remove(SelectedResident);
             }
         }
-        private void OnOpen() 
+
+        private void OnOpen()
         {
-            if (SelectedResident == null) 
+            if (SelectedResident == null)
             {
                 _messageService.ShowMessage("Выберите жителя");
-                return; 
+                return;
             }
             _viewModelManager.OpenResidentViewModel(SelectedResident);
         }
+
         private void OnBack() { _viewModelManager.CloseViewModel(this); }
+
         protected override List<Resident> GetSourceData() { return _logic.Residents; }
     }
 }

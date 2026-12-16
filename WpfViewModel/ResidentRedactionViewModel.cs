@@ -16,14 +16,11 @@ namespace WpfViewModel
         private readonly ILogic _logic;
         private IShowMessage _messageService;
 
-        //--------------------------------------//
-        private List<string> AvailableWarningTypes { get; }
-        private List<string> AvailableIllnesses { get; }
+        public List<string> AvailableWarningTypes { get; }
+        public List<string> AvailableIllnesses { get; }
         public ObservableCollection<string> WarningsList { get; set; } = new ObservableCollection<string>();
         public ObservableCollection<string> IllnessesList { get; set; } = new ObservableCollection<string>();
-        //--------------------------------------//
 
-        //--------------------------------------//
         public ResidentEventArgs Resident { get; }
         private string _firstName;
         public string FirstName
@@ -101,9 +98,7 @@ namespace WpfViewModel
             get { return _warningMessageInput; }
             set { _warningMessageInput = value; OnPropertyChanged(nameof(WarningMessageInput)); }
         }
-        //--------------------------------------//
 
-        // выбранные элементы в ListBox (нужны для удаления)
         private string _selectedWarning;
         public string SelectedWarning
         {
@@ -118,7 +113,6 @@ namespace WpfViewModel
             set { _selectedIllnessItem = value; OnPropertyChanged(nameof(SelectedIllnessItem)); }
         }
 
-        //--------------------------------------//
         public ICommand UpNumericAge { get; }
         public ICommand DownNumericAge { get; }
         public ICommand UpNumericRoom { get; }
@@ -133,7 +127,6 @@ namespace WpfViewModel
 
         public ICommand Save { get; }
         public ICommand Cancel { get; }
-        //--------------------------------------//
 
         public ResidentRedactionViewModel(ILogic logic, ViewModelManager viewModelManager, ResidentEventArgs residentEventArgs) : base(viewModelManager)
         {
@@ -184,7 +177,7 @@ namespace WpfViewModel
             foreach (Warning warning in original.ResidentParams.Warnings)
             {
                 string typeText = warning.warningType == Warning.WarningType.DisciplinaryOffense ? "Дисциплинарный проступок" : "Антисанитария";
-                WarningsList.Add($"{typeText}: {warning.Message}"); 
+                WarningsList.Add($"{typeText}: {warning.Message}");
             }
 
             foreach (var kvp in original.ResidentParams.HealthPrescriptions)
@@ -204,7 +197,7 @@ namespace WpfViewModel
             if (string.IsNullOrWhiteSpace(FirstName) || string.IsNullOrWhiteSpace(LastName))
             {
                 _messageService.ShowMessage("Имя и фамилия обязательны");
-                return; 
+                return;
             }
 
             if (Resident == null)
@@ -237,7 +230,6 @@ namespace WpfViewModel
 
         private void OnAddIllness()
         {
-
             if (Resident == null) { _messageService.ShowMessage("Сначала сохраните жителя"); return; }
             if (string.IsNullOrWhiteSpace(TreatmentInput)) { _messageService.ShowMessage("Введите лечение"); return; }
 
@@ -253,6 +245,7 @@ namespace WpfViewModel
                 RefreshLists();
             }
         }
+
         private void OnRemoveIllness()
         {
             if (Resident == null || string.IsNullOrEmpty(SelectedIllnessItem)) { return; }
@@ -267,6 +260,7 @@ namespace WpfViewModel
                 RefreshLists();
             }
         }
+
         private void OnAddWarning()
         {
             if (Resident == null) { _messageService.ShowMessage("Сначала сохраните жителя"); return; }
@@ -285,6 +279,7 @@ namespace WpfViewModel
                 RefreshLists();
             }
         }
+
         private void OnRemoveWarning()
         {
             if (Resident == null || string.IsNullOrEmpty(SelectedWarning)) { return; }

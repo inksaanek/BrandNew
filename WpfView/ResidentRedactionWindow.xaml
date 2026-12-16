@@ -1,23 +1,47 @@
 ﻿<Window x:Class="WpfView.ResidentRedactionWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:WpfView"
-        mc:Ignorable="d"
-        Title="ResidentRedactionWindow" Height="450" Width="800">
-    <Grid Margin="0,0,204,-288">
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,35,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,59,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,83,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,107,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,131,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,155,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBlock HorizontalAlignment="Left" Height="19" Margin="58,179,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="88"/>
-        <TextBox HorizontalAlignment="Left" Height="24" Margin="128,30,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="113"/>
-        <TextBox HorizontalAlignment="Left" Height="24" Margin="128,54,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="113"/>
-        <TextBox HorizontalAlignment="Left" Height="24" Margin="128,78,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="113"/>
-        <TextBox HorizontalAlignment="Left" Height="24" Margin="128,179,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="113"/>
+        Title="Редактирование жителя" Height="700" Width="700">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
 
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Имя:"/>
+                <TextBox Text="{Binding FirstName, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,10"/>
+                <TextBlock Text="Фамилия:"/>
+                <TextBox Text="{Binding LastName, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,10"/>
+                <TextBlock Text="Отчество:"/>
+                <TextBox Text="{Binding Patronymic, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,10"/>
+                <TextBlock Text="Возраст:"/>
+                <TextBox Text="{Binding Age, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,10"/>
+                <TextBlock Text="Комната:"/>
+                <TextBox Text="{Binding RoomNumber, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,10"/>
+                <TextBlock Text="Баланс:"/>
+                <TextBox Text="{Binding Balance, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Болезни:"/>
+                <ComboBox ItemsSource="{Binding AvailableIllnesses}" SelectedItem="{Binding SelectedIllness}" Height="25" Margin="0,0,0,5"/>
+                <TextBox Text="{Binding TreatmentInput, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,5"/>
+                <ListBox ItemsSource="{Binding IllnessesList}" SelectedItem="{Binding SelectedIllnessItem}" Height="100" Margin="0,0,0,5"/>
+                <Button Content="Добавить болезнь" Command="{Binding AddIllness}" Height="25" Margin="0,0,0,5"/>
+                <Button Content="Удалить болезнь" Command="{Binding RemoveIllness}" Height="25" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Предупреждения:"/>
+                <ComboBox ItemsSource="{Binding AvailableWarningTypes}" SelectedItem="{Binding SelectedWarningType}" Height="25" Margin="0,0,0,5"/>
+                <TextBox Text="{Binding WarningMessageInput, UpdateSourceTrigger=PropertyChanged}" Height="25" Margin="0,0,0,5"/>
+                <ListBox ItemsSource="{Binding WarningsList}" SelectedItem="{Binding SelectedWarning}" Height="100" Margin="0,0,0,5"/>
+                <Button Content="Добавить предупреждение" Command="{Binding AddWarning}" Height="25" Margin="0,0,0,5"/>
+                <Button Content="Удалить предупреждение" Command="{Binding RemoveWarning}" Height="25" Margin="0,0,0,10"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Сохранить" Command="{Binding Save}" Width="120" Height="35" Margin="0,0,10,0"/>
+            <Button Content="Отмена" Command="{Binding Cancel}" Width="120" Height="35"/>
+        </StackPanel>
     </Grid>
 </Window>

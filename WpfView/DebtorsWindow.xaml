@@ -1,16 +1,20 @@
 ﻿<Window x:Class="WpfView.DebtorsWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:WpfView"
-        mc:Ignorable="d"
-        Title="DebtorsWindow" Height="450" Width="800">
+        Title="Должники" Height="450" Width="800">
     <Grid>
-        <TextBlock HorizontalAlignment="Left" Margin="10,10,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="96"><Run Language="ru-ru" Text="Должники"/></TextBlock>
-        <DataGrid Margin="27,48,31,61"/>
-        <Button Name="BackButton" Content="Назад" HorizontalAlignment="Left" Height="25" Margin="675,391,0,0" VerticalAlignment="Top" Width="94"/>
-        <Button Name="RemoveDebtorsButton" Content="Выселить всех" HorizontalAlignment="Left" Height="25" Margin="27,391,0,0" VerticalAlignment="Top" Width="94"/>
-
+        <TextBlock Text="Должники" Margin="10,10,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <DataGrid ItemsSource="{Binding Items}" AutoGenerateColumns="False" Margin="27,48,31,61">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}" Width="*"/>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}" Width="*"/>
+                <DataGridTextColumn Header="Отчество" Binding="{Binding Patronymic}" Width="*"/>
+                <DataGridTextColumn Header="Возраст" Binding="{Binding Age}" Width="80"/>
+                <DataGridTextColumn Header="Комната" Binding="{Binding RoomNumber}" Width="80"/>
+                <DataGridTextColumn Header="Баланс" Binding="{Binding Balance}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Content="Выселить всех" Command="{Binding EvictAll}" HorizontalAlignment="Left" Height="25" Margin="27,391,0,0" VerticalAlignment="Top" Width="94"/>
+        <Button Content="Назад" Command="{Binding Back}" HorizontalAlignment="Left" Height="25" Margin="675,391,0,0" VerticalAlignment="Top" Width="94"/>
     </Grid>
 </Window>

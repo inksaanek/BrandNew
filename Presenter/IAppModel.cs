@@ -11,5 +11,6 @@ namespace Presenter
 {
     public interface IAppModel : ILogic, IModel<Resident>
     {
+
     }
 }

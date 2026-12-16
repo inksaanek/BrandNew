@@ -90,3 +90,9 @@ C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dl
 C:\Users\sanek\Documents\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll.config
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\EldersConsoleApp.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfView.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfViewModel.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfViewModel.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfViewModel.dll.config
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfView.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\Presenter\bin\Debug\WpfView.dll.config

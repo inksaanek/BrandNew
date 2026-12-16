@@ -1,11 +1,13 @@
 ﻿using BusinessLogical;
-using EldersConsoleApp; 
+using EldersConsoleApp;
 using EldersResidence;
 using Model;
 using Ninject;
 using Shared;
 using System;
 using System.Windows.Forms;
+using WpfView;
+using WpfViewModel;
 
 namespace Presenter
 {
@@ -14,8 +16,6 @@ namespace Presenter
         [STAThread]
         static void Main()
         {
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
             IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
             ILogic logic = ninjectKernel.Get<ILogic>();
 
@@ -25,6 +25,7 @@ namespace Presenter
                 Console.WriteLine("Выберите режим запуска:");
                 Console.WriteLine("1 - Оконное приложение (WinForms)");
                 Console.WriteLine("2 - Консольное приложение");
+                Console.WriteLine("3 - WPF приложение");
                 Console.WriteLine("0 - Выход из программы");
                 Console.Write("Ваш выбор: ");
 
@@ -37,6 +38,9 @@ namespace Presenter
                         break;
                     case "2":
                         RunConsole(logic);
+                        break;
+                    case "3":
+                        RunWpf(logic);
                         break;
                     case "0":
                         Console.WriteLine("Выход из программы...");
@@ -51,6 +55,9 @@ namespace Presenter
 
         private static void RunWinForms(ILogic logic)
         {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+
             MainForm mainForm = new MainForm();
             ResidentsList residentsListForm = new ResidentsList();
             ResidentForm residentForm = new ResidentForm();
@@ -81,6 +88,24 @@ namespace Presenter
         private static void RunConsole(ILogic logic)
         {
             ConsoleProgram.Run(logic);
+        }
+
+        /// <summary>
+        /// Запуск WPF-приложения (MVVM)
+        /// </summary>
+        private static void RunWpf(ILogic logic)
+        {
+            var app = new System.Windows.Application();
+
+            IShowMessage messageService = new WpfView.WpfMessageService();
+            IDialog dialogService = new WpfView.WpfDialogService();
+            ISoundPlayer soundService = new WpfView.WpfSoundService();
+
+            var vmManager = new WpfViewModel.ViewModelManager(logic, messageService, dialogService, soundService);
+            var viewManager = new WpfView.ViewManager();
+            viewManager.Start(vmManager);
+
+            app.Run(); 
         }
     }
 }

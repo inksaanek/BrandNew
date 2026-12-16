@@ -1,19 +1,14 @@
 ﻿<Window x:Class="WpfView.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:WpfView"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Дом престарелых" Height="450" Width="400">
     <Grid>
-        <TextBlock HorizontalAlignment="Left" Height="13" Margin="34,36,0,0" TextWrapping="Wrap" Text="Дом престарелых" VerticalAlignment="Top" Width="107"/>
-        <Button Name="ResidentsButton" Content="Жильцы" HorizontalAlignment="Center" Height="20" Margin="0,80,0,0" VerticalAlignment="Top" Width="182"/>
-        <Button Name="IllButton" Content="Бољные" HorizontalAlignment="Center" Height="20" Margin="0,122,0,0" VerticalAlignment="Top" Width="182"/>
-        <Button Name="ViolatorsButton" Content="Нарушители" HorizontalAlignment="Center" Height="20" Margin="0,170,0,0" VerticalAlignment="Top" Width="182"/>
-        <Button Name="DebtorsButton" Content="Должники" HorizontalAlignment="Center" Height="20" Margin="0,217,0,0" VerticalAlignment="Top" Width="182"/>
-        <Button Name="ChargeAllButton" Content="Списать аренду за день" HorizontalAlignment="Center" Height="20" Margin="0,265,0,0" VerticalAlignment="Top" Width="182"/>
-        <Button Name="ExitButton" Content="Выход" HorizontalAlignment="Center" Height="20" Margin="0,315,0,0" VerticalAlignment="Top" Width="182"/>
-
+        <TextBlock Text="Дом престарелых" HorizontalAlignment="Left" Margin="34,36,0,0" FontSize="18" FontWeight="Bold"/>
+        <Button Content="Жильцы" Command="{Binding Residents}" HorizontalAlignment="Center" Height="30" Margin="0,80,0,0" VerticalAlignment="Top" Width="200"/>
+        <Button Content="Больные" Command="{Binding IllResidents}" HorizontalAlignment="Center" Height="30" Margin="0,120,0,0" VerticalAlignment="Top" Width="200"/>
+        <Button Content="Нарушители" Command="{Binding Violators}" HorizontalAlignment="Center" Height="30" Margin="0,160,0,0" VerticalAlignment="Top" Width="200"/>
+        <Button Content="Должники" Command="{Binding Debtors}" HorizontalAlignment="Center" Height="30" Margin="0,200,0,0" VerticalAlignment="Top" Width="200"/>
+        <Button Content="Списать аренду за день" Command="{Binding ChargeAll}" HorizontalAlignment="Center" Height="30" Margin="0,240,0,0" VerticalAlignment="Top" Width="200"/>
+        <Button Content="Выход" Command="{Binding Exit}" HorizontalAlignment="Center" Height="30" Margin="0,280,0,0" VerticalAlignment="Top" Width="200"/>
     </Grid>
 </Window>

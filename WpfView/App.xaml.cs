@@ -1,28 +1,25 @@
-﻿using BusinessLogical;
-using System;
-using System.Collections.Generic;
-using System.Configuration;
-using System.Data;
-using System.Linq;
-using System.Threading.Tasks;
-using System.Windows;
+﻿using System.Windows;
+using BusinessLogical;
 using Ninject;
 using Shared;
 using WpfViewModel;
 
 namespace WpfView
 {
-    /// <summary>
-    /// Логика взаимодействия для App.xaml
-    /// </summary>
     public partial class App : Application
     {
+        public static ILogic ExternalLogic { get; set; }
+
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
 
-            IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
-            ILogic logic = ninjectKernel.Get<ILogic>();
+            ILogic logic = ExternalLogic;
+            if (logic == null)
+            {
+                IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
+                logic = ninjectKernel.Get<ILogic>();
+            }
 
             IShowMessage messageService = new WpfMessageService();
             IDialog dialogService = new WpfDialogService();
