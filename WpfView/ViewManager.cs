@@ -47,6 +47,7 @@ namespace WpfView
         {
             Window window = _viewFactory.CreateView(viewModel);
             window.DataContext = viewModel;
+            if (viewModel is MainViewModel) { Application.Current.MainWindow = window; }
             window.Show();
         }
 

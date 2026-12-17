@@ -59,8 +59,6 @@ C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\WpfView\obj\Debug\W
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\WpfView\obj\Debug\WpfView.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\localdb.mdf
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\localdb_log.ldf
-C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.dll.config
-C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\BusinessLogical.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\Model.dll
@@ -107,14 +105,15 @@ C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\ResidentRedactionWind
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\ResidentWindow.g.cs
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\ViolatorsWindow.g.cs
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView_MarkupCompile.cache
-C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView_MarkupCompile.lref
-C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\App.baml
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.g.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.Properties.Resources.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.csproj.GenerateResource.cache
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.csproj.CoreCompileInputs.cache
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.csproj.Up2Date
-C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\EntityFramework.SqlServer.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.exe.config
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.exe
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.exe
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.exe.config

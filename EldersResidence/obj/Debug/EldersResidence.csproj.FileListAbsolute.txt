@@ -24,7 +24,6 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Model.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\BusinessLogical.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Model.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.csproj.AssemblyReference.cache
-C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.exe.config
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.DebtorsForm.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.Properties.Resources.resources
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.ResidentForm.resources
@@ -123,3 +122,4 @@ C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\bin\Debug\Shared.pdb
 C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.MainForm.resources
 C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.MainForm.resources
+C:\Users\sanek\Documents\GitHub\BrandNew\EldersResidence\obj\Debug\EldersResidence.exe.config

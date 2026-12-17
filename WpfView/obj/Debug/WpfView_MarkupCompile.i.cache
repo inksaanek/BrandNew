@@ -1,7 +1,7 @@
 ﻿WpfView
 
 
-library
+winexe
 C#
 .cs
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\
@@ -9,12 +9,12 @@ WpfView
 none
 false
 DEBUG;TRACE
-
-8-768785625
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\App.xaml
+7-1278067304
 
 17353065247
 21-462896470
-App.xaml;DebtorsWindow.xaml;IllnessWindow.xaml;MainWindow.xaml;ResidentListWindow.xaml;ResidentRedactionWindow.xaml;ResidentWindow.xaml;ViolatorsWindow.xaml;
+DebtorsWindow.xaml;IllnessWindow.xaml;MainWindow.xaml;ResidentListWindow.xaml;ResidentRedactionWindow.xaml;ResidentWindow.xaml;ViolatorsWindow.xaml;
 
-True
+False
 
