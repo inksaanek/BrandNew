@@ -3,7 +3,63 @@
   "WorkspaceRootPath": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\model\\residentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentredactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentredactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\violatorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\violatorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentlistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentlistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\debtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\debtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\illnesswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\illnesswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\debtorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\debtorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\illnesswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\illnesswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentlistwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentlistwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentredactionwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentredactionwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\violatorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\violatorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|c:\\users\\sanek\\documents\\github\\brandnew\\model\\residentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38C222DB-E491-4A0A-AA7D-8A49E9D6C378}|Model\\Model.csproj|solutionrelative:model\\residentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -27,20 +83,12 @@
       "RelativeMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|solutionrelative:businesslogical\\ilogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{91763A50-E49C-4597-86C5-50011956827D}|Shared\\Shared.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\shared\\idialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{91763A50-E49C-4597-86C5-50011956827D}|Shared\\Shared.csproj|solutionrelative:shared\\idialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\wpfsoundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\wpfsoundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{91763A50-E49C-4597-86C5-50011956827D}|Shared\\Shared.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\shared\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -103,36 +151,12 @@
       "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\wpfdialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\violatorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\violatorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\viewmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\viewmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\viewfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\viewfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentredactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentredactionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentlistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentlistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\illnesswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\illnesswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\debtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\debtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -180,30 +204,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{91763A50-E49C-4597-86C5-50011956827D}|Shared\\Shared.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\shared\\ishowmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{91763A50-E49C-4597-86C5-50011956827D}|Shared\\Shared.csproj|solutionrelative:shared\\ishowmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\violatorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\violatorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentredactionwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentredactionwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\residentlistwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\residentlistwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\illnesswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\illnesswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\wpfview\\debtorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{AC1C9654-7C10-4198-A310-6B0CED2A8626}|WpfView\\WpfView.csproj|solutionrelative:wpfview\\debtorswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D014FC9-2C8E-42F2-8312-B24760894A0D}|BusinessLogical\\BusinessLogical.csproj|C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\businesslogical\\ihealthfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -405,7 +405,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -422,15 +422,645 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Logic.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
-              "RelativeToolTip": "BusinessLogical\\Logic.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAgwC0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:05:46.336Z",
+              "Title": "DebtorsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\DebtorsWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml",
+              "RelativeToolTip": "WpfView\\DebtorsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:24:50.499Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResidentListWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\ResidentListWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml",
+              "RelativeToolTip": "WpfView\\ResidentListWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:27:05.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResidentRedactionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\ResidentRedactionWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml",
+              "RelativeToolTip": "WpfView\\ResidentRedactionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:27:15.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResidentWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\ResidentWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml",
+              "RelativeToolTip": "WpfView\\ResidentWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:27:19.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViolatorsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\ViolatorsWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml",
+              "RelativeToolTip": "WpfView\\ViolatorsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:27:39.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IllnessWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\IllnessWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml",
+              "RelativeToolTip": "WpfView\\IllnessWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:26:48.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfView\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml",
+              "RelativeToolTip": "WpfView\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T15:23:18.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "View\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:48:17.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "VMManager.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\ViewModel\\VMManager.cs",
+              "RelativeDocumentMoniker": "ViewModel\\VMManager.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\ViewModel\\VMManager.cs",
+              "RelativeToolTip": "ViewModel\\VMManager.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:05:20.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IForm1.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
+              "RelativeDocumentMoniker": "Shared\\IForm1.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
+              "RelativeToolTip": "Shared\\IForm1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:02:15.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "IllnessFormPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\IllnessFormPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\IllnessFormPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\IllnessFormPresenter.cs",
+              "RelativeToolTip": "Presenter\\IllnessFormPresenter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:09:56.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ResidentFormPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentFormPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\ResidentFormPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentFormPresenter.cs",
+              "RelativeToolTip": "Presenter\\ResidentFormPresenter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:10:16.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DebtorsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\DebtorsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\DebtorsWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:23:27.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
+              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T04:01:11.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ResidentRedactionFormPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentRedactionFormPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\ResidentRedactionFormPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentRedactionFormPresenter.cs",
+              "RelativeToolTip": "Presenter\\ResidentRedactionFormPresenter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:11:07.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ResidentListPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentListPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\ResidentListPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentListPresenter.cs",
+              "RelativeToolTip": "Presenter\\ResidentListPresenter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:11:23.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ViolatorsFormPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ViolatorsFormPresenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\ViolatorsFormPresenter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ViolatorsFormPresenter.cs",
+              "RelativeToolTip": "Presenter\\ViolatorsFormPresenter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:11:48.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Program.cs",
+              "RelativeDocumentMoniker": "Presenter\\Program.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Program.cs",
+              "RelativeToolTip": "Presenter\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T09:44:52.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IllnessWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\IllnessWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\IllnessWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:26:32.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Starter.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Starter.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\Starter.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Starter.cs",
+              "RelativeToolTip": "EldersResidence\\Starter.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T06:57:13.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WpfViewModel",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\WpfViewModel.csproj",
+              "RelativeDocumentMoniker": "WpfViewModel\\WpfViewModel.csproj",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\WpfViewModel.csproj",
+              "RelativeToolTip": "WpfViewModel\\WpfViewModel.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T04:27:37.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\Form1.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
+              "RelativeToolTip": "EldersResidence\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T16:53:31.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WpfDialogService.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfDialogService.cs",
+              "RelativeDocumentMoniker": "WpfView\\WpfDialogService.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfDialogService.cs",
+              "RelativeToolTip": "WpfView\\WpfDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:24:51.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\App.xaml.cs",
+              "RelativeToolTip": "WpfView\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:23:25.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:23:22.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ViolatorsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViolatorsViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\ViolatorsViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViolatorsViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\ViolatorsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:06:03.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResidentRedactionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentRedactionViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\ResidentRedactionViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentRedactionViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\ResidentRedactionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:20:15.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ResidentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\ResidentViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\ResidentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:13:10.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ViewModelManager.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViewModelManager.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\ViewModelManager.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViewModelManager.cs",
+              "RelativeToolTip": "WpfViewModel\\ViewModelManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:50:10.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Dictionaries.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\Dictionaries.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\Dictionaries.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\Dictionaries.cs",
+              "RelativeToolTip": "WpfViewModel\\Dictionaries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T15:07:52.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResidentListWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\ResidentListWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\ResidentListWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:26:59.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IllnessViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\IllnessViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\IllnessViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\IllnessViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\IllnessViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T13:13:44.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:36:30.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ResidentListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentListViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\ResidentListViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentListViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\ResidentListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:10:31.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WpfMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfMessageService.cs",
+              "RelativeDocumentMoniker": "WpfView\\WpfMessageService.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfMessageService.cs",
+              "RelativeToolTip": "WpfView\\WpfMessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T14:28:23.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ViewManager.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewManager.cs",
+              "RelativeDocumentMoniker": "WpfView\\ViewManager.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewManager.cs",
+              "RelativeToolTip": "WpfView\\ViewManager.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T10:03:20.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResidentRedactionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\ResidentRedactionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\ResidentRedactionWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:27:10.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "EldersResidence\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
+              "RelativeToolTip": "EldersResidence\\Form1.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T17:21:10.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WpfSoundService.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfSoundService.cs",
+              "RelativeDocumentMoniker": "WpfView\\WpfSoundService.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfSoundService.cs",
+              "RelativeToolTip": "WpfView\\WpfSoundService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:24:54.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConnectionString.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionString.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
+              "RelativeToolTip": "DataAccessLayer\\ConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T09:58:59.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Shared\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\RelayCommand.cs",
+              "RelativeToolTip": "Shared\\RelayCommand.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T16:06:05.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDialog.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDialog.cs",
+              "RelativeDocumentMoniker": "Shared\\IDialog.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDialog.cs",
+              "RelativeToolTip": "Shared\\IDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:22:37.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResidentWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\ResidentWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\ResidentWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:27:24.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IShowMessage.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IShowMessage.cs",
+              "RelativeDocumentMoniker": "Shared\\IShowMessage.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IShowMessage.cs",
+              "RelativeToolTip": "Shared\\IShowMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:04:03.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:49:55.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseListViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\BaseListViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseListViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\BaseListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T13:23:04.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ViewFactory.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewFactory.cs",
+              "RelativeDocumentMoniker": "WpfView\\ViewFactory.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewFactory.cs",
+              "RelativeToolTip": "WpfView\\ViewFactory.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:12:14.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DebtorsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\DebtorsViewModel.cs",
+              "RelativeDocumentMoniker": "WpfViewModel\\DebtorsViewModel.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\DebtorsViewModel.cs",
+              "RelativeToolTip": "WpfViewModel\\DebtorsViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T12:52:07.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViolatorsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfView\\ViolatorsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml.cs",
+              "RelativeToolTip": "WpfView\\ViolatorsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:27:31.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResidentMapper.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentMapper.cs",
+              "RelativeDocumentMoniker": "Model\\ResidentMapper.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentMapper.cs",
+              "RelativeToolTip": "Model\\ResidentMapper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T13:08:54.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Resident.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeDocumentMoniker": "Model\\Resident.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
+              "RelativeToolTip": "Model\\Resident.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAswOsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T11:06:27.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDomainObject.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
+              "RelativeToolTip": "Model\\IDomainObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T08:49:46.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResidentEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentEventArgs.cs",
+              "RelativeDocumentMoniker": "Model\\ResidentEventArgs.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentEventArgs.cs",
+              "RelativeToolTip": "Model\\ResidentEventArgs.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswBQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:05:02.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ILogic.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ILogic.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\ILogic.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ILogic.cs",
+              "RelativeToolTip": "BusinessLogical\\ILogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T05:25:45.345Z"
             },
             {
               "$type": "Document",
@@ -445,81 +1075,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ILogic.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ILogic.cs",
-              "RelativeDocumentMoniker": "BusinessLogical\\ILogic.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\ILogic.cs",
-              "RelativeToolTip": "BusinessLogical\\ILogic.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Logic.cs",
+              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "RelativeDocumentMoniker": "BusinessLogical\\Logic.cs",
+              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\Logic.cs",
+              "RelativeToolTip": "BusinessLogical\\Logic.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwC0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T05:25:45.345Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ResidentEventArgs.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentEventArgs.cs",
-              "RelativeDocumentMoniker": "Model\\ResidentEventArgs.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentEventArgs.cs",
-              "RelativeToolTip": "Model\\ResidentEventArgs.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAswBQAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:05:02.493Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ResidentMapper.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentMapper.cs",
-              "RelativeDocumentMoniker": "Model\\ResidentMapper.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\ResidentMapper.cs",
-              "RelativeToolTip": "Model\\ResidentMapper.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T13:08:54.701Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IDomainObject.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
-              "RelativeDocumentMoniker": "Model\\IDomainObject.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\IDomainObject.cs",
-              "RelativeToolTip": "Model\\IDomainObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T08:49:46.021Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Resident.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeDocumentMoniker": "Model\\Resident.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Model\\Resident.cs",
-              "RelativeToolTip": "Model\\Resident.cs",
-              "ViewState": "AgIAAN0AAAAAAAAAAAAswOsAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-10T11:06:27.947Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:23:22.985Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-25T04:05:46.336Z"
             },
             {
               "$type": "Document",
@@ -600,562 +1164,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\View\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "View\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\View\\MainWindow.xaml.cs",
-              "RelativeToolTip": "View\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T02:48:17.12Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 98,
-              "Title": "VMManager.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\ViewModel\\VMManager.cs",
-              "RelativeDocumentMoniker": "ViewModel\\VMManager.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\ViewModel\\VMManager.cs",
-              "RelativeToolTip": "ViewModel\\VMManager.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T08:05:20.408Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 84,
-              "Title": "IForm1.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
-              "RelativeDocumentMoniker": "Shared\\IForm1.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IForm1.cs",
-              "RelativeToolTip": "Shared\\IForm1.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T09:02:15.693Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 83,
-              "Title": "IllnessFormPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\IllnessFormPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\IllnessFormPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\IllnessFormPresenter.cs",
-              "RelativeToolTip": "Presenter\\IllnessFormPresenter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:09:56.193Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 82,
-              "Title": "ResidentFormPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentFormPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\ResidentFormPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentFormPresenter.cs",
-              "RelativeToolTip": "Presenter\\ResidentFormPresenter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:10:16.805Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 85,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeDocumentMoniker": "EldersConsoleApp\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersConsoleApp\\Program.cs",
-              "RelativeToolTip": "EldersConsoleApp\\Program.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T04:01:11.045Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 81,
-              "Title": "ResidentRedactionFormPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentRedactionFormPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\ResidentRedactionFormPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentRedactionFormPresenter.cs",
-              "RelativeToolTip": "Presenter\\ResidentRedactionFormPresenter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:11:07.367Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 80,
-              "Title": "ResidentListPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentListPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\ResidentListPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ResidentListPresenter.cs",
-              "RelativeToolTip": "Presenter\\ResidentListPresenter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:11:23.539Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 79,
-              "Title": "ViolatorsFormPresenter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ViolatorsFormPresenter.cs",
-              "RelativeDocumentMoniker": "Presenter\\ViolatorsFormPresenter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\ViolatorsFormPresenter.cs",
-              "RelativeToolTip": "Presenter\\ViolatorsFormPresenter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T06:11:48.921Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 78,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Program.cs",
-              "RelativeDocumentMoniker": "Presenter\\Program.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Presenter\\Program.cs",
-              "RelativeToolTip": "Presenter\\Program.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T09:44:52.849Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 86,
-              "Title": "Starter.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Starter.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\Starter.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Starter.cs",
-              "RelativeToolTip": "EldersResidence\\Starter.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T06:57:13.082Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 87,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\Form1.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.cs",
-              "RelativeToolTip": "EldersResidence\\Form1.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-24T16:53:31.555Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 89,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "EldersResidence\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\EldersResidence\\Form1.Designer.cs",
-              "RelativeToolTip": "EldersResidence\\Form1.Designer.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T17:21:10.853Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WpfSoundService.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfSoundService.cs",
-              "RelativeDocumentMoniker": "WpfView\\WpfSoundService.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfSoundService.cs",
-              "RelativeToolTip": "WpfView\\WpfSoundService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:24:54.198Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ConnectionString.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionString.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\ConnectionString.cs",
-              "RelativeToolTip": "DataAccessLayer\\ConnectionString.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T09:58:59.146Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "Shared\\RelayCommand.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\RelayCommand.cs",
-              "RelativeToolTip": "Shared\\RelayCommand.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T16:06:05.539Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IDialog.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDialog.cs",
-              "RelativeDocumentMoniker": "Shared\\IDialog.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IDialog.cs",
-              "RelativeToolTip": "Shared\\IDialog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T14:22:37.843Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\MainWindow.xaml",
-              "RelativeToolTip": "WpfView\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:23:18.59Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "ResidentRedactionWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\ResidentRedactionWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\ResidentRedactionWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:27:10.25Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "ResidentListWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\ResidentListWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\ResidentListWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:26:59.296Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "IllnessWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\IllnessWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\IllnessWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:26:32.998Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "DebtorsWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\DebtorsWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\DebtorsWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:23:27.865Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "WpfDialogService.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfDialogService.cs",
-              "RelativeDocumentMoniker": "WpfView\\WpfDialogService.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfDialogService.cs",
-              "RelativeToolTip": "WpfView\\WpfDialogService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:24:51.729Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\App.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\App.xaml.cs",
-              "RelativeToolTip": "WpfView\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:23:25.826Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "WpfViewModel",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\WpfViewModel.csproj",
-              "RelativeDocumentMoniker": "WpfViewModel\\WpfViewModel.csproj",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\WpfViewModel.csproj",
-              "RelativeToolTip": "WpfViewModel\\WpfViewModel.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-16T04:27:37.864Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ViolatorsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViolatorsViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\ViolatorsViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViolatorsViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\ViolatorsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:06:03.431Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ResidentRedactionViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentRedactionViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\ResidentRedactionViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentRedactionViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\ResidentRedactionViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0BAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:20:15.974Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ResidentViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\ResidentViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\ResidentViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:13:10.781Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ViewModelManager.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViewModelManager.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\ViewModelManager.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ViewModelManager.cs",
-              "RelativeToolTip": "WpfViewModel\\ViewModelManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:50:10.689Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Dictionaries.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\Dictionaries.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\Dictionaries.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\Dictionaries.cs",
-              "RelativeToolTip": "WpfViewModel\\Dictionaries.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T15:07:52.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IllnessViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\IllnessViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\IllnessViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\IllnessViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\IllnessViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T13:13:44.975Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "MainViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\MainViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\MainViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\MainViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\MainViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:36:30.448Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ResidentListViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentListViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\ResidentListViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\ResidentListViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\ResidentListViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:10:31.585Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "WpfMessageService.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfMessageService.cs",
-              "RelativeDocumentMoniker": "WpfView\\WpfMessageService.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\WpfMessageService.cs",
-              "RelativeToolTip": "WpfView\\WpfMessageService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T14:28:23.077Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ViewManager.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewManager.cs",
-              "RelativeDocumentMoniker": "WpfView\\ViewManager.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewManager.cs",
-              "RelativeToolTip": "WpfView\\ViewManager.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAowCUAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T10:03:20.187Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "IShowMessage.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IShowMessage.cs",
-              "RelativeDocumentMoniker": "Shared\\IShowMessage.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\IShowMessage.cs",
-              "RelativeToolTip": "Shared\\IShowMessage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T09:04:03.339Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "BaseViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\BaseViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\BaseViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:49:55.319Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "BaseListViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseListViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\BaseListViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\BaseListViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\BaseListViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T13:23:04.582Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ViewFactory.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewFactory.cs",
-              "RelativeDocumentMoniker": "WpfView\\ViewFactory.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViewFactory.cs",
-              "RelativeToolTip": "WpfView\\ViewFactory.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:12:14.819Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "DebtorsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\DebtorsViewModel.cs",
-              "RelativeDocumentMoniker": "WpfViewModel\\DebtorsViewModel.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfViewModel\\DebtorsViewModel.cs",
-              "RelativeToolTip": "WpfViewModel\\DebtorsViewModel.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwDoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T12:52:07.792Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "DebtorsWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\DebtorsWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\DebtorsWindow.xaml",
-              "RelativeToolTip": "WpfView\\DebtorsWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:24:50.499Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "IllnessWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\IllnessWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\IllnessWindow.xaml",
-              "RelativeToolTip": "WpfView\\IllnessWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:26:48.14Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "ResidentListWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\ResidentListWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentListWindow.xaml",
-              "RelativeToolTip": "WpfView\\ResidentListWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:27:05.44Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ResidentRedactionWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\ResidentRedactionWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentRedactionWindow.xaml",
-              "RelativeToolTip": "WpfView\\ResidentRedactionWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:27:15.17Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ResidentWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\ResidentWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml",
-              "RelativeToolTip": "WpfView\\ResidentWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:27:19.405Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "ViolatorsWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml",
-              "RelativeDocumentMoniker": "WpfView\\ViolatorsWindow.xaml",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml",
-              "RelativeToolTip": "WpfView\\ViolatorsWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T15:27:39.32Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "ViolatorsWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\ViolatorsWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ViolatorsWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\ViolatorsWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:27:31.841Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "ResidentWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfView\\ResidentWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\WpfView\\ResidentWindow.xaml.cs",
-              "RelativeToolTip": "WpfView\\ResidentWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T15:27:24.585Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 51,
               "Title": "IHealthFacade.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\IHealthFacade.cs",
@@ -1168,7 +1176,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 47,
               "Title": "IRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IRepository.cs",
@@ -1192,7 +1200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 48,
               "Title": "IWriteRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IWriteRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IWriteRepository.cs",
@@ -1216,7 +1224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 41,
               "Title": "WarningsUpdater.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\BusinessLogical\\WarningsUpdater.cs",
               "RelativeDocumentMoniker": "BusinessLogical\\WarningsUpdater.cs",
@@ -1288,7 +1296,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 49,
               "Title": "ISoundPlayer.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\Shared\\ISoundPlayer.cs",
               "RelativeDocumentMoniker": "Shared\\ISoundPlayer.cs",
@@ -1300,7 +1308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 42,
               "Title": "Context.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\Context.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Context.cs",
@@ -1467,7 +1475,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 46,
               "Title": "IReadRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IReadRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IReadRepository.cs",
@@ -1479,7 +1487,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 45,
               "Title": "IBulkWriteRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\IBulkWriteRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\IBulkWriteRepository.cs",
@@ -1503,7 +1511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 43,
               "Title": "DapperRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\DapperRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\DapperRepository.cs",
@@ -1551,7 +1559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 44,
               "Title": "EntityRepository.cs",
               "DocumentMoniker": "C:\\Users\\sanek\\Documents\\GitHub\\BrandNew\\DataAccessLayer\\EntityRepository.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\EntityRepository.cs",
