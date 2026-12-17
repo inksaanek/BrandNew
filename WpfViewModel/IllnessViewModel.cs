@@ -11,8 +11,14 @@ using System.Windows.Input;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления окна больных
+    /// </summary>
     public class IllnessViewModel : BaseListViewModel
     {
+        /// <summary>
+        /// Список доступных болезней
+        /// </summary>
         public List<string> AvailableIllnesses { get; }
 
         private readonly ILogic _logic;
@@ -20,9 +26,26 @@ namespace WpfViewModel
 
         private string _selectedIllness;
 
+        /// <summary>
+        /// Команда "Найти"
+        /// </summary>
         public ICommand Find { get; }
+        
+        /// <summary>
+        /// Команда "Назад"
+        /// </summary>
         public ICommand Back { get; }
+
+        /// <summary>
+        /// Выбранная болезнь
+        /// </summary>
         public string SelectedIllness { get { return _selectedIllness; } set { _selectedIllness = value; OnPropertyChanged(nameof(SelectedIllness)); } }
+
+        /// <summary>
+        /// Конструктор модели представления окна больных
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public IllnessViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager) 
         {
             _logic = logic;

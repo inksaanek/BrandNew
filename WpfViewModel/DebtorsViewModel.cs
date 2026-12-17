@@ -11,13 +11,30 @@ using Shared;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления окна должников
+    /// </summary>
     public class DebtorsViewModel : BaseListViewModel
     {
         private readonly ILogic _logic;
         private IShowMessage _messageService;
         private ISoundPlayer _soundService;
+
+        /// <summary>
+        /// Команда "Выселить всех"
+        /// </summary>
         public ICommand EvictAll { get; }
+        
+        /// <summary>
+        /// Команда "Назад"
+        /// </summary>
         public ICommand Back { get; }
+
+        /// <summary>
+        /// Конструктор модели представления окна должников
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public DebtorsViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;

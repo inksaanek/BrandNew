@@ -9,20 +9,46 @@ using Shared;
 using System.Windows.Input;
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления окна нарушителей
+    /// </summary>
     public class ViolatorsViewModel : BaseListViewModel
     {
+        /// <summary>
+        /// Список доступных типов предупреждений
+        /// </summary>
         public List<string> AvailableWarningTypes { get; }
 
         private readonly ILogic _logic;
         private IShowMessage _messageService;
 
         private string _selectedWarningMode;
+
+        /// <summary>
+        /// Выбранный тип предупреждения
+        /// </summary>
         public string SelectedWarningMode { get { return _selectedWarningMode; } set { _selectedWarningMode = value; OnPropertyChanged(nameof(SelectedWarningMode)); } }
 
+        /// <summary>
+        /// Команда "Поиск"
+        /// </summary>
         public ICommand Find { get; }
+
+        /// <summary>
+        /// Команда "Выселить всех нарушителей"
+        /// </summary>
         public ICommand EvictAllViolators { get; }
+
+        /// <summary>
+        /// Команда "Назад"
+        /// </summary>
         public ICommand Back { get; }
-        
+
+        /// <summary>
+        /// Конструктор модели представления окна нарушителей
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public ViolatorsViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;

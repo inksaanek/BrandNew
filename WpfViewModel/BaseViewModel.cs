@@ -10,6 +10,9 @@ using System.Threading.Tasks;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Абстрактная базовая модель представления
+    /// </summary>
     public abstract class BaseViewModel : INotifyPropertyChanged
     {
         protected readonly ViewModelManager _viewModelManager;
@@ -19,6 +22,9 @@ namespace WpfViewModel
             _viewModelManager = viewModelManager;
         }
 
+        /// <summary>
+        /// Событие изменения состояния
+        /// </summary>
         public event PropertyChangedEventHandler PropertyChanged;
         protected void OnPropertyChanged(string propertyName)
         {

@@ -8,6 +8,9 @@ using Shared;
 
 namespace WpfView
 {
+    /// <summary>
+    /// Сервис вывода сообщений пользователю
+    /// </summary>
     public class WpfMessageService : IShowMessage
     {
         public void ShowMessage(string message)

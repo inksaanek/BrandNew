@@ -8,6 +8,9 @@ using System.Windows;
 
 namespace WpfView
 {
+    /// <summary>
+    /// Сервис диалоговых окон подтверждения
+    /// </summary>
     public class WpfDialogService : IDialog
     {
         public bool Confirm(string message, string title) => MessageBox.Show(message, title, MessageBoxButton.YesNo) == MessageBoxResult.Yes;

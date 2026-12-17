@@ -8,8 +8,17 @@ using WpfViewModel;
 
 namespace WpfView
 {
+    /// <summary>
+    /// Создание окон на основе переданной модели представления
+    /// </summary>
     public class ViewFactory
     {
+        /// <summary>
+        /// Создать окно на основе переданной модели представления
+        /// </summary>
+        /// <param name="viewModel">Модель представления</param>
+        /// <returns>Окно</returns>
+        /// <exception cref="ArgumentException">Если передана неверная модель представления</exception>
         public Window CreateView(BaseViewModel viewModel)
         {
             if (viewModel is DebtorsViewModel) { return new DebtorsWindow(); }

@@ -10,11 +10,17 @@ using System.Windows;
 
 namespace WpfView
 {
+    /// <summary>
+    /// Сервис воспроизведения аудиофайлов
+    /// </summary>
     public class WpfSoundService : ISoundPlayer
     {
         private readonly string _relativeDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Sounds");
         private readonly SoundPlayer _soundPlayer;
 
+        /// <summary>
+        /// Конструктор сервиса воспроизведения аудиофайлов
+        /// </summary>
         public WpfSoundService()
         {
             _relativeDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Sounds");
@@ -26,7 +32,6 @@ namespace WpfView
             _soundPlayer.SoundLocation = Path.Combine(_relativeDirectory, soundName);
             _soundPlayer.PlaySync();
         }
-
         public void Play(string soundName)
         {
             _soundPlayer.SoundLocation = Path.Combine(_relativeDirectory, soundName);

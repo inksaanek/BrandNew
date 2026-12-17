@@ -4,7 +4,7 @@
 library
 C#
 .cs
-C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\WpfView\obj\Debug\
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\
 WpfView
 none
 false
@@ -13,7 +13,7 @@ DEBUG;TRACE
 8-768785625
 
 17353065247
-18-2041910194
+21-462896470
 App.xaml;DebtorsWindow.xaml;IllnessWindow.xaml;MainWindow.xaml;ResidentListWindow.xaml;ResidentRedactionWindow.xaml;ResidentWindow.xaml;ViolatorsWindow.xaml;
 
 True

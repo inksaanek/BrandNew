@@ -9,18 +9,50 @@ using System.Windows.Input;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления главного окна
+    /// </summary>
     public class MainViewModel : BaseViewModel
     {
         private readonly ILogic _logic;
         private IShowMessage _messageService;
         private ISoundPlayer _soundService;
+
+        /// <summary>
+        /// Команда "Жители"
+        /// </summary>
         public ICommand Residents { get; }
+
+        /// <summary>
+        /// Команда "Больные"
+        /// </summary>
         public ICommand IllResidents { get; }
+
+        /// <summary>
+        /// Команда "Нарушители"
+        /// </summary>
         public ICommand Violators { get; }
+
+        /// <summary>
+        /// Команда "Должники"
+        /// </summary>
         public ICommand Debtors { get; }
+
+        /// <summary>
+        /// Команда "Списать аренду за день"
+        /// </summary>
         public ICommand ChargeAll { get; }
+
+        /// <summary>
+        /// Команда "Выйти"
+        /// </summary>
         public ICommand Exit { get; }
 
+        /// <summary>
+        /// Конструктор модели представления главного окна
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public MainViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;
@@ -50,6 +82,10 @@ namespace WpfViewModel
         private void OnDebtors() { _viewModelManager.OpenDebtorsViewModel(); }
         private void OnIllResidents() { _viewModelManager.OpenIllnessViewModel(); }
         private void OnResidents() { _viewModelManager.OpenResidentListViewModel(); }
+
+        /// <summary>
+        /// Инициализировать модель представления главного окна
+        /// </summary>
         public void Initialize() { _viewModelManager.OpenViewModel(this); }
     }
 }

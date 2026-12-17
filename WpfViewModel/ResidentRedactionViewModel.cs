@@ -11,18 +11,44 @@ using System.Windows.Input;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления окна редактирования сущности
+    /// </summary>
     public class ResidentRedactionViewModel : BaseViewModel
     {
         private readonly ILogic _logic;
         private IShowMessage _messageService;
 
+        /// <summary>
+        /// Доступные типы предупреждений
+        /// </summary>
         public List<string> AvailableWarningTypes { get; }
+        
+        /// <summary>
+        /// Доступные болезни
+        /// </summary>
         public List<string> AvailableIllnesses { get; }
+        
+        /// <summary>
+        /// Коллекция предупреждений
+        /// </summary>
         public ObservableCollection<string> WarningsList { get; set; } = new ObservableCollection<string>();
+
+        /// <summary>
+        /// Коллекция болезней
+        /// </summary>
         public ObservableCollection<string> IllnessesList { get; set; } = new ObservableCollection<string>();
 
+        /// <summary>
+        /// Выбранная сущность (dto-объект)
+        /// </summary>
         public ResidentEventArgs Resident { get; }
+        
         private string _firstName;
+        
+        /// <summary>
+        /// Имя
+        /// </summary>
         public string FirstName
         {
             get { return _firstName; }
@@ -30,6 +56,10 @@ namespace WpfViewModel
         }
 
         private string _lastName;
+        
+        /// <summary>
+        /// Фамилия
+        /// </summary>
         public string LastName
         {
             get { return _lastName; }
@@ -37,6 +67,10 @@ namespace WpfViewModel
         }
 
         private string _patronymic;
+        
+        /// <summary>
+        /// Отчество
+        /// </summary>
         public string Patronymic
         {
             get { return _patronymic; }
@@ -44,6 +78,10 @@ namespace WpfViewModel
         }
 
         private int _age;
+        
+        /// <summary>
+        /// Возраст
+        /// </summary>
         public int Age
         {
             get { return _age; }
@@ -51,6 +89,10 @@ namespace WpfViewModel
         }
 
         private int _roomNumber;
+        
+        /// <summary>
+        /// Номер комнаты
+        /// </summary>
         public int RoomNumber
         {
             get { return _roomNumber; }
@@ -58,6 +100,10 @@ namespace WpfViewModel
         }
 
         private int _balance;
+        
+        /// <summary>
+        /// Баланс
+        /// </summary>
         public int Balance
         {
             get { return _balance; }
@@ -65,6 +111,10 @@ namespace WpfViewModel
         }
 
         private int _health;
+        
+        /// <summary>
+        /// Здоровье
+        /// </summary>
         public int Health
         {
             get { return _health; }
@@ -72,6 +122,10 @@ namespace WpfViewModel
         }
 
         private string _selectedIllness;
+        
+        /// <summary>
+        /// Выбранная болезнь
+        /// </summary>
         public string SelectedIllness
         {
             get { return _selectedIllness; }
@@ -79,6 +133,10 @@ namespace WpfViewModel
         }
 
         private string _treatmentInput;
+        
+        /// <summary>
+        /// Текст назначенного лечения
+        /// </summary>
         public string TreatmentInput
         {
             get { return _treatmentInput; }
@@ -86,6 +144,10 @@ namespace WpfViewModel
         }
 
         private string _selectedWarningType;
+        
+        /// <summary>
+        /// Выбранный тип предупреждения
+        /// </summary>
         public string SelectedWarningType
         {
             get { return _selectedWarningType; }
@@ -93,6 +155,10 @@ namespace WpfViewModel
         }
 
         private string _warningMessageInput;
+        
+        /// <summary>
+        /// Текст предупреждения
+        /// </summary>
         public string WarningMessageInput
         {
             get { return _warningMessageInput; }
@@ -100,6 +166,10 @@ namespace WpfViewModel
         }
 
         private string _selectedWarning;
+        
+        /// <summary>
+        /// Выбранное предупреждение
+        /// </summary>
         public string SelectedWarning
         {
             get { return _selectedWarning; }
@@ -107,27 +177,52 @@ namespace WpfViewModel
         }
 
         private string _selectedIllnessItem;
+        
+        /// <summary>
+        /// Выбранная болезнь (оформленная)
+        /// </summary>
         public string SelectedIllnessItem
         {
             get { return _selectedIllnessItem; }
             set { _selectedIllnessItem = value; OnPropertyChanged(nameof(SelectedIllnessItem)); }
         }
 
-        public ICommand UpNumericAge { get; }
-        public ICommand DownNumericAge { get; }
-        public ICommand UpNumericRoom { get; }
-        public ICommand DownNumericRoom { get; }
-        public ICommand UpNumericBalance { get; }
-        public ICommand DownNumericBalance { get; }
-
+        /// <summary>
+        /// Команда "Добавить предупреждение"
+        /// </summary>
         public ICommand AddWarning { get; }
+
+        /// <summary>
+        /// Команда "Удалить предупреждение"
+        /// </summary>
         public ICommand RemoveWarning { get; }
+
+        /// <summary>
+        /// Команда "Добавить болезнь"
+        /// </summary>
         public ICommand AddIllness { get; }
+
+        /// <summary>
+        /// Команда "Удалить болезнь"
+        /// </summary>
         public ICommand RemoveIllness { get; }
 
+        /// <summary>
+        /// Команда "Сохранить"
+        /// </summary>
         public ICommand Save { get; }
+
+        /// <summary>
+        /// Команда "Отменить"
+        /// </summary>
         public ICommand Cancel { get; }
 
+        /// <summary>
+        /// Конструктор модели представления окна редактирования сущности
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
+        /// <param name="residentEventArgs">Свойства сущности (dto-объект)</param>
         public ResidentRedactionViewModel(ILogic logic, ViewModelManager viewModelManager, ResidentEventArgs residentEventArgs) : base(viewModelManager)
         {
             Resident = residentEventArgs;
@@ -136,13 +231,6 @@ namespace WpfViewModel
 
             AvailableWarningTypes = Dictionaries.WarningTypes;
             AvailableIllnesses = Dictionaries.Illnesses;
-
-            UpNumericAge = new RelayCommand(() => Age++);
-            DownNumericAge = new RelayCommand(() => Age--);
-            UpNumericRoom = new RelayCommand(() => RoomNumber++);
-            DownNumericRoom = new RelayCommand(() => RoomNumber--);
-            UpNumericBalance = new RelayCommand(() => Balance++);
-            DownNumericBalance = new RelayCommand(() => Balance--);
 
             AddWarning = new RelayCommand(OnAddWarning);
             RemoveWarning = new RelayCommand(OnRemoveWarning);

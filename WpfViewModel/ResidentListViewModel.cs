@@ -10,23 +10,51 @@ using System.Windows.Input;
 
 namespace WpfViewModel
 {
+    /// <summary>
+    /// Модель представления окна сущностей
+    /// </summary>
     public class ResidentListViewModel : BaseListViewModel
     {
         private readonly ILogic _logic;
         private IShowMessage _messageService;
         private IDialog _dialogService;
+
+        /// <summary>
+        /// Команда "Добавить"
+        /// </summary>
         public ICommand Add { get; }
+
+        /// <summary>
+        /// Команда "Удалить"
+        /// </summary>
         public ICommand Remove { get; }
+
+        /// <summary>
+        /// Команда "Открыть"
+        /// </summary>
         public ICommand Open { get; }
+
+        /// <summary>
+        /// Команда "Назад"
+        /// </summary>
         public ICommand Back { get; }
 
         private ResidentEventArgs _selectedResident;
+        
+        /// <summary>
+        /// Выбранная сущность (dto-объект)
+        /// </summary>
         public ResidentEventArgs SelectedResident
         {
             get { return _selectedResident; }
             set { _selectedResident = value; OnPropertyChanged(nameof(SelectedResident)); }
         }
 
+        /// <summary>
+        /// Конструктор модели представления окна сущностей
+        /// </summary>
+        /// <param name="logic">Объединение фасадов бизнес-логики</param>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public ResidentListViewModel(ILogic logic, ViewModelManager viewModelManager) : base(viewModelManager)
         {
             _logic = logic;
@@ -79,7 +107,6 @@ namespace WpfViewModel
         }
 
         private void OnBack() { _viewModelManager.CloseViewModel(this); }
-
         protected override List<Resident> GetSourceData() { return _logic.Residents; }
     }
 }

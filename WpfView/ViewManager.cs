@@ -9,19 +9,38 @@ using System.Windows;
 
 namespace WpfView
 {
+    /// <summary>
+    /// Менеджер представления
+    /// </summary>
     public class ViewManager
     {
         private readonly ViewFactory _viewFactory;
+
+        /// <summary>
+        /// Конструктор менеджера представления
+        /// </summary>
         public ViewManager()
         {
             _viewFactory = new ViewFactory();
         }
 
+        /// <summary>
+        /// Запуск менеджера модели представления
+        /// </summary>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
         public void Start(ViewModelManager viewModelManager) 
+        {
+            viewModelManager.Start();
+        }
+
+        /// <summary>
+        /// Подписка на события менеджера модели представления
+        /// </summary>
+        /// <param name="viewModelManager">Менеджер модели представления</param>
+        public void Subscribe(ViewModelManager viewModelManager)
         {
             viewModelManager.OnViewModelCreated += ShowView;
             viewModelManager.OnViewModelClosed += CloseView;
-            viewModelManager.Start();
         }
 
         private void ShowView(BaseViewModel viewModel) 
