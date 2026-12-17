@@ -117,3 +117,7 @@ C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.exe.config
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\WpfView.exe
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.exe
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView.exe.config
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\Sounds\here comes the money.wav
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\Sounds\money2.wav
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\bin\Debug\Sounds\yay.wav
+C:\Users\sanek\Documents\GitHub\BrandNew\WpfView\obj\Debug\WpfView_Content.g.cs

@@ -41,18 +41,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="IDebtorsForm.cs" />
     <Compile Include="IDialog.cs" />
-    <Compile Include="IMainForm.cs" />
-    <Compile Include="IIllnessForm.cs" />
     <Compile Include="IModel.cs" />
-    <Compile Include="IResidentForm.cs" />
-    <Compile Include="IResidentListForm.cs" />
-    <Compile Include="IResidentRedactionForm.cs" />
     <Compile Include="IShowMessage.cs" />
     <Compile Include="ISoundPlayer.cs" />
-    <Compile Include="IView.cs" />
-    <Compile Include="IViolatorsForm.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="RelayCommand.cs" />
   </ItemGroup>
