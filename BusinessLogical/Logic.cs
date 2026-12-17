@@ -8,15 +8,13 @@ namespace BusinessLogical
     /// <summary>
     /// фасад бизнес логики (делегирует вызовы сервисам)
     /// </summary>
-    public class Logic : ILogic, IModel<Resident>
+    public class Logic : ILogic
     {
         private readonly IResidentService _residentService;
         private readonly IHealthService _healthService;
         private readonly IWarningService _warningService;
         private readonly IPaymentService _paymentService;
 
-        public event Action<IEnumerable<Resident>> DataChanged;
-        IEnumerable<Resident> IModel<Resident>.AllItems => Residents;
         /// <summary>
         /// Создаёт бизнес логику
         /// </summary>
@@ -40,7 +38,6 @@ namespace BusinessLogical
         public string CreateResident(ResidentParams rp)
         {
             string result = _residentService.Create(rp);
-            DataChanged?.Invoke(Residents);
             return result;
         }
         public string ReadResidentParatemers(int index) 
@@ -49,13 +46,11 @@ namespace BusinessLogical
         }
         public string UpdateResidentParameter(string parameterName, int index, object value)
         {
-            DataChanged?.Invoke(Residents);
             return _residentService.Update(parameterName, index, value);
         }
         public string DeleteResident(Resident resident)
         {
             string result = _residentService.Delete(resident);
-            DataChanged?.Invoke(Residents);
             return result;
         }
         public List<Resident> GetIllResidents(string illnessName) { return _healthService.GetIllResidents(illnessName); }
@@ -66,7 +61,6 @@ namespace BusinessLogical
         public string ChargeDaily()
         {
             string result = _paymentService.ChargeDaily();
-            DataChanged?.Invoke(Residents);
             return result;
         }
     }

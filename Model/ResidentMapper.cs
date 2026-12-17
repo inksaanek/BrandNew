@@ -6,8 +6,16 @@ using System.Threading.Tasks;
 
 namespace Model
 {
+    /// <summary>
+    /// Класс, преобразующий модель сущности в dto-объект
+    /// </summary>
     public static class ResidentMapper
     {
+        /// <summary>
+        /// Преобразовать сущность в dto-объект
+        /// </summary>
+        /// <param name="resident">Модель сущности</param>
+        /// <returns>dto-объект</returns>
         public static ResidentEventArgs ResidentToDto(Resident resident)
         {
             if (resident == null) return null;
