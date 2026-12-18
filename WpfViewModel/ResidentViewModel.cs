@@ -16,7 +16,7 @@ namespace WpfViewModel
     public class ResidentViewModel : BaseViewModel
     {
         /// <summary>
-        /// Выбранная сущность (dto-объект)
+        /// Выбранная сущность (dto)
         /// </summary>
         public ResidentEventArgs SelectedResident { get; set; }
 
@@ -44,7 +44,7 @@ namespace WpfViewModel
         /// </summary>
         /// <param name="logic">Объединение фасадов бизнес-логики</param>
         /// <param name="viewModelManager">Менеджер модели представления</param>
-        /// <param name="residentEventArgs">Выбранная сущность (dto-объект)</param>
+        /// <param name="residentEventArgs">Выбранная сущность (dto)</param>
         public ResidentViewModel(ILogic logic, ViewModelManager viewModelManager, ResidentEventArgs residentEventArgs) : base(viewModelManager)
         {
             _logic = logic;

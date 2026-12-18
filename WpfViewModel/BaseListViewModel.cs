@@ -14,7 +14,7 @@ namespace WpfViewModel
     public abstract class BaseListViewModel : BaseViewModel
     {
         /// <summary>
-        /// Коллекция dto-объектов
+        /// Коллекция dto
         /// </summary>
         public ObservableCollection<ResidentEventArgs> Items { get; set; }
         protected BaseListViewModel(ViewModelManager viewModelManager) : base(viewModelManager)
@@ -25,7 +25,7 @@ namespace WpfViewModel
         protected abstract List<Resident> GetSourceData();
 
         /// <summary>
-        /// Обновляет коллекцию dto-объектов
+        /// Обновляет коллекцию dto
         /// </summary>
         public void LoadData()
         {

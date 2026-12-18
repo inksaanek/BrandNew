@@ -86,7 +86,7 @@ namespace WpfViewModel
         /// <summary>
         /// Открыть модель представления окна редактирования сущности
         /// </summary>
-        /// <param name="dto">Состояние сущности (dto-объект)</param>
+        /// <param name="dto">Состояние сущности (dto)</param>
         public void OpenResidentRedactionViewModel(ResidentEventArgs dto)
         {
             ResidentRedactionViewModel residentRedactionViewModel = new ResidentRedactionViewModel(_logic, this, dto);
@@ -105,7 +105,7 @@ namespace WpfViewModel
         /// <summary>
         /// Открыть модель представления окна сущности
         /// </summary>
-        /// <param name="dto">Состояние сущности (dto-объект)</param>
+        /// <param name="dto">Состояние сущности (dto)</param>
         public void OpenResidentViewModel(ResidentEventArgs dto) 
         {
             ResidentViewModel residentViewModel = new ResidentViewModel(_logic, this, dto);

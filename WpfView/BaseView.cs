@@ -19,7 +19,6 @@ namespace WpfView
         /// </summary>
         protected BaseView()
         {
-            // Общие настройки для всех окон
             WindowStartupLocation = WindowStartupLocation.CenterScreen;
             ResizeMode = ResizeMode.NoResize;
         }

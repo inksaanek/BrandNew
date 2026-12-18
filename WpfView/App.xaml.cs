@@ -12,21 +12,12 @@ namespace WpfView
     /// </summary>
     public partial class App : Application
     {
-        /// <summary>
-        /// Объединение фасадов бизнес-логики
-        /// </summary>
-        public static ILogic ExternalLogic { get; set; }
-
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
 
-            ILogic logic = ExternalLogic;
-            if (logic == null)
-            {
-                IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
-                logic = ninjectKernel.Get<ILogic>();
-            }
+            IKernel ninjectKernel = new StandardKernel(new SimpleConfigModule());
+            ILogic logic = ninjectKernel.Get<ILogic>();
 
             IShowMessage messageService = new WpfMessageService();
             IDialog dialogService = new WpfDialogService();
