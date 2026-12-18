@@ -58,3 +58,5 @@ C:\Users\sanek\Documents\GitHub\BrandNew\WpfViewModel\obj\Debug\WpfViewModel.csp
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfViewModel\obj\Debug\WpfViewM.EE67E308.Up2Date
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfViewModel\obj\Debug\WpfViewModel.dll
 C:\Users\sanek\Documents\GitHub\BrandNew\WpfViewModel\obj\Debug\WpfViewModel.pdb
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\WpfViewModel\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Creator\OneDrive\Документы\GitHub\BrandNew\WpfViewModel\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll

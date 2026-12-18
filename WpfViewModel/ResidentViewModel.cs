@@ -8,7 +8,6 @@ using Model;
 using System.Windows.Input;
 using Shared;
 
-
 namespace WpfViewModel
 {
     /// <summary>
@@ -57,8 +56,24 @@ namespace WpfViewModel
             Edit = new RelayCommand(OnEdit);
             Delete = new RelayCommand(OnDelete);
             Back = new RelayCommand(OnBack);
+            _viewModelManager.OnViewModelClosed += OnViewModelClosed;
         }
 
+        private void OnViewModelClosed(BaseViewModel vm)
+        {
+            if (vm is ResidentRedactionViewModel)
+            {
+                if (SelectedResident != null)
+                {
+                    Resident updated = _logic.Residents.FirstOrDefault(r => r.Id == SelectedResident.Id);
+                    if (updated != null)
+                    {
+                        SelectedResident = ResidentMapper.ResidentToDto(updated);
+                        OnPropertyChanged(nameof(SelectedResident));
+                    }
+                }
+            }
+        }
         private void OnEdit() { _viewModelManager.OpenResidentRedactionViewModel(SelectedResident); }
         private void OnDelete()
         {
@@ -73,6 +88,7 @@ namespace WpfViewModel
                 _viewModelManager.CloseViewModel(this);
             }
         }
+
         private void OnBack() { _viewModelManager.CloseViewModel(this); }
     }
 }

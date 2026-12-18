@@ -28,7 +28,7 @@ namespace WpfView
         /// Запуск менеджера модели представления
         /// </summary>
         /// <param name="viewModelManager">Менеджер модели представления</param>
-        public void Start(ViewModelManager viewModelManager) 
+        public void Start(ViewModelManager viewModelManager)
         {
             viewModelManager.Start();
         }
@@ -43,15 +43,24 @@ namespace WpfView
             viewModelManager.OnViewModelClosed += CloseView;
         }
 
-        private void ShowView(BaseViewModel viewModel) 
+        private void ShowView(BaseViewModel viewModel)
         {
             Window window = _viewFactory.CreateView(viewModel);
-            window.DataContext = viewModel;
+
+            if (window is BaseView baseView)
+            {
+                baseView.SetViewModel(viewModel);
+            }
+            else
+            {
+                window.DataContext = viewModel;
+            }
+
             if (viewModel is MainViewModel) { Application.Current.MainWindow = window; }
             window.Show();
         }
 
-        private void CloseView(BaseViewModel viewModel) 
+        private void CloseView(BaseViewModel viewModel)
         {
             foreach (Window window in Application.Current.Windows)
             {
